@@ -5,8 +5,40 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:01:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:57:49 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Pensionarii din Olt vor să schimbe legea impozitelor: „Am persoană cu 1.400 de lei pensie. De trei ani nu mai pornește centrala”</title>
+        <link>https://adevarul.ro/stiri-locale/slatina/pensionarii-din-olt-vor-sa-schimbe-legea-2575082.html</link>
+        <description>Pensionarii din Slatina vor să ducă problema impozitelor pe locuințe până în Parlament. Traiul e tot mai greu, pensiile nu le-au fost indexate și orice reducere de cheltuieli i-ar ajuta, așa că le cer parlamentarilor, indiferent de partid, să le sprijine inițiativa.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-locale/slatina/pensionarii-din-olt-vor-sa-schimbe-legea-2575082.html</guid>
+        <pubDate>Sun, 29 Nov 2026 01:15:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Referendum crucial pentru industria dronelor din Elveția. Exporturile militare, restricționate de legislația neutralității</title>
+        <link>https://www.mediafax.ro/externe/referendum-crucial-pentru-industria-dronelor-din-elvetia-exporturile-militare-restrictionate-de-legislatia-neutralitatii-23851474</link>
+        <description>Elvețienii sunt chemați duminică la urne pentru a decide dacă legislația privind exporturile de materiale de război trebuie relaxată. Votul este urmărit cu interes de industria locală a dronelor, care s-a dezvoltat rapid pe fondul războiului din Ucraina.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/referendum-crucial-pentru-industria-dronelor-din-elvetia-exporturile-militare-restrictionate-de-legislatia-neutralitatii-23851474</guid>
+        <pubDate>Sun, 29 Nov 2026 01:02:01 +0000</pubDate>
+    </item>
+    <item>
+        <title>Lovitură pentru Argentina în disputa pentru Insulele Falkland. Un proiect petrolier de miliarde de dolari poate merge mai departe</title>
+        <link>https://www.mediafax.ro/externe/lovitura-pentru-argentina-in-disputa-pentru-insulele-falkland-un-proiect-petrolier-de-miliarde-de-dolari-poate-merge-mai-departe-23851477</link>
+        <description>Argentina a suferit un eșec juridic în încercarea de a bloca un important proiect de exploatare petrolieră în apropierea Insulelor Falkland, teritoriu britanic revendicat de Buenos Aires.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/lovitura-pentru-argentina-in-disputa-pentru-insulele-falkland-un-proiect-petrolier-de-miliarde-de-dolari-poate-merge-mai-departe-23851477</guid>
+        <pubDate>Sun, 29 Nov 2026 01:28:55 +0000</pubDate>
+    </item>
+    <item>
+        <title>Ninsori abundente și drumuri acoperite de zăpadă în mai multe județe. Drumarii intervin cu utilaje, iar vântul doboară copaci pe carosabil</title>
+        <link>https://www.mediafax.ro/social/ninsori-abundente-si-drumuri-acoperite-de-zapada-in-mai-multe-judete-drumarii-intervin-cu-utilaje-iar-vantul-doboara-copaci-pe-carosabil-23851480</link>
+        <description>Ninsorile și vântul creează dificultăți pe mai multe drumuri naționale din România. În județul Teleorman se circulă pe sectoare cu zăpadă frământată, în Argeș se intervine cu utilaje de deszăpezire, iar în zona administrată de DRDP Craiova drumarii îndepărtează arbori căzuți pe carosabil.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/social/ninsori-abundente-si-drumuri-acoperite-de-zapada-in-mai-multe-judete-drumarii-intervin-cu-utilaje-iar-vantul-doboara-copaci-pe-carosabil-23851480</guid>
+        <pubDate>Sun, 29 Nov 2026 01:46:09 +0000</pubDate>
+    </item>
     <item>
         <title>Un celebru regizor ia în calcul retragerea din cinematografie. Noul său film cu Brad Pitt ar putea fi ultimul</title>
         <link>https://www.mediafax.ro/life-entertaiment/un-celebru-regizor-ia-in-calcul-retragerea-din-cinematografie-noul-sau-film-cu-brad-pitt-ar-putea-fi-ultimul-23851471</link>
@@ -454,38 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/sport/george-russell-va-pleca-din-pole-position-in-marele-premiu-de-formula-1-al-qatarului-dubla-mercedes-in-calificari-23851419</guid>
         <pubDate>Sat, 28 Nov 2026 19:18:10 +0000</pubDate>
-    </item>
-    <item>
-        <title>Accident în lanț pe Centura Capitalei. Un TIR și o cisternă încărcată cu GPL au fost implicate. Când se reia traficul</title>
-        <link>https://www.digi24.ro/stiri/actualitate/evenimente/accident-in-lant-pe-centura-capitalei-un-tir-si-o-cisterna-incarcata-cu-gpl-au-fost-implicate-cand-se-reia-traficul-4057279</link>
-        <description>Traficul rutier este blocat, sâmbătă seară, pe Centura Capitalei, în urma unui accident în lanţ în care au fost implicate două autoturisme, un TIR şi o cisternă încărcată cu GPL. Potrivit poliţiştilor, în urma accidentului nu s-au înregistrat victime, iar autorităţile au dat asigurări că nu sunt scurgeri de substanţe. Poliţia Rutieră estimează reluarea traficului după ora 21:00. Primele date arată că accidentul a avut loc din cauza nerespectării vitezei în condiţii meteorologice nefavorabile.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/evenimente/accident-in-lant-pe-centura-capitalei-un-tir-si-o-cisterna-incarcata-cu-gpl-au-fost-implicate-cand-se-reia-traficul-4057279</guid>
-        <pubDate>Sat, 28 Nov 2026 19:10:58 +0000</pubDate>
-    </item>
-    <item>
-        <title>Zeci de mii de oameni au protestat la Tbilisi / Opoziția pro-europeană cere alegeri anticipate și reluarea negocierilor cu UE</title>
-        <link>https://www.g4media.ro/zeci-de-mii-de-oameni-au-protestat-la-tbilisi-opozitia-pro-europeana-cere-alegeri-anticipate-si-reluarea-negocierilor-cu-ue.html</link>
-        <description>Zeci de mii de susţinători ai opoziţiei s-au reunit sâmbătă la Tbilisi în Georgia, cu ocazia împlinirii a doi ani de la manifestaţiile în masă declanşate prin decizia guvernului de a suspenda negocierile de aderare la Uniunea Europeană, relatează Agerpres, care citează France Presse. Agitând drapele ale UE, manifestanţii au invadat principala piaţă din Tbilisi,…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/zeci-de-mii-de-oameni-au-protestat-la-tbilisi-opozitia-pro-europeana-cere-alegeri-anticipate-si-reluarea-negocierilor-cu-ue.html</guid>
-        <pubDate>Sat, 28 Nov 2026 19:44:35 +0000</pubDate>
-    </item>
-    <item>
-        <title>Ciucu: E esenţial ca PNL şi USR să aibă candidaţi comuni în Capitală. Altfel, nu se va face în ţară. Sunt oraşe unde se urăsc sincer</title>
-        <link>https://www.digi24.ro/stiri/actualitate/politica/ciucu-e-esential-ca-pnl-si-usr-sa-aiba-candidati-comuni-in-capitala-altfel-nu-se-va-face-in-tara-sunt-orase-unde-se-urasc-sincer-4057181</link>
-        <description>Prim-vicepreşedintele Partidului Naţional Liberal Ciprian Ciucu a declarat, în cadrul interviului „În Fața Ta”, difuzat sâmbătă la Digi24, că este esenţial ca PNL şi USR să aibă candidaţi comuni la Primăria Capitalei şi la primăriile de sector, explicând că, dacă acest lucru nu se va realiza în Bucureşti, atunci nu se va face nici în ţară. Ciucu a mai spus că este posibil ca în unele oraşe să nu se facă această alianţă deoarece liberalii şi USR-iştii „se urăsc sincer şi dezinteresat”.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/politica/ciucu-e-esential-ca-pnl-si-usr-sa-aiba-candidati-comuni-in-capitala-altfel-nu-se-va-face-in-tara-sunt-orase-unde-se-urasc-sincer-4057181</guid>
-        <pubDate>Sat, 28 Nov 2026 19:30:41 +0000</pubDate>
-    </item>
-    <item>
-        <title>O italiancă de 90 de ani a spus că-și dorește de Crăciun un singur lucru: ”Să cunosc pe cineva nou” / Jocul de sărbători în care a intrat și fostul fotbalist Roberto Baggio</title>
-        <link>https://www.g4media.ro/o-italianca-de-90-de-ani-a-spus-ca-si-doreste-de-craciun-un-singur-lucru-sa-cunosc-pe-cineva-nou-jocul-de-sarbatori-in-care-a-intrat-si-fostul-fotbalist-roberto-baggio.html</link>
-        <description>În cadrul proiectului caritabil „Nepoții lui Moș Crăciun”, care se desfășoară în Italia de câțiva ani, bătrânii din căminele italiene își împărtășesc dorințele de sărbători. Printre unelte de bricolaj sau simboluri ale speranței, cererea Lucianei, o rezidentă de 90 de ani dintr-un azil din Varese, a amintit de adevărata valoare a sărbătorilor: dorința de a…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/o-italianca-de-90-de-ani-a-spus-ca-si-doreste-de-craciun-un-singur-lucru-sa-cunosc-pe-cineva-nou-jocul-de-sarbatori-in-care-a-intrat-si-fostul-fotbalist-roberto-baggio.html</guid>
-        <pubDate>Sat, 28 Nov 2026 19:35:36 +0000</pubDate>
     </item>
 </channel>
 </rss>
