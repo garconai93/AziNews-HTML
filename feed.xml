@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:01:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:01:28 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Cerealele Ucrainei și petrolul Rusiei, mizele armistițiului din Marea Neagră. De ce nu se înțeleg cele două tabere</title>
+        <link>https://adevarul.ro/securitate-si-aparare/cerealele-ucrainei-si-petrolul-rusiei-mizele-2575253.html</link>
+        <description>Ucraina încearcă să-și protejeze exporturile agricole, în timp ce Rusia vrea garanții pentru transporturile de petrol. Cele două interese economice complică negocierile pentru securizarea navigației în Marea Neagră, explică doi analiști.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/securitate-si-aparare/cerealele-ucrainei-si-petrolul-rusiei-mizele-2575253.html</guid>
+        <pubDate>Tue, 01 Dec 2026 02:00:25 +0000</pubDate>
+    </item>
     <item>
         <title>Șase persoane, ucise de un atac al armatei SUA în Marea Caraibilor. Suspiciuni de trafic de trafic de droguri</title>
         <link>https://www.mediafax.ro/externe/sase-persoane-ucise-de-un-atac-al-armatei-sua-in-marea-caraibilor-suspiciuni-de-trafic-de-trafic-de-droguri-23852398</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">G4Media</source>
         <guid isPermaLink="true">https://www.g4media.ro/zelenski-avertizeaza-ca-rusia-intentioneaza-sa-lanseze-noi-atacuri-asupra-infrastructurii-ucrainene.html</guid>
         <pubDate>Mon, 30 Nov 2026 19:38:59 +0000</pubDate>
-    </item>
-    <item>
-        <title>Accident cumplit în India. Cel puțin 26 de morți, după ce un camion încărcat cu piatră s-a răsturnat peste un autobuz</title>
-        <link>https://adevarul.ro/stiri-externe/in-lume/accident-cumplit-in-india-cel-putin-26-de-morti-2575628.html</link>
-        <description>Cel puțin 26 de persoane au murit, iar alte 12 au fost rănite, luni, în urma coliziunii dintre un autobuz de pasageri și un camion basculant încărcat cu piatră, în statul Madhya Pradesh, din centrul Indiei.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/in-lume/accident-cumplit-in-india-cel-putin-26-de-morti-2575628.html</guid>
-        <pubDate>Mon, 30 Nov 2026 19:05:21 +0000</pubDate>
     </item>
 </channel>
 </rss>
