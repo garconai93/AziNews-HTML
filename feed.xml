@@ -5,8 +5,40 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:01:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:01:19 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Povestea neștiută a Târgului de Crăciun din Sibiu. De la două tarabe „ponosite” în 1995 la modelul vienez care a cucerit România</title>
+        <link>https://adevarul.ro/stiri-locale/sibiu/povestea-nestiuta-a-targului-de-craciun-din-sibiu-2575596.html</link>
+        <description>Târgul de Crăciun din Sibiu, unul dintre cele mai populare din țară, își are începuturile în Piața Mare, în 1995. Evenimentul a căpătat forma actuală în 2007, după modelul vienez. În ultimii ani, târgul a devenit una dintre principalele atracții ale Sibiului în sezonul de iarnă.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-locale/sibiu/povestea-nestiuta-a-targului-de-craciun-din-sibiu-2575596.html</guid>
+        <pubDate>Tue, 01 Dec 2026 03:30:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Bucatele preferate ale țarilor Rusiei. Ce delicatese aveau pe mesele imperiale și ce poți găti astăzi acasă</title>
+        <link>https://adevarul.ro/stil-de-viata/bucatarie/bucatele-preferate-ale-tarilor-rusiei-ce-2575402.html</link>
+        <description>Țarii Rusiei erau cunoscuți pentru ospețele fastuoase, cu mese încărcate de preparate alese și ingrediente rare, unele atât de scumpe încât sunt considerate delicatese și astăzi. Nu toate mâncărurile de pe mesele imperiale erau însă inaccesibile.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/bucatarie/bucatele-preferate-ale-tarilor-rusiei-ce-2575402.html</guid>
+        <pubDate>Tue, 01 Dec 2026 03:00:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>O femeie de 101 ani a lăsat 400.000 de euro unor oameni fără legătură cu rudele ei, în Franța. Cine este moștenitorul neașteptat</title>
+        <link>https://www.libertatea.ro/stiri/o-femeie-de-101-ani-lasa-409000-de-euro-unui-sat-din-franta-pentru-biserica-gj67kgv</link>
+        <description>Satul Cherre, nord-vestul Franței, 540 de locuitori, a primit o moștenire de 409.000 de euro de la Marie-Renée Arnault, o femeie care a decedat în 2022 la 101 ani care nu a locuit niciodată acolo, a relatat Bild. Suma trebuie folosită exclusiv pentru întreținerea bisericii locale Saint-Pierre.</description>
+        <source url="https://azinews.ro/feed.xml">Libertatea</source>
+        <guid isPermaLink="true">https://www.libertatea.ro/stiri/o-femeie-de-101-ani-lasa-409000-de-euro-unui-sat-din-franta-pentru-biserica-gj67kgv</guid>
+        <pubDate>Tue, 01 Dec 2026 03:40:07 +0000</pubDate>
+    </item>
+    <item>
+        <title>Administrația Trump numește un apropiat al lui Robert F. Kennedy Jr. la conducerea FDA. Cine este „MAHA Mom”</title>
+        <link>https://www.mediafax.ro/externe/administratia-trump-numeste-un-apropiat-al-lui-robert-f-kennedy-jr-la-conducerea-fda-cine-este-maha-mom-23852403</link>
+        <description>Administrația Trump a numit un apropiat al Casei Albe în funcția de director interimar al Administrației pentru Alimente și Medicamente. Sarah Brenner, o apropiată a lui Robert F. Kennedy Jr., ar urma să preia șefia agenției.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/administratia-trump-numeste-un-apropiat-al-lui-robert-f-kennedy-jr-la-conducerea-fda-cine-este-maha-mom-23852403</guid>
+        <pubDate>Tue, 01 Dec 2026 03:05:08 +0000</pubDate>
+    </item>
     <item>
         <title>Cerealele Ucrainei și petrolul Rusiei, mizele armistițiului din Marea Neagră. De ce nu se înțeleg cele două tabere</title>
         <link>https://adevarul.ro/securitate-si-aparare/cerealele-ucrainei-si-petrolul-rusiei-mizele-2575253.html</link>
@@ -454,38 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/sport/victorie-cu-focuri-de-artificii-universitatea-2575648.html</guid>
         <pubDate>Mon, 30 Nov 2026 20:49:24 +0000</pubDate>
-    </item>
-    <item>
-        <title>Anthropic pune frână lansării modelelor avansate de AI. Compania prioritizează siguranța în detrimentul vitezei</title>
-        <link>https://www.mediafax.ro/tehnologie/anthropic-pune-frana-lansarii-modelelor-avansate-de-ai-compania-prioritizeaza-siguranta-in-detrimentul-vitezei-23852358</link>
-        <description>Compania Anthropic a amânat lansarea noilor modele avansate de inteligență artificială, pentru ca măsurile de siguranță și securitate să țină pasul cu ritmul de dezvoltare. Anunțul a fost făcut de CEO-ul companiei, Dario Amodei.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/tehnologie/anthropic-pune-frana-lansarii-modelelor-avansate-de-ai-compania-prioritizeaza-siguranta-in-detrimentul-vitezei-23852358</guid>
-        <pubDate>Mon, 30 Nov 2026 20:06:45 +0000</pubDate>
-    </item>
-    <item>
-        <title>Fondatorul Anthropic vrea o lege care să limiteze capacitatea modelelor avansate de AI de a se autoîmbunătăți fără control uman</title>
-        <link>https://www.digi24.ro/stiri/sci-tech/fondatorul-anthropic-vrea-o-lege-care-sa-limiteze-capacitatea-modelelor-avansate-de-ai-de-a-se-autoimbunatati-fara-control-uman-4059489</link>
-        <description>Dario Amodei, CEO-ul companiei de inteligență artificială Anthropic, dorește adoptarea unei legislații care să limiteze capacitatea modelelor avansate de AI de a-și crea propriii succesori avansați fără supraveghere umană.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/sci-tech/fondatorul-anthropic-vrea-o-lege-care-sa-limiteze-capacitatea-modelelor-avansate-de-ai-de-a-se-autoimbunatati-fara-control-uman-4059489</guid>
-        <pubDate>Mon, 30 Nov 2026 19:00:29 +0000</pubDate>
-    </item>
-    <item>
-        <title>Polonia ar declara război Rusiei dacă aceasta ar ataca țările baltice. Polonia ar putea trimite trupe chiar fără a aștepta ca NATO să activeze clauza de apărare comună, spun pe surse oficiali polonezi</title>
-        <link>https://www.g4media.ro/polonia-ar-declara-razboi-rusiei-daca-aceasta-ar-ataca-tarile-baltice-polonia-ar-putea-trimite-trupe-chiar-fara-a-astepta-ca-nato-sa-activeze-clauza-de-aparare-comuna-spun-pe-surse-oficiali-polonezi.html</link>
-        <description>Polonia ar putea trimite trupe pentru un război cu Rusia dacă aceasta ar ataca țările baltice, relatează Politico. Polonia ar intra în război chiar fără a aștepta ca NATO să activeze clauza de apărare comună, au declarat doi înalți oficiali pentru portalul de știri polonez Onet. Posibilitatea unui război cu Rusia este subiectul unor discuții…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/polonia-ar-declara-razboi-rusiei-daca-aceasta-ar-ataca-tarile-baltice-polonia-ar-putea-trimite-trupe-chiar-fara-a-astepta-ca-nato-sa-activeze-clauza-de-aparare-comuna-spun-pe-surse-oficiali-polonezi.html</guid>
-        <pubDate>Mon, 30 Nov 2026 19:36:48 +0000</pubDate>
-    </item>
-    <item>
-        <title>Zelenski avertizează că Rusia intenţionează să lanseze noi atacuri asupra infrastructurii ucrainene</title>
-        <link>https://www.g4media.ro/zelenski-avertizeaza-ca-rusia-intentioneaza-sa-lanseze-noi-atacuri-asupra-infrastructurii-ucrainene.html</link>
-        <description>Preşedintele ucrainean Volodimir Zelenski a anunţat luni că deţine informaţii conform cărora Rusia intenţionează să lanseze noi atacuri contra podurilor şi altor obiective logistice ale Ucrainei, transmite Agerpres. ”Experţi de la Directoratul Central de Informaţii (HUR) au obţinut documente interne ruseşti despre planuri de război viitoare şi priorităţile agresorului”, a scris Zelenski pe Telegram. ”Din…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/zelenski-avertizeaza-ca-rusia-intentioneaza-sa-lanseze-noi-atacuri-asupra-infrastructurii-ucrainene.html</guid>
-        <pubDate>Mon, 30 Nov 2026 19:38:59 +0000</pubDate>
     </item>
 </channel>
 </rss>
