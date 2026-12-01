@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:01:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:01:25 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Șase persoane, ucise de un atac al armatei SUA în Marea Caraibilor. Suspiciuni de trafic de trafic de droguri</title>
+        <link>https://www.mediafax.ro/externe/sase-persoane-ucise-de-un-atac-al-armatei-sua-in-marea-caraibilor-suspiciuni-de-trafic-de-trafic-de-droguri-23852398</link>
+        <description>Armata SUA a tras luni într-o ambarcațiune care naviga în Marea Caraibelor, în urma unor suspiciuni pentru trafic de droguri. Șase persoane au murit în urma atacului.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/sase-persoane-ucise-de-un-atac-al-armatei-sua-in-marea-caraibilor-suspiciuni-de-trafic-de-trafic-de-droguri-23852398</guid>
+        <pubDate>Tue, 01 Dec 2026 01:40:39 +0000</pubDate>
+    </item>
+    <item>
+        <title>România devine fondator al unei bănci pentru apărare. Ce șanse are industria națională să atragă finanțări</title>
+        <link>https://adevarul.ro/securitate-si-aparare/romania-devine-fondator-al-unei-banci-pentru-2575620.html</link>
+        <description>România a devenit stat fondator al Băncii pentru Apărare, Securitate și Reziliență și va găzdui biroul regional pentru flancul sudic. Un fost director Romarm explică de ce noua instituție financiară nu garantează automat investiții în industria românească și ce ar trebui să facă autoritățile.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/securitate-si-aparare/romania-devine-fondator-al-unei-banci-pentru-2575620.html</guid>
+        <pubDate>Tue, 01 Dec 2026 01:30:25 +0000</pubDate>
+    </item>
     <item>
         <title>A declarat război Mafiei și a devenit erou național. Anchetatorii au descoperit însă un secret teribil despre șeriful american</title>
         <link>https://adevarul.ro/stil-de-viata/magazin/a-declarat-razboi-mafiei-si-a-devenit-erou-2575442.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/stiri-externe/in-lume/accident-cumplit-in-india-cel-putin-26-de-morti-2575628.html</guid>
         <pubDate>Mon, 30 Nov 2026 19:05:21 +0000</pubDate>
-    </item>
-    <item>
-        <title>Atacul cibernetic de la Departamentul Muncă și Pensii din Marea Britanie a fost realizat cu ajutorul inteligenței artificiale</title>
-        <link>https://www.digi24.ro/stiri/externe/atacul-cibernetic-de-la-departamentul-munca-si-pensii-din-marea-britanie-a-fost-realizat-cu-ajutorul-inteligentei-artificiale-4059511</link>
-        <description>Premierul britanic Andy Burnham a confirmat că atacul cibernetic care a dus recent la întreruperea funcționării multora dintre serviciile Departamentului pentru Muncă și Pensii (DWP) a fost realizat cu ajutorul inteligenței artificiale (AI), avertizând că „oamenii trebuie să păstreze controlul” asupra tehnologiei, relatează The Guardian.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/atacul-cibernetic-de-la-departamentul-munca-si-pensii-din-marea-britanie-a-fost-realizat-cu-ajutorul-inteligentei-artificiale-4059511</guid>
-        <pubDate>Mon, 30 Nov 2026 19:20:42 +0000</pubDate>
-    </item>
-    <item>
-        <title>Ambițiile lui Putin depășesc granițele Ucrainei, avertizează Zelenski. Statele baltice și Asia Centrală, în vizorul Moscovei</title>
-        <link>https://www.digi24.ro/stiri/externe/mapamond/ambitiile-lui-putin-depasesc-granitele-ucrainei-avertizeaza-zelenski-statele-baltice-si-asia-centrala-in-vizorul-moscovei-4059509</link>
-        <description>Serviciile de informații ucrainene au obținut date privind planurile Rusiei de a-și extinde campaniile de destabilizare în statele baltice și în Asia Centrală, a declarat luni președintele Volodimir Zelenski. El susține că Vladimir Putin nu a abandonat obiectivul de a controla întreaga fostă sferă de influență sovietică și afirmă că Ucraina este pregătită să transmită partenerilor săi informațiile obținute.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/mapamond/ambitiile-lui-putin-depasesc-granitele-ucrainei-avertizeaza-zelenski-statele-baltice-si-asia-centrala-in-vizorul-moscovei-4059509</guid>
-        <pubDate>Mon, 30 Nov 2026 19:08:57 +0000</pubDate>
     </item>
 </channel>
 </rss>
