@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Thu, 03 Dec 2026 01:01:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:01:22 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Cum ar eșua, în 72 de ore, o invazie rusă într-o țară NATO. Ce arată simularea a al Institutului Internațional de Studii Strategice</title>
+        <link>https://adevarul.ro/stiri-externe/rusia/cum-ar-esua-in-72-de-ore-o-invazie-rusa-intr-o-2576090.html</link>
+        <description>Mii de drone rusești ar roi la granița NATO, trupele de invazie ar intra în zone de nimicire la punctele de trecere obligatorii, iar forțele britanice și-ar pierde 60% din capacitatea de luptă.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/rusia/cum-ar-esua-in-72-de-ore-o-invazie-rusa-intr-o-2576090.html</guid>
+        <pubDate>Thu, 03 Dec 2026 01:00:28 +0000</pubDate>
+    </item>
     <item>
         <title>La Urgențe, plin de gripă, accidente vasculare și afecțiuni cardiace. În două județe vecine, doctorii au fost asaltați</title>
         <link>https://adevarul.ro/stiri-locale/slatina/la-urgente-plin-de-gripa-accidente-vasculare-si-2576143.html</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/stiri-interne/societate/meseriile-viitorului-in-romania-ce-specialisti-2576171.html</guid>
         <pubDate>Wed, 02 Dec 2026 20:57:59 +0000</pubDate>
-    </item>
-    <item>
-        <title>HOROSCOP 3 decembrie. Dragostea aduce surprize, iar banii și cariera pun zodiile în fața unor decizii importante. Cine primește vești bune</title>
-        <link>https://www.mediafax.ro/horoscop/horoscop-3-decembrie-dragostea-aduce-surprize-iar-banii-si-cariera-pun-zodiile-in-fata-unor-decizii-importante-cine-primeste-vesti-bune-23853509</link>
-        <description>Horoscopul zilei vine cu oportunități financiare, reușite profesionale și schimbări în plan sentimental. Gemenii pot primi o promovare sau beneficii financiare, Leii au șansa să obțină câștiguri din planurile lor, iar Scorpionii se bucură de recunoaștere la serviciu.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/horoscop/horoscop-3-decembrie-dragostea-aduce-surprize-iar-banii-si-cariera-pun-zodiile-in-fata-unor-decizii-importante-cine-primeste-vesti-bune-23853509</guid>
-        <pubDate>Wed, 02 Dec 2026 20:32:47 +0000</pubDate>
     </item>
 </channel>
 </rss>
