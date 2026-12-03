@@ -5,8 +5,40 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:01:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:01:25 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>La Urgențe, plin de gripă, accidente vasculare și afecțiuni cardiace. În două județe vecine, doctorii au fost asaltați</title>
+        <link>https://adevarul.ro/stiri-locale/slatina/la-urgente-plin-de-gripa-accidente-vasculare-si-2576143.html</link>
+        <description>Numărul cazurilor de infecții respiratorii este în creștere. Aglomerația de la Unitatea de Primiri Urgențe din două județe vecine confirmă presiunea tot mai mare asupra sistemului medical, înregistrată în minivacanță.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-locale/slatina/la-urgente-plin-de-gripa-accidente-vasculare-si-2576143.html</guid>
+        <pubDate>Thu, 03 Dec 2026 00:30:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Execuția prin împușcare a lui Nidal Hasan, autorul masacrului de la Fort Hood, poate avea loc astăzi. Curtea de Apel a anulat suspendarea pedepsei</title>
+        <link>https://www.mediafax.ro/externe/executia-prin-impuscare-a-lui-nidal-hasan-autorul-masacrului-de-la-fort-hood-poate-avea-loc-astazi-curtea-de-apel-a-anulat-suspendarea-pedepsei-23853549</link>
+        <description>Execuția prin împușcare a fostului maior al armatei americane Nidal Hasan, condamnat pentru uciderea a 13 persoane la baza militară Fort Hood, în 2009, poate avea loc joi, 3 decembrie, după ce o curte federală de apel a anulat suspendarea pedepsei cu moartea. Avocații condamnatului au anunțat că vor contesta decizia la Curtea Supremă a Statelor Unite, care poate opri temporar execuția sau poate permite desfășurarea acesteia.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/executia-prin-impuscare-a-lui-nidal-hasan-autorul-masacrului-de-la-fort-hood-poate-avea-loc-astazi-curtea-de-apel-a-anulat-suspendarea-pedepsei-23853549</guid>
+        <pubDate>Thu, 03 Dec 2026 00:53:18 +0000</pubDate>
+    </item>
+    <item>
+        <title>Susținătorii Hezbollah au ieșit în stradă la Beirut. Proteste violente în fața sediului Guvernului, pe fondul tensiunilor cu autoritățile</title>
+        <link>https://www.mediafax.ro/externe/sustinatorii-hezbollah-au-iesit-in-strada-la-beirut-proteste-violente-in-fata-sediului-guvernului-pe-fondul-tensiunilor-cu-autoritatile-23853536</link>
+        <description>Susținătorii grupării Hezbollah au protestat pentru a doua seară consecutivă, miercuri, pe străzile din Beirut, după ce Guvernul libanez a decis să trimită în instanță dosarul a 13 persoane acuzate că au introdus ilegal explozibili pentru organizația susținută de Iran. Manifestanții au blocat drumuri, au lansat artificii în direcția sediului Guvernului, iar forțele de securitate au fost mobilizate în mai multe zone ale capitalei.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/sustinatorii-hezbollah-au-iesit-in-strada-la-beirut-proteste-violente-in-fata-sediului-guvernului-pe-fondul-tensiunilor-cu-autoritatile-23853536</guid>
+        <pubDate>Thu, 03 Dec 2026 00:10:37 +0000</pubDate>
+    </item>
+    <item>
+        <title>Ion Țiriac a fost avansat la gradul de general de brigadă cu o stea (r) printr-un decret semnat de Nicușor Dan</title>
+        <link>https://www.libertatea.ro/sport/ion-tiriac-general-brigada-o-stea-retragere-decret-nicusor-dan-8hc5cg6</link>
+        <description>Ion Țiriac, fostul mare tenismen și unul dintre cei mai bogați oameni de afaceri din România, a fost înaintat miercuri, 2 decembrie 2026, la gradul de general de brigadă cu o stea, în retragere. Decizia a fost oficializată printr-un decret semnat de președintele României, Nicușor Dan, conform GSP.ro.</description>
+        <source url="https://azinews.ro/feed.xml">Libertatea</source>
+        <guid isPermaLink="true">https://www.libertatea.ro/sport/ion-tiriac-general-brigada-o-stea-retragere-decret-nicusor-dan-8hc5cg6</guid>
+        <pubDate>Wed, 02 Dec 2026 23:14:39 +0000</pubDate>
+    </item>
     <item>
         <title>Statul datorează miliarde de lei firmelor, dar le cere taxe la timp. „Nu plătește, societatea nu mai are bani de taxe, iar apoi o poprește”</title>
         <link>https://adevarul.ro/stiri-interne/evenimente/statul-datoreaza-miliarde-de-lei-firmelor-dar-le-2575444.html</link>
@@ -454,38 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/horoscop/horoscop-3-decembrie-dragostea-aduce-surprize-iar-banii-si-cariera-pun-zodiile-in-fata-unor-decizii-importante-cine-primeste-vesti-bune-23853509</guid>
         <pubDate>Wed, 02 Dec 2026 20:32:47 +0000</pubDate>
-    </item>
-    <item>
-        <title>Cupa Mondială de scrimă a fost mutată din Canada în Uzbekistan din cauza restricțiilor impuse sportivilor ruși</title>
-        <link>https://www.digi24.ro/stiri/externe/cupa-mondiala-de-scrima-a-fost-mutata-din-canada-in-uzbekistan-din-cauza-restrictiilor-impuse-sportivilor-rusi-4062959</link>
-        <description>Un turneu internațional de scrimă, programat inițial să se desfășoare în Canada, ar fi fost mutat în Uzbekistan din cauza refuzului autorităților de la Ottawa de a permite sportivilor din Rusia și Belarus să concureze sub steagurile naționale. Organizațiile sportive internaționale au adoptat din ce în ce mai mult o atitudine favorabilă readmiterii sportivilor ruși, în ciuda războiului purtat de Moscova în Ucraina, scrie TVPWorld.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/cupa-mondiala-de-scrima-a-fost-mutata-din-canada-in-uzbekistan-din-cauza-restrictiilor-impuse-sportivilor-rusi-4062959</guid>
-        <pubDate>Wed, 02 Dec 2026 20:51:09 +0000</pubDate>
-    </item>
-    <item>
-        <title>Alexandru Muraru: „PSD se pregăteşte să le dea bugetarilor o mare ţeapă”. Acuzațiile lansate de vicepreşedintele PNL</title>
-        <link>https://www.digi24.ro/stiri/actualitate/politica/alexandru-muraru-psd-se-pregateste-sa-le-dea-bugetarilor-o-mare-teapa-acuzatiile-lansate-de-vicepresedintele-pnl-4062997</link>
-        <description>Vicepreşedintele PNL Alexandru Muraru acuză PSD că „se pregăteşte să le dea bugetarilor o mare ţeapă” după ce a refuzat să susţină legea salarizării unitare, care ar fi dus la creşteri pentru două treimi dintre salariaţii din sectorul public. „În schimb, ce face PSD acum? Modifică pe ascuns regulile pentru companiile de stat şi regiile autonome, deschizând calea unor majorări salariale şi angajări suplimentare, inclusiv în companii cu pierderi”, susține Alexandru Muraru.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/politica/alexandru-muraru-psd-se-pregateste-sa-le-dea-bugetarilor-o-mare-teapa-acuzatiile-lansate-de-vicepresedintele-pnl-4062997</guid>
-        <pubDate>Wed, 02 Dec 2026 20:52:17 +0000</pubDate>
-    </item>
-    <item>
-        <title>Prefectura Iași: 40 de angajați în 3.000 mp / Fiecare funcționar ocupă câte un apartament cu 3 camere / Clădire renovată cu 10 milioane de euro</title>
-        <link>https://www.g4media.ro/prefectura-iasi-40-de-angajati-in-3-000-mp-fiecare-functionar-ocupa-cate-un-apartament-cu-3-camere-cladire-renovata-cu-10-milioane-de-euro.html</link>
-        <description>Cei 40 de angajați au la serviciu suprafețe mai mari decât cele de care se bucură acasă, relatează Reporter de Iași despre situația clădirii în care funcționează Prefectura Iași. Fiecărui angajat îi revin 70 de mp din cota pe care o ocupă Prefectura în Casa Pătrată, adică suprafața unui apartament cu trei camere. În legislație,…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/prefectura-iasi-40-de-angajati-in-3-000-mp-fiecare-functionar-ocupa-cate-un-apartament-cu-3-camere-cladire-renovata-cu-10-milioane-de-euro.html</guid>
-        <pubDate>Wed, 02 Dec 2026 20:27:45 +0000</pubDate>
-    </item>
-    <item>
-        <title>Taylor Swift reacţionează dur la cererile insistente ale fanilor să-şi prezinte rochia de mireasă</title>
-        <link>https://www.digi24.ro/magazin/timp-liber/showbiz/taylor-swift-reactioneaza-dur-la-cererile-insistente-ale-fanilor-sa-si-prezinte-rochia-de-mireasa-4063003</link>
-        <description>Cântăreaţa americană Taylor Swift a asociat solicitările insistente ale publicului de a-şi prezenta rochia de mireasă cu practicile de „judecare şi evaluare a femeilor".</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/magazin/timp-liber/showbiz/taylor-swift-reactioneaza-dur-la-cererile-insistente-ale-fanilor-sa-si-prezinte-rochia-de-mireasa-4063003</guid>
-        <pubDate>Wed, 02 Dec 2026 20:50:57 +0000</pubDate>
     </item>
 </channel>
 </rss>
