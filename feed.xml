@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Fri, 04 Dec 2026 01:01:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:01:24 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Capcana în care cad partidele tradiționale când „fură“ ideile radicalilor. Expert: „Copia e întotdeauna mai puțin credibilă decât originalul“</title>
+        <link>https://adevarul.ro/securitate-si-aparare/capcana-in-care-cad-partidele-traditionale-cand-2576359.html</link>
+        <description>Când partidele mari încearcă să copieze retorica radicalilor, cad într-o capcană periculoasă. Politologul Sorina Soare și sociologul Daniel Sandu analizează de ce cetățenii nu caută o copie, ci o alternativă reală, și cum s-a mutat bătălia politică la firul ierbii.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/securitate-si-aparare/capcana-in-care-cad-partidele-traditionale-cand-2576359.html</guid>
+        <pubDate>Fri, 04 Dec 2026 01:12:25 +0000</pubDate>
+    </item>
     <item>
         <title>Tehnicile tradiționale de preparare a iaurtului, incluse în patrimoniul cultural imaterial UNESCO la iniţiativa României, Bulgariei şi Turciei</title>
         <link>https://www.libertatea.ro/stiri/tehnici-traditionale-preparare-iaurt-incluse-patrimoniul-cultural-imaterial-unesco-initiativa-romania-bulgaria-turcia-h8blm0k</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/externe/aproape-jumatate-dintre-locuitorii-unei-tari-nato-care-are-granita-cu-rusia-nu-cred-ca-americanii-le-ar-sari-in-ajutor-23854053</guid>
         <pubDate>Thu, 03 Dec 2026 19:38:48 +0000</pubDate>
-    </item>
-    <item>
-        <title>Horoscop 4 decembrie 2026. Capricornii trebuie să fie atenți la persoanele din jur, iar Berbecii încheie o etapă importantă</title>
-        <link>https://www.mediafax.ro/life-inedit/horoscop-4-decembrie-2026-capricornii-trebuie-sa-fie-atenti-la-persoanele-din-jur-iar-berbecii-incheie-o-etapa-importanta-23854055</link>
-        <description>Capricornii sunt sfătuiți să fie atenți la persoanele în care au încredere și să verifice informațiile importante, în timp ce Berbecii încheie o etapă semnificativă. Peștii ar putea transforma o idee într-un proiect concret.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/life-inedit/horoscop-4-decembrie-2026-capricornii-trebuie-sa-fie-atenti-la-persoanele-din-jur-iar-berbecii-incheie-o-etapa-importanta-23854055</guid>
-        <pubDate>Thu, 03 Dec 2026 19:56:06 +0000</pubDate>
     </item>
 </channel>
 </rss>
