@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Thu, 03 Dec 2026 23:01:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:01:24 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>SUA pregătesc reguli mai simple pentru exporturile de armament către aliați. Coreea de Sud, printre beneficiari</title>
+        <link>https://www.mediafax.ro/externe/sua-pregatesc-reguli-mai-simple-pentru-exporturile-de-armament-catre-aliati-coreea-de-sud-printre-beneficiari-23854089</link>
+        <description>Administrația Trump intenționează să introducă în perioada următoare un nou mecanism de autorizare a exporturilor de echipamente militare către aliații de încredere ai Statelor Unite, pentru a simplifica și accelera transferurile de armament, a declarat joi un oficial al Departamentului de Stat.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/sua-pregatesc-reguli-mai-simple-pentru-exporturile-de-armament-catre-aliati-coreea-de-sud-printre-beneficiari-23854089</guid>
+        <pubDate>Thu, 03 Dec 2026 23:29:11 +0000</pubDate>
+    </item>
+    <item>
+        <title>De ce nu mai vor firmele să facă afaceri cu statul român. Antreprenor: „Constructorul nu poate deveni bancă, suportând penalități”</title>
+        <link>https://adevarul.ro/stiri-interne/societate/de-ce-nu-mai-vor-firmele-sa-faca-afaceri-cu-statul-2576318.html</link>
+        <description>Aproape jumătate dintre contractele publice analizate de Comisia Europeană în România în 2025 au fost atribuite unui singur ofertant. Întârzierile la plată, condițiile restrictive de participare și riscurile financiare îi determină pe unii antreprenori să prefere contractele cu mediul privat.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-interne/societate/de-ce-nu-mai-vor-firmele-sa-faca-afaceri-cu-statul-2576318.html</guid>
+        <pubDate>Thu, 03 Dec 2026 23:11:25 +0000</pubDate>
+    </item>
     <item>
         <title>Nouă variantă a COVID-19, în mai multe țări. Cât de mare este riscul Perijove pentru populație</title>
         <link>https://adevarul.ro/stiri-interne/sanatate/noua-varianta-a-covid-19-in-mai-multe-tari-cat-2576315.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/externe/falsa-si-complet-nefondata-trump-neaga-informatia-potrivit-careia-ar-intentiona-sa-l-demita-pe-pete-hegseth-23854013</guid>
         <pubDate>Thu, 03 Dec 2026 18:08:48 +0000</pubDate>
-    </item>
-    <item>
-        <title>România, printre țările care pot primi sprijin european pentru migrație. Miniștrii de Interne, acord privind Fondul de solidaritate pentru 2027</title>
-        <link>https://www.mediafax.ro/externe/romania-printre-tarile-care-pot-primi-sprijin-european-pentru-migratie-ministrii-de-interne-acord-privind-fondul-de-solidaritate-pentru-2027-23854016</link>
-        <description>România se numără printre cele 15 state ale Uniunii Europene aflate în risc de presiuni migratorii, care vor avea acces prioritar la sprijin european în cadrul Fondului de solidaritate pentru 2027.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/externe/romania-printre-tarile-care-pot-primi-sprijin-european-pentru-migratie-ministrii-de-interne-acord-privind-fondul-de-solidaritate-pentru-2027-23854016</guid>
-        <pubDate>Thu, 03 Dec 2026 18:03:30 +0000</pubDate>
-    </item>
-    <item>
-        <title>Ce au cerut consumatorii autorităților reunite în comitetul interinstituțional care ar urma să decidă cum se formează prețul energiei în această iarnă. Ce urmează – SURSE</title>
-        <link>https://www.mediafax.ro/economic/ce-au-cerut-consumatorii-autoritatilor-reunite-in-comitetul-interinstitutional-care-ar-urma-sa-decida-cum-se-formeaza-pretul-energiei-in-aceasta-iarna-ce-urmeaza-surse-23854022</link>
-        <description>Consumatorii care au participat la discuțiile Comitetului interinstituţional constituit oficial săptămâna trecută pentru identificarea soluţiilor privind accesibilitatea preţurilor la energie electrică şi gaze naturale în perioada sezonului rece 2026-2027 au transmis oficialilor, în esență, cinci măsuri care ar putea reduce facturile cu ponderi de 0,6% la 10%, conform informațiilor Mediafax de la surse apropiate consultărilor.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/economic/ce-au-cerut-consumatorii-autoritatilor-reunite-in-comitetul-interinstitutional-care-ar-urma-sa-decida-cum-se-formeaza-pretul-energiei-in-aceasta-iarna-ce-urmeaza-surse-23854022</guid>
-        <pubDate>Thu, 03 Dec 2026 18:13:51 +0000</pubDate>
     </item>
 </channel>
 </rss>
