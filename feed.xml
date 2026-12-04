@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Fri, 04 Dec 2026 02:01:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:01:21 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Dronele „Shahed” se transformă în rachete. De ce sistemele de protecție ale Kievului nu mai garantează siguranța capitalei</title>
+        <link>https://adevarul.ro/stiri-externe/europa/dronele-shahed-se-transforma-in-rachete-de-ce-2576396.html</link>
+        <description>Rusia își adaptează dronele de atac pentru a ocoli sistemele ucrainene de apărare antiaeriană, folosind inclusiv navigație optică autonomă și motoare cu reacție.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/dronele-shahed-se-transforma-in-rachete-de-ce-2576396.html</guid>
+        <pubDate>Fri, 04 Dec 2026 02:07:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Germania, transformată în țintă electorală de principalii candidați la președinția Franței. Parteneriatul Paris-Berlin, sub presiune</title>
+        <link>https://adevarul.ro/stiri-externe/europa/germania-transformata-in-tinta-electorala-de-2576362.html</link>
+        <description>Marine Le Pen și Jean-Luc Mélenchon, doi dintre principalii favoriți ai alegerilor prezidențiale din Franța, au transformat Germania într-o țintă a discursului electoral.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/germania-transformata-in-tinta-electorala-de-2576362.html</guid>
+        <pubDate>Fri, 04 Dec 2026 02:33:25 +0000</pubDate>
+    </item>
     <item>
         <title>Capcana în care cad partidele tradiționale când „fură“ ideile radicalilor. Expert: „Copia e întotdeauna mai puțin credibilă decât originalul“</title>
         <link>https://adevarul.ro/securitate-si-aparare/capcana-in-care-cad-partidele-traditionale-cand-2576359.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/justitie/seful-diicot-despre-dosarul-lui-calin-georgescu-12-comisii-rogatorii-internationale-si-anchete-in-cinci-tari-in-ce-tara-au-fost-blocati-banii-23854046</guid>
         <pubDate>Thu, 03 Dec 2026 19:03:13 +0000</pubDate>
-    </item>
-    <item>
-        <title>Jensen Huang le-a spus senatorilor americani că cipurile Nvidia au ajuns în China prin contrabandă</title>
-        <link>https://www.g4media.ro/jensen-huang-le-a-spus-senatorilor-americani-ca-cipurile-nvidia-au-ajuns-in-china-prin-contrabanda.html</link>
-        <description>CEO-ul Nvidia, Jensen Huang, a declarat joi, în cadrul unei audieri într-o comisie a Senatului SUA, că nu i-a furnizat niciodată informaţii sensibile sau confidenţiale lui Alice Huang, o femeie de afaceri şi client al companiei cu care a avut o relaţie extraconjugală, relatează Agerpres. Senatorii au făcut presiuni asupra lui Jensen Huang să spună…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/jensen-huang-le-a-spus-senatorilor-americani-ca-cipurile-nvidia-au-ajuns-in-china-prin-contrabanda.html</guid>
-        <pubDate>Thu, 03 Dec 2026 19:47:01 +0000</pubDate>
-    </item>
-    <item>
-        <title>Aproape jumătate dintre locuitorii unei țări NATO, care are graniță cu Rusia, nu cred că americanii le-ar sări în ajutor</title>
-        <link>https://www.mediafax.ro/externe/aproape-jumatate-dintre-locuitorii-unei-tari-nato-care-are-granita-cu-rusia-nu-cred-ca-americanii-le-ar-sari-in-ajutor-23854053</link>
-        <description>Aproape jumătate dintre locuitorii unei țări NATO, care are graniță cu Rusia, nu cred că americanii le-ar sări în ajutor în cazul unui atac rusesc. Rezultatul sondajului evidențiază modul în care din ce în ce mai mulți europeni se raportează la Administrația Trump.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/externe/aproape-jumatate-dintre-locuitorii-unei-tari-nato-care-are-granita-cu-rusia-nu-cred-ca-americanii-le-ar-sari-in-ajutor-23854053</guid>
-        <pubDate>Thu, 03 Dec 2026 19:38:48 +0000</pubDate>
     </item>
 </channel>
 </rss>
