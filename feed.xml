@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:01:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:01:20 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Un avion de vânătoare F-16 s-a prăbușit în apropierea Strâmtorii Ormuz. Pilotul a fost salvat de o ambarcațiune americană fără echipaj</title>
+        <link>https://www.mediafax.ro/externe/un-avion-de-vanatoare-f-16-s-a-prabusit-in-apropierea-stramtorii-ormuz-pilotul-a-fost-salvat-de-o-ambarcatiune-americana-fara-echipaj-23854595</link>
+        <description>Un avion de vânătoare F-16 s-a prăbușit vineri în apropierea Strâmtorii Ormuz, iar pilotul a fost salvat de o ambarcațiune americană fără echipaj, relatează The Wall Street Journal, citând persoane familiarizate cu situația.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/un-avion-de-vanatoare-f-16-s-a-prabusit-in-apropierea-stramtorii-ormuz-pilotul-a-fost-salvat-de-o-ambarcatiune-americana-fara-echipaj-23854595</guid>
+        <pubDate>Sat, 05 Dec 2026 00:23:16 +0000</pubDate>
+    </item>
     <item>
         <title>Arabia Saudită anunță interceptarea unei rachete balistice lansate de rebelii houthi spre Riad</title>
         <link>https://www.mediafax.ro/externe/arabia-saudita-anunta-interceptarea-unei-rachete-balistice-lansate-de-rebelii-houthi-spre-riad-23854593</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">G4Media</source>
         <guid isPermaLink="true">https://www.g4media.ro/interviu-andrei-muraru-ambasadorul-romaniei-in-sua-polonia-este-in-mod-clar-in-avantaj-in-privinta-reasezarii-trupelor-americane-sunt-foarte-sceptic-privind-intrarea-in-visa-waiver-in-urmatorii-do.html</guid>
         <pubDate>Fri, 04 Dec 2026 19:02:55 +0000</pubDate>
-    </item>
-    <item>
-        <title>„Europa riscă să protejeze piața țigărilor”, avertizează experții. Piețele ilicite, stimulate de reglementările UE în domeniul tutunului</title>
-        <link>https://adevarul.ro/economie/europa-risca-sa-protejeze-piata-tigarilor-2576679.html</link>
-        <description>„În fiecare an, comerțul ilicit cu tutun generează pierderi de venituri bugetare de 13 miliarde de euro.”, estimează specialiștii prezenți la webinarul „Reglementare bazată pe dovezi: integrarea științei și a consultării publice în politica europeană”, organizat pe 19 noiembrie 2026 de SCOHRE</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/economie/europa-risca-sa-protejeze-piata-tigarilor-2576679.html</guid>
-        <pubDate>Fri, 04 Dec 2026 19:44:30 +0000</pubDate>
     </item>
 </channel>
 </rss>
