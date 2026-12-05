@@ -5,8 +5,48 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:01:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:01:23 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Pasager pe cea mai lungă cursă aeriană din lume: „Vederea mâncării îmi provoca greață“. Călătoria durează 29 de ore, cu escală</title>
+        <link>https://adevarul.ro/stil-de-viata/magazin/pasager-pe-cea-mai-lunga-cursa-aeriana-din-lume-2576539.html</link>
+        <description>Cel mai lung zbor comercial direct din lume leagă Shanghai (China) de Buenos Aires (Argentina), cu o escală în Auckland (Noua Zeelandă), și durează până la 29 de ore. Experiențele relatate de un pasager care a zburat la clasa economică arată cât de solicitantă este o astfel de călătorie.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/pasager-pe-cea-mai-lunga-cursa-aeriana-din-lume-2576539.html</guid>
+        <pubDate>Sat, 05 Dec 2026 02:03:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Contestat la Washington, admirat în China. Cum a ajuns șeful Nvidia în centrul rivalității dintre cele mai mari economii ale lumii</title>
+        <link>https://adevarul.ro/stiri-externe/contestat-la-washington-admirat-in-china-cum-a-2576602.html</link>
+        <description>Cu toate acestea, simpatia de care se bucură în China s-ar putea dovedi insuficientă pentru a-i proteja interesele comerciale. Presiunile tot mai mari de la Washington îi lasă din ce în ce mai puțin spațiu de manevră.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/contestat-la-washington-admirat-in-china-cum-a-2576602.html</guid>
+        <pubDate>Sat, 05 Dec 2026 02:39:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Un bărbat belgian a fost condamnat la un an de închisoare pentru negarea Holocaustului și amenințări antisemite</title>
+        <link>https://www.g4media.ro/un-barbat-belgian-a-fost-condamnat-la-un-an-de-inchisoare-pentru-negarea-holocaustului-si-amenintari-antisemite.html</link>
+        <description>Tribunalul penal din Namur, în sudul Belgiei, a condamnat vineri un locuitor din zonă la un an de închisoare cu executare pentru negarea Holocaustului, hărțuire și amenințări antisemite, a relatat agenția de știri belgiană Belga, citată de Jerusalem Post. . Cazul a vizat incidente petrecute pe 3 iunie 2022, când bărbatul a desenat svastici în…</description>
+        <source url="https://azinews.ro/feed.xml">G4Media</source>
+        <guid isPermaLink="true">https://www.g4media.ro/un-barbat-belgian-a-fost-condamnat-la-un-an-de-inchisoare-pentru-negarea-holocaustului-si-amenintari-antisemite.html</guid>
+        <pubDate>Sat, 05 Dec 2026 02:35:44 +0000</pubDate>
+    </item>
+    <item>
+        <title>Ioana și Ilie Năstase, scandal în fața blocului din Mamaia: „Ăla-i amantul tău! Te-am văzut, am auzit tot!”</title>
+        <link>https://www.libertatea.ro/entertainment/ioana-si-ilie-nastase-scandal-in-fata-blocului-din-mamaia-4990171</link>
+        <description>Un scandal de proporții ar fi avut loc între Ioana și Ilie Năstase în fața blocului din Mamaia. Fostul mare jucător de tenis i-ar fi reproșat soției că are o relație extraconjugală.</description>
+        <source url="https://azinews.ro/feed.xml">Libertatea</source>
+        <guid isPermaLink="true">https://www.libertatea.ro/entertainment/ioana-si-ilie-nastase-scandal-in-fata-blocului-din-mamaia-4990171</guid>
+        <pubDate>Sat, 05 Dec 2026 00:01:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Un agent ICE a împușcat un bărbat în Texas, în timpul unei operațiuni de imigrație. Victima este în stare critică</title>
+        <link>https://www.mediafax.ro/externe/un-agent-ice-a-impuscat-un-barbat-in-texas-in-timpul-unei-operatiuni-de-imigratie-victima-este-in-stare-critica-23854599</link>
+        <description>Un agent al Serviciului american pentru Imigrare și Control Vamal (ICE) a împușcat și rănit un bărbat în San Antonio, statul Texas, în timpul unei operațiuni desfășurate vineri. Incidentul este cel mai recent dintr-o serie de astfel de cazuri înregistrate în SUA, pe fondul campaniei de deportări în masă promovate de președintele Donald Trump.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/un-agent-ice-a-impuscat-un-barbat-in-texas-in-timpul-unei-operatiuni-de-imigratie-victima-este-in-stare-critica-23854599</guid>
+        <pubDate>Sat, 05 Dec 2026 02:15:44 +0000</pubDate>
+    </item>
     <item>
         <title>Adevărul istoric despre Sfântul Nicolae. A fost un copil bogat care a devenit un înger al săracilor</title>
         <link>https://adevarul.ro/stil-de-viata/magazin/adevarul-istoric-despre-sfantul-nicolae-a-fost-un-2576659.html</link>
@@ -446,46 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Libertatea</source>
         <guid isPermaLink="true">https://www.libertatea.ro/stiri/poti-fi-inregistrat-dupa-ce-ai-trecut-de-radar-cnair-a-instalat-138-de-echipamente-de-calmare-a-traficului-fy0wmtn</guid>
         <pubDate>Fri, 04 Dec 2026 19:56:42 +0000</pubDate>
-    </item>
-    <item>
-        <title>Dmitri Peskov susține că „apelul” dintre Burnham și Macron arată că cele două state și-ar dori continuarea războiului. Franța și Marea Britanie acuză Rusia de dezinformare</title>
-        <link>https://www.mediafax.ro/externe/dmitri-peskov-sustine-ca-apelul-dintre-burnham-si-macron-arata-ca-cele-doua-state-si-ar-dori-continuarea-razboiului-franta-si-marea-britanie-acuza-rusia-de-dezinformare-23854517</link>
-        <description>Marea Britanie și Franța au respins vineri acuzațiile privind o presupusă convorbire telefonică dintre liderii lor, care ar fi arătat o intenție de menținere a războiului din Ucraina. Rusia a prezentat „apelul” drept un motiv pentru a exclude țările europene din negocierile de pace.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/externe/dmitri-peskov-sustine-ca-apelul-dintre-burnham-si-macron-arata-ca-cele-doua-state-si-ar-dori-continuarea-razboiului-franta-si-marea-britanie-acuza-rusia-de-dezinformare-23854517</guid>
-        <pubDate>Fri, 04 Dec 2026 20:29:30 +0000</pubDate>
-    </item>
-    <item>
-        <title>Horoscop 5 decembrie 2026. Scorpionii pot avea o senzație de urgență, ca și cum problemele nerezolvate ar trebui abordate acum ori niciodată</title>
-        <link>https://www.libertatea.ro/lifestyle/horoscop-azi-5-decembrie-2026-jkrgybz</link>
-        <description>Horoscop 5 decembrie 2026. Citește horoscopul de azi pentru zodia ta. Pe Libertatea găsești Horoscop zilnic cu previziuni în dragoste, bani sau sănătate. Află ce îți rezervă astrele pentru ziua de azi.</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/lifestyle/horoscop-azi-5-decembrie-2026-jkrgybz</guid>
-        <pubDate>Fri, 04 Dec 2026 19:50:12 +0000</pubDate>
-    </item>
-    <item>
-        <title>Un judecător american aprobă închiderea Centrului Kennedy pentru renovările cerute de Donald Trump</title>
-        <link>https://www.digi24.ro/stiri/externe/un-judecator-american-aproba-inchiderea-centrului-kennedy-pentru-renovarile-cerute-de-donald-trump-4066315</link>
-        <description>Un judecător federal din Washington a autorizat, vineri, consiliul de administrație al Centrului John F. Kennedy pentru Artele Spectacolului să închidă clădirea principală a centrului în vederea unor lucrări de renovare, o victorie pentru președintele Donald Trump, care urmărește să lase o amprentă arhitecturală durabilă asupra capitalei naționale, notează Reuters.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/un-judecator-american-aproba-inchiderea-centrului-kennedy-pentru-renovarile-cerute-de-donald-trump-4066315</guid>
-        <pubDate>Fri, 04 Dec 2026 20:15:28 +0000</pubDate>
-    </item>
-    <item>
-        <title>Democrații au atins pragul istoric de 260 de mandate în Camera Reprezentanților, cea mai amplă majoritate din Congresul SUA din ultimii 36 de ani</title>
-        <link>https://www.libertatea.ro/stiri/alegeri-congres-sua-2026-democratii-obtin-260-de-mandate-in-camera-reprezentantilor-664768h</link>
-        <description>Partidul Democrat a atins pragul simbolic de 260 de mandate în Camera Reprezentanților, obținând astfel cea mai amplă majoritate în această cameră a Congresului Statelor Unite de la alegerile din 1990 încoace, relatează AFP.</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/stiri/alegeri-congres-sua-2026-democratii-obtin-260-de-mandate-in-camera-reprezentantilor-664768h</guid>
-        <pubDate>Fri, 04 Dec 2026 18:57:57 +0000</pubDate>
-    </item>
-    <item>
-        <title>Producătorii de energie verde, revoltați împotriva prețurilor mici: „Soarele nu strălucește noaptea”</title>
-        <link>https://www.libertatea.ro/stiri/producatorii-de-energie-verde-revoltati-impotriva-preturilor-mici-soarele-nu-straluceste-noaptea-9gtyqsf</link>
-        <description>Asociația Industriei Fotovoltaice și a Stocării (PSR), Asociația Română pentru Energie Eoliană (RWEA) și Organizația Patronală a Producătorilor de Energie din Surse Regenerabile (PATRES), reprezentând membri cu o putere instalată de peste 8 GW, se opun ferm reintroducerii unui mecanism de achiziție centralizată a energiei electrice (MACEE) pentru anul 2027 și solicită retragerea proiectului de Ordonanță de Urgență de către ministerul de resort.</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/stiri/producatorii-de-energie-verde-revoltati-impotriva-preturilor-mici-soarele-nu-straluceste-noaptea-9gtyqsf</guid>
-        <pubDate>Fri, 04 Dec 2026 19:17:17 +0000</pubDate>
     </item>
 </channel>
 </rss>
