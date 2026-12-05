@@ -5,8 +5,40 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sat, 05 Dec 2026 01:01:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:01:34 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Adevărul istoric despre Sfântul Nicolae. A fost un copil bogat care a devenit un înger al săracilor</title>
+        <link>https://adevarul.ro/stil-de-viata/magazin/adevarul-istoric-despre-sfantul-nicolae-a-fost-un-2576659.html</link>
+        <description>Sfântul Nicolae a fost un personaj istoric cât se poate de real. A trăit în primele secole ale veacului creștin și a fost episcop în Asia Mică. A fost sanctificat datorită faptelor sale de milostenie și a minunilor săvârșite în timpul vieții.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/adevarul-istoric-despre-sfantul-nicolae-a-fost-un-2576659.html</guid>
+        <pubDate>Sat, 05 Dec 2026 01:51:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Nvidia amână raportarea financiară către autoritățile americane, pe fondul anchetei care îl vizează pe Jensen Huang</title>
+        <link>https://www.mediafax.ro/externe/nvidia-amana-raportarea-financiara-catre-autoritatile-americane-pe-fondul-anchetei-care-il-vizeaza-pe-jensen-huang-23854597</link>
+        <description>Nvidia a anunțat că va întârzia depunerea raportului financiar trimestrial la Comisia pentru Valori Mobiliare și Burse din SUA (SEC), invocând ancheta internă a consiliului de administrație care îl vizează pe directorul general Jensen Huang și posibile încălcări ale regulilor privind exporturile de cipuri. Acțiunile companiei au scăzut după anunț, în contextul mai multor investigații federale și al întrebărilor privind conducerea și guvernanța producătorului de procesoare AI.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/nvidia-amana-raportarea-financiara-catre-autoritatile-americane-pe-fondul-anchetei-care-il-vizeaza-pe-jensen-huang-23854597</guid>
+        <pubDate>Sat, 05 Dec 2026 01:36:37 +0000</pubDate>
+    </item>
+    <item>
+        <title>FCSB, victorie fără emoții la Ovidiu cu Farul Constanța (2-0)</title>
+        <link>https://www.g4media.ro/fcsb-victorie-fara-emotii-la-ovidiu-cu-farul-constanta-2-0.html</link>
+        <description>FCSB a înregistrat al treilea succes consecutiv vineri seară la Ovidiu, în fața formației Farul Constanța, scor 2-0, în debutul etapi cu numărul 18 din Superliga României. Alexandru Stoian a deschis scorul în minutul 39 cu un șut plasat care l-a surprins pe portarul Rafael Munteanu. Golul al doilea al grupării antrenate de Laurențiu Reghecampf…</description>
+        <source url="https://azinews.ro/feed.xml">G4Media</source>
+        <guid isPermaLink="true">https://www.g4media.ro/fcsb-victorie-fara-emotii-la-ovidiu-cu-farul-constanta-2-0.html</guid>
+        <pubDate>Sat, 05 Dec 2026 01:59:13 +0000</pubDate>
+    </item>
+    <item>
+        <title>Niciun Crăciun fără „Singur Acasă“. Când este difuzată la TV seria favorită de Sărbători</title>
+        <link>https://adevarul.ro/showbiz/tv/niciun-craciun-fara-singur-acasa-cand-este-2576634.html</link>
+        <description>Populara serie de filme „Singur Acasă“ revine pe micile ecrane ale românilor în luna decembrie şi, ca în fiecare an, ne introduce în atmosfera sărbătorilor de iarnă.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/showbiz/tv/niciun-craciun-fara-singur-acasa-cand-este-2576634.html</guid>
+        <pubDate>Sat, 05 Dec 2026 01:11:25 +0000</pubDate>
+    </item>
     <item>
         <title>Un avion de vânătoare F-16 s-a prăbușit în apropierea Strâmtorii Ormuz. Pilotul a fost salvat de o ambarcațiune americană fără echipaj</title>
         <link>https://www.mediafax.ro/externe/un-avion-de-vanatoare-f-16-s-a-prabusit-in-apropierea-stramtorii-ormuz-pilotul-a-fost-salvat-de-o-ambarcatiune-americana-fara-echipaj-23854595</link>
@@ -454,38 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Libertatea</source>
         <guid isPermaLink="true">https://www.libertatea.ro/stiri/producatorii-de-energie-verde-revoltati-impotriva-preturilor-mici-soarele-nu-straluceste-noaptea-9gtyqsf</guid>
         <pubDate>Fri, 04 Dec 2026 19:17:17 +0000</pubDate>
-    </item>
-    <item>
-        <title>Ministrul Nazare spune când ar putea adopta România moneda euro: „Avem nevoie de o foaie de parcurs credibilă”</title>
-        <link>https://www.digi24.ro/stiri/economie/finante-economie/ministrul-nazare-spune-cand-ar-putea-adopta-romania-moneda-euro-avem-nevoie-de-o-foaie-de-parcurs-credibila-4066275</link>
-        <description>România are propriile argumente, interese şi soluţii de pus pe masa dezbaterilor critice europene, iar continuarea consolidării fiscale şi ieşirea din procedura de deficit excesiv până în 2030 ne-ar permite să avem un orizont realist de aderare la zona euro în 2034-2035, afirmă ministrul Finanţelor, Alexandru Nazare, potrivit Agerpres.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/economie/finante-economie/ministrul-nazare-spune-cand-ar-putea-adopta-romania-moneda-euro-avem-nevoie-de-o-foaie-de-parcurs-credibila-4066275</guid>
-        <pubDate>Fri, 04 Dec 2026 19:39:04 +0000</pubDate>
-    </item>
-    <item>
-        <title>Printre puținele țări UE care acceptă relocări fizice: România va primi 949 de migranți în 2027</title>
-        <link>https://adevarul.ro/economie/printre-putinele-tari-ue-care-accepta-relocari-2576585.html</link>
-        <description>România s-a angajat să contribuie prin relocări la mecanismul european de solidaritate pentru migrație în 2027. Un patronat cere autorităților să anunțe unde vor fi primite persoanele și ce costuri va presupune integrarea lor.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/economie/printre-putinele-tari-ue-care-accepta-relocari-2576585.html</guid>
-        <pubDate>Fri, 04 Dec 2026 19:17:23 +0000</pubDate>
-    </item>
-    <item>
-        <title>Lovitură majoră în America. John Bolton, fostul aliat al lui Trump, condamnat la 6 luni de închisoare. Reacția președintelui SUA</title>
-        <link>https://adevarul.ro/stiri-externe/sua/lovitura-majora-in-america-john-bolton-fostul-2576677.html</link>
-        <description>John Bolton, fost consilier pentru securitate națională al lui Donald Trump și devenit ulterior un critic al acestuia, a fost condamnat vineri la șase luni de închisoare cu executare. Fostul oficial a recunoscut că a păstrat ilegal informații clasificate.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/sua/lovitura-majora-in-america-john-bolton-fostul-2576677.html</guid>
-        <pubDate>Fri, 04 Dec 2026 19:42:48 +0000</pubDate>
-    </item>
-    <item>
-        <title>INTERVIU Andrei Muraru, ambasadorul României în SUA: Polonia este în mod clar în avantaj în privința reașezării trupelor americane / Sunt foarte sceptic privind intrarea în Visa Waiver în următorii do</title>
-        <link>https://www.g4media.ro/interviu-andrei-muraru-ambasadorul-romaniei-in-sua-polonia-este-in-mod-clar-in-avantaj-in-privinta-reasezarii-trupelor-americane-sunt-foarte-sceptic-privind-intrarea-in-visa-waiver-in-urmatorii-do.html</link>
-        <description>Ambasadorul României în Statele Unite, Andrei Muraru, a declarat, vineri, într-un interviu acordat G4Media la Washington, că este sceptic față de accesul României în programul Visa Waiver în următorii doi ani, acuzând Washingtonul că nu și-a respectat angajamentele asumate. Diplomatul român explică, în interviu, de ce Polonia are un avantaj net în fața României în…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/interviu-andrei-muraru-ambasadorul-romaniei-in-sua-polonia-este-in-mod-clar-in-avantaj-in-privinta-reasezarii-trupelor-americane-sunt-foarte-sceptic-privind-intrarea-in-visa-waiver-in-urmatorii-do.html</guid>
-        <pubDate>Fri, 04 Dec 2026 19:02:55 +0000</pubDate>
     </item>
 </channel>
 </rss>
