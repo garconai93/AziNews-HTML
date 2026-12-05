@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:51:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:01:20 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Femeie răpită din parcarea unui magazin din Pitești. Motivul incredibil pentru care a fost luată cu forța</title>
+        <link>https://adevarul.ro/stiri-locale/pitesti/femeie-rapita-din-parcarea-unui-magazin-din-2576795.html</link>
+        <description>O femeie de 30 de ani a fost luată cu forța dintr-un autoturism, într-o parcare din municipiul Pitești, și urcată într-o altă mașină de trei femei și un bărbat.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-locale/pitesti/femeie-rapita-din-parcarea-unui-magazin-din-2576795.html</guid>
+        <pubDate>Sat, 05 Dec 2026 13:57:45 +0000</pubDate>
+    </item>
+    <item>
+        <title>AUR vrea educație digitală în școli încă de acum! Statul român amână implementarea cursurilor, deși 44% dintre elevi folosesc AI</title>
+        <link>https://www.mediafax.ro/politic/aur-vrea-educatie-digitala-in-scoli-inca-de-acum-statul-roman-amana-implementarea-cursurilor-desi-44-dintre-elevi-folosesc-ai-23854738</link>
+        <description>Comisia de Cercetare AUR propune introducerea inteligenței artificiale în școli prin module adaptate vârstei elevilor, pregătirea profesorilor, acces egal la tehnologie și reguli clare de utilizare.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/politic/aur-vrea-educatie-digitala-in-scoli-inca-de-acum-statul-roman-amana-implementarea-cursurilor-desi-44-dintre-elevi-folosesc-ai-23854738</guid>
+        <pubDate>Sat, 05 Dec 2026 13:54:53 +0000</pubDate>
+    </item>
     <item>
         <title>Doi bărbați, arestați de polițiști după ce ar fi furat din easybox produse de 26.400 de lei</title>
         <link>https://www.mediafax.ro/social/doi-barbati-arestati-de-politisti-dupa-ce-ar-fi-furat-din-easybox-produse-de-26-400-de-lei-23854723</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/stiri-interne/evenimente/copii-romani-convinsi-sa-isi-omoare-animalele-de-2576783.html</guid>
         <pubDate>Sat, 05 Dec 2026 12:38:09 +0000</pubDate>
-    </item>
-    <item>
-        <title>Dan Motreanu cere PSD să renunțe la majorarea taxelor locale: „Este suficient să vă respectați propriile promisiuni”</title>
-        <link>https://adevarul.ro/politica/dan-motreanu-cere-psd-sa-renunte-la-majorarea-2576781.html</link>
-        <description>Secretarul general al PNL, Dan Motreanu, solicită PSD să renunțe la prevederile privind indexarea obligatorie a unor taxe și impozite locale, introduse într-o ordonanță de urgență referitoare la sistemul de sănătate.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/politica/dan-motreanu-cere-psd-sa-renunte-la-majorarea-2576781.html</guid>
-        <pubDate>Sat, 05 Dec 2026 12:42:37 +0000</pubDate>
-    </item>
-    <item>
-        <title>Avarie la rețeaua de apă din Sectorul 6: străzi blocate și mașini sub apă. Intervenție de urgență a autorităților</title>
-        <link>https://www.digi24.ro/stiri/actualitate/social/avarie-la-reteaua-de-apa-din-sectorul-6-strazi-blocate-si-masini-sub-apa-interventie-de-urgenta-a-autoritatilor-4066801</link>
-        <description>Avarie majoră în Sectorul 6 din București București. O porțiune de câțiva zeci de metri a fost inundată, iar apa a depășit roțile mașinilor din cartierul Drumul Taberei. Conform unui răspuns al primăriei pentru Digi24, problema este cauzată de o avarie la rețeaua principală de alimentare cu apă a unui bloc din zonă.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/social/avarie-la-reteaua-de-apa-din-sectorul-6-strazi-blocate-si-masini-sub-apa-interventie-de-urgenta-a-autoritatilor-4066801</guid>
-        <pubDate>Sat, 05 Dec 2026 12:11:33 +0000</pubDate>
     </item>
 </channel>
 </rss>
