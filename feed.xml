@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:01:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:01:22 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Arabia Saudită anunță interceptarea unei rachete balistice lansate de rebelii houthi spre Riad</title>
+        <link>https://www.mediafax.ro/externe/arabia-saudita-anunta-interceptarea-unei-rachete-balistice-lansate-de-rebelii-houthi-spre-riad-23854593</link>
+        <description>Arabia Saudită a interceptat și distrus o rachetă balistică lansată de rebelii houthi în direcția regiunii Riad, a anunțat sâmbătă dimineață coaliția condusă de saudiți. Incidentul are loc pe fondul intensificării confruntărilor dintre cele două tabere și al tensiunilor tot mai mari din regiune.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/arabia-saudita-anunta-interceptarea-unei-rachete-balistice-lansate-de-rebelii-houthi-spre-riad-23854593</guid>
+        <pubDate>Fri, 04 Dec 2026 23:45:39 +0000</pubDate>
+    </item>
+    <item>
+        <title>Simpla cină, transformată în spectacol pentru simțuri. Experiențe inedite în gastronomie, pe întreg mapamondul</title>
+        <link>https://adevarul.ro/stil-de-viata/magazin/simpla-cina-transformata-in-spectacol-pentru-2576307.html</link>
+        <description>De la mese interactive și proiecții 3D la restaurante subacvatice, cine în întuneric total și călătorii culinare prin universuri imaginare, lumea gastronomiei propune un nou mod de a lua masa: nu mai este vorba doar despre ce avem în farfurie, ci despre atmosferă, poveşti şi chiar numere de magie.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/simpla-cina-transformata-in-spectacol-pentru-2576307.html</guid>
+        <pubDate>Fri, 04 Dec 2026 23:22:25 +0000</pubDate>
+    </item>
     <item>
         <title>Adrian Toni Neacșu îl acuză pe Luca Niculescu că a semnat o numire ilegală în Guvern. Ce incompatibilitate reclamă fostul judecător</title>
         <link>https://www.mediafax.ro/politic/adrian-toni-neacsu-il-acuza-pe-luca-niculescu-ca-a-semnat-o-numire-ilegala-in-guvern-ce-incompatibilitate-reclama-fostul-judecator-23854589</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/economie/europa-risca-sa-protejeze-piata-tigarilor-2576679.html</guid>
         <pubDate>Fri, 04 Dec 2026 19:44:30 +0000</pubDate>
-    </item>
-    <item>
-        <title>Genealogia sinistră a Experimentului Pitești care a îngrozit lumea. Până și sovieticii s-au dezis de el</title>
-        <link>https://adevarul.ro/stil-de-viata/magazin/genealogia-sinistra-a-experimentului-pitesti-care-2576406.html</link>
-        <description>Experimentul Pitești a fost cea mai violentă acțiune de „reeducare” și spălare pe creier din blocul comunist european. A fost realizat de comuniști pe baza unor materiale „didactice” rusești și a experienței poliției politice sovietice.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/genealogia-sinistra-a-experimentului-pitesti-care-2576406.html</guid>
-        <pubDate>Fri, 04 Dec 2026 19:55:04 +0000</pubDate>
-    </item>
-    <item>
-        <title>Ciprian Ciucu, despre decizia Guvernului privind majorarea taxelor și impozitelor locale din 2027: Dacă este obligatorie și este lege, nu avem ce face</title>
-        <link>https://www.mediafax.ro/politic/ciprian-ciucu-despre-majorarea-taxelor-si-impozitelor-locale-din-2027-daca-este-obligatorie-si-este-lege-nu-avem-ce-face-23854518</link>
-        <description>Primarul general al Capitalei, Ciprian Ciucu, a declarat vineri seara, la Antena 3 CNN, că instituția pe care o conduce nu și-a propus să majoreze taxele și impozitele locale în acest an. Totuși, e a spus că a aflat despre decizia Guvernului din presă și a subliniat că dacă majorările anunțate sunt obligatorii prin lege, atunci municipalitatea va trebui să le aplice.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/politic/ciprian-ciucu-despre-majorarea-taxelor-si-impozitelor-locale-din-2027-daca-este-obligatorie-si-este-lege-nu-avem-ce-face-23854518</guid>
-        <pubDate>Fri, 04 Dec 2026 19:55:37 +0000</pubDate>
     </item>
 </channel>
 </rss>
