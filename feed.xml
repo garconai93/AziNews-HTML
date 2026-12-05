@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:01:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:01:20 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Ambuteiajele-fantomă, pericolul ce apare din senin pe autostrăzi. În ce constă efectul de turmă care păcălește șoferii</title>
+        <link>https://adevarul.ro/stiri-interne/evenimente/ambuteiajele-fantoma-pericolul-ce-apare-din-senin-2576525.html</link>
+        <description>Un accident în lanț produs recent pe Autostrada A3, precum și în alte țări, arată cât de periculoase pot fi ambuteiajele-fantomă, un fenomen cercetat de oamenii de știință. Deși apar în lipsa oricărui obstacol vizibil pe șosea, aceste blocaje pot fi evitate dacă șoferii aplică câteva reguli simple.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-interne/evenimente/ambuteiajele-fantoma-pericolul-ce-apare-din-senin-2576525.html</guid>
+        <pubDate>Sat, 05 Dec 2026 03:46:25 +0000</pubDate>
+    </item>
     <item>
         <title>Pasager pe cea mai lungă cursă aeriană din lume: „Vederea mâncării îmi provoca greață“. Călătoria durează 29 de ore, cu escală</title>
         <link>https://adevarul.ro/stil-de-viata/magazin/pasager-pe-cea-mai-lunga-cursa-aeriana-din-lume-2576539.html</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Digi24</source>
         <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/regimul-din-cuba-este-in-alerta-dupa-ce-un-avion-a-lansat-manifeste-pentru-independenta-poporului-reactia-presedintelui-diaz-canel-4066313</guid>
         <pubDate>Fri, 04 Dec 2026 20:02:01 +0000</pubDate>
-    </item>
-    <item>
-        <title>Poţi fi înregistrat după ce ai trecut de radar? CNAIR a instalat 138 de echipamente de calmare a traficului, nu pentru amenzi</title>
-        <link>https://www.libertatea.ro/stiri/poti-fi-inregistrat-dupa-ce-ai-trecut-de-radar-cnair-a-instalat-138-de-echipamente-de-calmare-a-traficului-fy0wmtn</link>
-        <description>Sistemele de monitorizare de pe drumurile din România au scopuri diverse, însă nu toate camerele sunt utilizate pentru măsurarea vitezei sau pentru aplicarea automată a sancțiunilor. Diferențele dintre echipamentele Companiei Naționale de Administrare a Infrastructurii Rutiere (CNAIR) și radarele Poliției Rutiere sunt esențiale pentru șoferi.</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/stiri/poti-fi-inregistrat-dupa-ce-ai-trecut-de-radar-cnair-a-instalat-138-de-echipamente-de-calmare-a-traficului-fy0wmtn</guid>
-        <pubDate>Fri, 04 Dec 2026 19:56:42 +0000</pubDate>
     </item>
 </channel>
 </rss>
