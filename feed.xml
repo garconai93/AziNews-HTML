@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sun, 06 Dec 2026 10:57:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:01:18 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Asociația Prosumatorilor, după demisia lui Chisăliță: Cartelul din Energie nu poate fi înfruntat cu mâinile goale</title>
+        <link>https://www.digi24.ro/stiri/asociatia-prosumatorilor-dupa-demisia-lui-chisalita-cartelul-din-energie-nu-poate-fi-infruntat-cu-mainile-goale-4067519</link>
+        <description>Asociația Prosumatorilor și a Comunităților de Energie din România (APCE) reacționează după ce Dumitru Chisăliță a anunțat duminică că demisionează din funcția de ministru al Energiei. Asociația reclamă că Chisăliță nu a avut sprijin politic.</description>
+        <source url="https://azinews.ro/feed.xml">Digi24</source>
+        <guid isPermaLink="true">https://www.digi24.ro/stiri/asociatia-prosumatorilor-dupa-demisia-lui-chisalita-cartelul-din-energie-nu-poate-fi-infruntat-cu-mainile-goale-4067519</guid>
+        <pubDate>Sun, 06 Dec 2026 10:59:11 +0000</pubDate>
+    </item>
+    <item>
+        <title>Elena Lasconi, la doi ani de la anularea alegerilor prezidențiale: „S-a lăsat întunericul peste democraţie şi ţară”</title>
+        <link>https://www.digi24.ro/stiri/actualitate/politica/elena-lasconi-la-doi-ani-de-la-anularea-alegerilor-prezidentiale-s-a-lasat-intunericul-peste-democratie-si-tara-4067533</link>
+        <description>Fosta candidată USR la preşedinţie Elena Lasconi afirmă, duminică, la împlinirea a doi ani de la anularea alegerilor prezidenţiale, că ar fi „în zadar” să comenteze. „De doi ani s-a lăsat întunericul peste democraţie şi ţară”, susţine Lasconi.</description>
+        <source url="https://azinews.ro/feed.xml">Digi24</source>
+        <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/politica/elena-lasconi-la-doi-ani-de-la-anularea-alegerilor-prezidentiale-s-a-lasat-intunericul-peste-democratie-si-tara-4067533</guid>
+        <pubDate>Sun, 06 Dec 2026 10:57:07 +0000</pubDate>
+    </item>
     <item>
         <title>Dumitru Chisăliță spune că a demisionat din „motive personale”, dar accentuează că România trebuie să ia decizii dincolo de orice context politic</title>
         <link>https://www.libertatea.ro/stiri/dumitru-chisalita-spune-ca-a-demisionat-din-motive-personale-yrqzmh9</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Libertatea</source>
         <guid isPermaLink="true">https://www.libertatea.ro/stiri/mesaj-ro-alert-pentru-judetul-tulcea-dupa-ce-radarele-mapn-au-identificat-o-posibila-tinta-aeriana-in-apropiere-de-sulina-zrz9mgg</guid>
         <pubDate>Sun, 06 Dec 2026 08:56:06 +0000</pubDate>
-    </item>
-    <item>
-        <title>„Chefi la cuțite” 6 decembrie 2026. Prima confruntare a echipelor sezonului 18 vine cu o misiune grea. Ce se va întâmpla la Antena 1</title>
-        <link>https://www.libertatea.ro/entertainment/chefi-la-cutite-6-decembrie-2026-prima-confruntare-a-echipelor-sezonului-18-1fksxpq</link>
-        <description>Magie, fantezie și adrenalină, diseară, la Chefi la cuțite: prima confruntare a echipelor sezonului 18 vine cu o temă spectaculos de grea. După ce, în ediția de miercurea trecută, la finalul bootcamp-ului, Chefii și-au format taberele, acum le vom vedea evoluând în bucătăria show-ului culinar care va deveni… un câmp de luptă!</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/entertainment/chefi-la-cutite-6-decembrie-2026-prima-confruntare-a-echipelor-sezonului-18-1fksxpq</guid>
-        <pubDate>Sun, 06 Dec 2026 08:36:01 +0000</pubDate>
-    </item>
-    <item>
-        <title>Două mașini și 10 panouri solare au fost distruse de un incendiu în parcarea unui mall din Craiova. Cum au izbucnit flăcările</title>
-        <link>https://www.libertatea.ro/stiri/incendiu-in-parcarea-unui-mall-din-craiova-doua-masini-si-10-panouri-solare-au-luat-foc-8nlvdsj</link>
-        <description>Două mașini și zece panouri solare au fost distruse într-un incendiu izbucnit în parcarea unui mall din Craiova. Incendiul a izbucnit în parcarea supraterană a centrului comercial, informează Jurnalul Olteniei și e-Pitești.</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/stiri/incendiu-in-parcarea-unui-mall-din-craiova-doua-masini-si-10-panouri-solare-au-luat-foc-8nlvdsj</guid>
-        <pubDate>Sun, 06 Dec 2026 08:09:56 +0000</pubDate>
     </item>
 </channel>
 </rss>
