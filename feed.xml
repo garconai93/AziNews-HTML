@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:01:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:01:22 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Povestea omenirii, scrisă în ADN. Marile enigme ale evoluției umane: de la originea incertă la strămoșii-fantomă</title>
+        <link>https://adevarul.ro/stil-de-viata/magazin/povestea-omenirii-scrisa-in-adn-marile-enigme-2576112.html</link>
+        <description>Originea omului rămâne un subiect fascinant al științei. În ciuda a decenii de cercetare științifică, inclusiv cu mijloace moderne, povestea despre începuturile omenirii este în continuare un mare puzzle cu multe piese lipsă.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/povestea-omenirii-scrisa-in-adn-marile-enigme-2576112.html</guid>
+        <pubDate>Mon, 07 Dec 2026 02:00:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>De ce ar trebui să închizi Wi-Fi-ul telefonului când pleci de acasă. Cum poate fi urmărită locația ta cu o precizie de peste 90%</title>
+        <link>https://adevarul.ro/stil-de-viata/magazin/de-ce-ar-trebui-sa-inchizi-wi-fi-ul-telefonului-2576755.html</link>
+        <description>Mulți utilizatori lasă Wi-Fi-ul telefonului pornit în permanență din obișnuință, fără să știe la ce riscuri se expun imediat ce ies pe ușă. Pe lângă conectarea automată la rețele nesigure, telefonul poate fi folosit pentru a-ți urmări locația cu o precizie de peste 90%, avertizează cercetătorii.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/de-ce-ar-trebui-sa-inchizi-wi-fi-ul-telefonului-2576755.html</guid>
+        <pubDate>Mon, 07 Dec 2026 02:30:25 +0000</pubDate>
+    </item>
     <item>
         <title>Ucraina anunță că pierderile în rândul militarilor au scăzut cu 25% și susține că a încetinit avansul trupelor ruse</title>
         <link>https://www.mediafax.ro/externe/ucraina-anunta-ca-pierderile-in-randul-militarilor-au-scazut-cu-25-si-sustine-ca-a-incetinit-avansul-trupelor-ruse-23855149</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/horoscop/horoscop-luni-7-decembrie-2026-o-zodie-isi-poate-2576997.html</guid>
         <pubDate>Sun, 06 Dec 2026 19:17:18 +0000</pubDate>
-    </item>
-    <item>
-        <title>BREAKING NEWS Gadi Eisenkot anunță formarea noului guvern israelian cu trei ore înaintea termenului limită</title>
-        <link>https://www.g4media.ro/breaking-news-gadi-eisenkot-anunta-formarea-noului-guvern-israelian-cu-trei-ore-inaintea-termenului-limita.html</link>
-        <description>Liderul partidului Yashar (Drept, centru), Gadi Eisenkot, l-a informat pe președintele Israelului, Isaac Herzog, duminică că a reușit să formeze un guvern, pregătind terenul pentru învestirea sa în funcția de prim-ministru și punând capăt mandatului lui Benjamin Netanyahu în această funcție. “Am reușit!” a postat el pe X la ora 21:15 El fusese însărcinat de…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/breaking-news-gadi-eisenkot-anunta-formarea-noului-guvern-israelian-cu-trei-ore-inaintea-termenului-limita.html</guid>
-        <pubDate>Sun, 06 Dec 2026 19:34:47 +0000</pubDate>
-    </item>
-    <item>
-        <title>Orașul german în care turta dulce este o comoară de familie. Unele rețete sunt păstrate în seif</title>
-        <link>https://www.mediafax.ro/life-inedit/orasul-german-in-care-turta-dulce-este-o-comoara-de-familie-unele-retete-sunt-pastrate-in-seif-23853894</link>
-        <description>În orașul german Nürnberg, pregătirile pentru Crăciun înseamnă și păstrarea unei tradiții culinare vechi de secole. Turta dulce locală, cunoscută sub numele de „lebkuchen”, este produsă după rețete transmise din generație în generație.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/life-inedit/orasul-german-in-care-turta-dulce-este-o-comoara-de-familie-unele-retete-sunt-pastrate-in-seif-23853894</guid>
-        <pubDate>Sun, 06 Dec 2026 19:05:09 +0000</pubDate>
     </item>
 </channel>
 </rss>
