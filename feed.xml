@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:01:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:01:20 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Jucăriile periculoase de sub brad. De ce contează de unde cumpărăm cadourile de Crăciun</title>
+        <link>https://adevarul.ro/economie/jucariile-periculoase-de-sub-brad-de-ce-conteaza-2577036.html</link>
+        <description>Jucăriile sunt a doua categorie de produse periculoase cel mai frecvent semnalată în Uniunea Europeană. Piesele mici care se pot desprinde și substanțele chimice periculoase se numără printre riscurile la care pot fi expuși copiii.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/jucariile-periculoase-de-sub-brad-de-ce-conteaza-2577036.html</guid>
+        <pubDate>Tue, 08 Dec 2026 23:33:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Motorina va rămâne scumpă și în 2027. Noua prognoză a americanilor și ce înseamnă aceasta pentru România</title>
+        <link>https://www.mediafax.ro/economic/motorina-va-ramane-scumpa-si-in-2027-noua-prognoza-a-americanilor-si-ce-inseamna-aceasta-pentru-romania-23856495</link>
+        <description>Prețurile motorinei și benzinei vor rămâne semnificativ peste nivelurile anterioare războiului din Iran și în 2027, potrivit celei mai recente prognoze publicate de autoritățile americane. Perspectivele nu sunt încurajatoare nici pentru România, unde un litru de motorină costă în medie peste 10 lei, în ciuda reducerii temporare a accizei.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/economic/motorina-va-ramane-scumpa-si-in-2027-noua-prognoza-a-americanilor-si-ce-inseamna-aceasta-pentru-romania-23856495</guid>
+        <pubDate>Tue, 08 Dec 2026 23:41:11 +0000</pubDate>
+    </item>
     <item>
         <title>Barcelona învinge Manchester City prin golul lui Raphinha / Bayern Munchen, eșec istoric cu Slavia Praga / Rezultatele serii din Liga Campionilor</title>
         <link>https://www.g4media.ro/barcelona-invinge-manchester-city-in-duelul-serii-bayern-munchen-esec-istoric-cu-slavia-praga-rezultatele-serii-din-liga-campionilor.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">G4Media</source>
         <guid isPermaLink="true">https://www.g4media.ro/gadi-eisenkot-promite-sa-creeze-o-comisie-de-ancheta-privind-7-octombrie-in-israel-netanyahu-cheama-la-proteste-luati-va-haine-si-umbrele-trebuie-sa-facem-tot-posibilul-sa-oprim-aceasta.html</guid>
         <pubDate>Tue, 08 Dec 2026 20:13:03 +0000</pubDate>
-    </item>
-    <item>
-        <title>Kelemen Hunor așteaptă raportul lui Nicușor Dan despre alegerile din 2024: „Zilnic mai apare o explicație pe Academia TikTok”</title>
-        <link>https://www.libertatea.ro/stiri/kelemen-hunor-asteapta-raportul-lui-nicusor-dan-despre-anularea-alegerilor-din-2024-wr13r6e</link>
-        <description>Președintele UDMR, Kelemen Hunor, consideră că raportul privind anularea primului tur al alegerilor prezidențiale din 2024 ar fi trebuit să fie publicat de mult, deoarece lipsa unei explicații oficiale alimentează teoriile conspirației și scade încrederea populației în instituțiile statului.</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/stiri/kelemen-hunor-asteapta-raportul-lui-nicusor-dan-despre-anularea-alegerilor-din-2024-wr13r6e</guid>
-        <pubDate>Tue, 08 Dec 2026 19:20:38 +0000</pubDate>
-    </item>
-    <item>
-        <title>Donald Tusk cere Chinei să contribuie la încheierea războiului din Ucraina. Premierul Poloniei s-a întâlnit cu Xi Jinping la Beijing</title>
-        <link>https://www.mediafax.ro/externe/donald-tusk-cere-chinei-sa-contribuie-la-incheierea-razboiului-din-ucraina-premierul-poloniei-s-a-intalnit-cu-xi-jinping-la-beijing-23856460</link>
-        <description>Premierul polonez Donald Tusk a îndemnat marți China să joace un rol stabilizator în războiul din Ucraina, în contextul în care Europa speră că Beijingul își va folosi influența asupra Rusiei pentru a contribui la încheierea conflictului.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/externe/donald-tusk-cere-chinei-sa-contribuie-la-incheierea-razboiului-din-ucraina-premierul-poloniei-s-a-intalnit-cu-xi-jinping-la-beijing-23856460</guid>
-        <pubDate>Tue, 08 Dec 2026 20:41:19 +0000</pubDate>
     </item>
 </channel>
 </rss>
