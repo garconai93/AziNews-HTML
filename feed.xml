@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:01:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:01:23 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Unde ieșim? Cele mai interesante evenimente din București în weekendul 12-13 decembrie 2026</title>
+        <link>https://adevarul.ro/stiri-interne/societate/unde-iesim-cele-mai-interesante-evenimente-din-2577818.html</link>
+        <description>La București, Andra susține un concert de colinde la Sala Palatului, Rareș și JO urcă pe scena Târgului de Crăciun din Piața Constituției, iar în parcurile din Sectorul 6 sunt organizate spectacole de magie și ateliere pentru copii.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-interne/societate/unde-iesim-cele-mai-interesante-evenimente-din-2577818.html</guid>
+        <pubDate>Thu, 10 Dec 2026 00:25:26 +0000</pubDate>
+    </item>
     <item>
         <title>Nvidia îi reduce salariul lui Jensen Huang la un dolar pe an, după scandalul privind legăturile cu o presupusă spioană chineză</title>
         <link>https://www.mediafax.ro/externe/nvidia-ii-reduce-salariul-lui-jensen-huang-la-un-dolar-pe-an-dupa-scandalul-privind-legaturile-cu-o-presupusa-spioana-chineza-23857254</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/politica/sorin-grindeanu-garanteaza-indexarea-pensiilor-cu-2577886.html</guid>
         <pubDate>Wed, 09 Dec 2026 19:24:31 +0000</pubDate>
-    </item>
-    <item>
-        <title>Sorin Grindeanu anunță câți bani va primi România din cererile de plată 5 și 6 din PNRR: „Din păcate, nu e o veste bună”</title>
-        <link>https://www.digi24.ro/stiri/actualitate/politica/sorin-grindeanu-anunta-cati-bani-va-primi-romania-din-cererile-de-plata-5-si-6-din-pnrr-din-pacate-nu-e-o-veste-buna-4072939</link>
-        <description>Preşedintele PSD, Sorin Grindeanu, afirmă, miercuri seară, că România va primi doar „undeva la 4,2” miliarde de euro din cererile 5 şi 6 din PNRR, restul fondurilor fiind momentan suspendate.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/politica/sorin-grindeanu-anunta-cati-bani-va-primi-romania-din-cererile-de-plata-5-si-6-din-pnrr-din-pacate-nu-e-o-veste-buna-4072939</guid>
-        <pubDate>Wed, 09 Dec 2026 19:54:31 +0000</pubDate>
     </item>
 </channel>
 </rss>
