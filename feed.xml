@@ -5,8 +5,40 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:01:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:01:21 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Datoria mondială, la un nou record. Cum devin împrumuturile României tot mai costisitoare</title>
+        <link>https://adevarul.ro/economie/datoria-mondiala-la-un-nou-record-cum-devin-2577796.html</link>
+        <description>Datoria mondială a urcat la un nou record de 372.000 de miliarde de dolari, iar statele și companiile, inclusiv cele care investesc în inteligența artificială, caută finanțare în același timp.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/datoria-mondiala-la-un-nou-record-cum-devin-2577796.html</guid>
+        <pubDate>Thu, 10 Dec 2026 03:11:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Țeapă made in China pentru un job la o companie de stat / A plătit 34.000 de dolari într-o schemă de recrutare</title>
+        <link>https://www.mediafax.ro/externe/teapa-made-in-china-pentru-un-job-la-o-companie-de-stat-a-platit-34-000-de-dolari-intr-o-schema-de-recrutare-23857261</link>
+        <description>Un tânăr absolvent din China a plătit 230.000 de yuani (aproximativ 34.000 de dolari) unei agenții de recrutare, în speranța că va obține un loc de muncă stabil la o companie de stat. În schimb, a ajuns să câștige mai puțin de jumătate din salariul promis, a fost sancționat financiar de angajatori și, în cele din urmă, concediat.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/teapa-made-in-china-pentru-un-job-la-o-companie-de-stat-a-platit-34-000-de-dolari-intr-o-schema-de-recrutare-23857261</guid>
+        <pubDate>Thu, 10 Dec 2026 03:08:40 +0000</pubDate>
+    </item>
+    <item>
+        <title>Crăciun 2026 față de Crăciunul 2016. Ce cumpărai atunci cu 1.000 de lei și pentru ce îți mai ajung acești bani astăzi</title>
+        <link>https://adevarul.ro/economie/craciun-2026-fata-de-craciunul-2016-ce-cumparai-2577678.html</link>
+        <description>Un coș de Crăciun cu friptură, sarmale, cozonaci de casă, aperitive și băuturi ar fi costat aproximativ 545 de lei la prețurile din decembrie 2016. La prețurile verificate la 9 decembrie 2026, aceleași cantități ajung la 1.145,11 lei, plus 9 lei garanții pentru ambalaje.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/craciun-2026-fata-de-craciunul-2016-ce-cumparai-2577678.html</guid>
+        <pubDate>Thu, 10 Dec 2026 03:47:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Raluca Aprodu, despre refugiul ei dincolo de actorie: „Când alerg, mintea tace” | Întreaga poveste, astăzi, pe G4Media</title>
+        <link>https://www.g4media.ro/raluca-aprodu-despre-refugiul-ei-dincolo-de-actorie-cand-alerg-mintea-tace-intreaga-poveste-astazi-pe-g4media.html</link>
+        <description>Actrița Raluca Aprodu spune că relația cu sportul este cea mai lungă și cea mai sănătoasă din viața ei. Când era mică se întrecea cu băieții la fotbal, baschet sau volei. La aproape 42 de ani, actrița are obiective importante pentru 2027: un ultramaraton montan de 100 de kilometri și o participare la Ironman 70.3…</description>
+        <source url="https://azinews.ro/feed.xml">G4Media</source>
+        <guid isPermaLink="true">https://www.g4media.ro/raluca-aprodu-despre-refugiul-ei-dincolo-de-actorie-cand-alerg-mintea-tace-intreaga-poveste-astazi-pe-g4media.html</guid>
+        <pubDate>Thu, 10 Dec 2026 04:00:05 +0000</pubDate>
+    </item>
     <item>
         <title>„Am primit un panettone și ceva în plus de muncă“. Cum arată pentru români primele de Crăciun 2026</title>
         <link>https://adevarul.ro/stiri-interne/societate/am-primit-un-panettone-si-ceva-in-plus-de-munca-2577787.html</link>
@@ -454,38 +486,6 @@
         <source url="https://azinews.ro/feed.xml">G4Media</source>
         <guid isPermaLink="true">https://www.g4media.ro/directorul-fbi-a-vizitat-in-secret-moscova-si-s-a-intalnit-cu-seful-fsb-kash-patel-a-fost-in-avionul-misterios-care-a-aterizat-duminica-in-capitala-federatiei-ruseost-initial-planificata-pentru-octo.html</guid>
         <pubDate>Wed, 09 Dec 2026 19:27:55 +0000</pubDate>
-    </item>
-    <item>
-        <title>Ilie Bolojan, după blocarea proiectului reactoarelor nucleare mici de la Doicești: „Cine dă înapoi cele peste 200 de milioane de dolari irosite?”</title>
-        <link>https://adevarul.ro/politica/ilie-bolojan-dupa-blocarea-proiectului-2577880.html</link>
-        <description>Liderul PNL, Ilie Bolojan, reacționează după ce Nuclearelectrica a anunțat că proiectul reactoarelor nucleare modulare mici (SMR) de la Doicești nu mai poate continua în configurația inițială, în urma eșecului negocierilor cu compania americană NuScale.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/politica/ilie-bolojan-dupa-blocarea-proiectului-2577880.html</guid>
-        <pubDate>Wed, 09 Dec 2026 19:02:47 +0000</pubDate>
-    </item>
-    <item>
-        <title>Petrișor Peiu explică colaborarea cu PSD din Parlament: Suntem un partid ca oricare alt partid. Ce spune despre o moțiune de cenzură</title>
-        <link>https://www.mediafax.ro/stirile-zilei/petrisor-peiu-explica-colaborarea-cu-psd-din-parlament-suntem-un-partid-ca-oricare-alt-partid-ce-spune-despre-o-motiune-de-cenzura-23857205</link>
-        <description>Liderul senatorilor AUR, Petrișor Peiu, a declarat că formațiunea își păstrează caracterul „antisistem”, deși a colaborat în repetate rânduri cu PSD în Parlament. Reacția acestuia vine după ce AUR a preluat conducerea comisiilor de apărare și cultură din Senat.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/stirile-zilei/petrisor-peiu-explica-colaborarea-cu-psd-din-parlament-suntem-un-partid-ca-oricare-alt-partid-ce-spune-despre-o-motiune-de-cenzura-23857205</guid>
-        <pubDate>Wed, 09 Dec 2026 19:21:22 +0000</pubDate>
-    </item>
-    <item>
-        <title>Academia Română, chemată să explice premierea unei cercetătoare care scrie într-o publicație cu mesaje antisemite</title>
-        <link>https://adevarul.ro/stiri-interne/societate/presedintele-academiei-romane-prima-reactie-dupa-2577872.html</link>
-        <description>Președintele Academiei Române, Marius Andruh, a anunțat că discută cu membrii secției care a propus-o pe Daniela Gîfu pentru premiul „Gheorghe Cartianu”, după ce desemnarea cercetătoarei a stârnit controverse din cauza colaborării sale cu o publicație care promovează mesaje antisemite.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stiri-interne/societate/presedintele-academiei-romane-prima-reactie-dupa-2577872.html</guid>
-        <pubDate>Wed, 09 Dec 2026 19:32:44 +0000</pubDate>
-    </item>
-    <item>
-        <title>Manole, despre combaterea violenței împotriva femeilor: Pași tot mai concreți în acest sens</title>
-        <link>https://www.mediafax.ro/politic/manole-despre-combaterea-violentei-impotriva-femeilor-pasi-tot-mai-concreti-in-acest-sens-23857184</link>
-        <description>Ministrul Muncii, Familiei, Tineretului și Solidarității Sociale, Florin Manole, a transmis, miercuri, că instituția condusă de acesta „a început să facă pași tot mai concreți”, în ceea ce privește combaterea violenței împotriva femeilor.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/politic/manole-despre-combaterea-violentei-impotriva-femeilor-pasi-tot-mai-concreti-in-acest-sens-23857184</guid>
-        <pubDate>Wed, 09 Dec 2026 19:17:14 +0000</pubDate>
     </item>
 </channel>
 </rss>
