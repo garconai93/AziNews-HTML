@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:01:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:01:23 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>„Am primit un panettone și ceva în plus de muncă“. Cum arată pentru români primele de Crăciun 2026</title>
+        <link>https://adevarul.ro/stiri-interne/societate/am-primit-un-panettone-si-ceva-in-plus-de-munca-2577787.html</link>
+        <description>Mulți români au povestit că așteaptă sărbătorile de iarnă cu mai puțin entuziasm decât în anii trecuți, în privința primelor oferite de angajatori. Pentru unii, recompensele în bani și cadourile de la sfârșitul anului au venit mai devreme, însă valoarea lor a stârnit surprindere și chiar dezamăgire.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-interne/societate/am-primit-un-panettone-si-ceva-in-plus-de-munca-2577787.html</guid>
+        <pubDate>Thu, 10 Dec 2026 02:51:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Dosare importante din cazul Jeffrey Epstein lipsesc din arhiva publicată de administrația Trump. Ce documente nu au fost făcute publice și de ce ridică semne de întrebare</title>
+        <link>https://adevarul.ro/stiri-externe/sua/dosare-importante-din-cazul-jeffrey-epstein-2577847.html</link>
+        <description>O analiză realizată de publicația The New York Times a identificat numeroase documente care lipsesc din dosarele Jeffrey Epstein, publicate de administrația președintelui Donald Trump.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/sua/dosare-importante-din-cazul-jeffrey-epstein-2577847.html</guid>
+        <pubDate>Thu, 10 Dec 2026 02:20:25 +0000</pubDate>
+    </item>
     <item>
         <title>Trump recurge la strategia „pământului pârjolit” și îi deschide lui Putin o fereastră de oportunitate. Europa, prinsă în jocul președintelui SUA</title>
         <link>https://adevarul.ro/stiri-externe/sua/trump-recurge-la-strategia-pamantului-parjolit-2577839.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/politic/manole-despre-combaterea-violentei-impotriva-femeilor-pasi-tot-mai-concreti-in-acest-sens-23857184</guid>
         <pubDate>Wed, 09 Dec 2026 19:17:14 +0000</pubDate>
-    </item>
-    <item>
-        <title>Lovitură pentru CFR Cluj: „Feroviarii” au fost depunctați cu 11 puncte de FRF și au ajuns la retrogradare</title>
-        <link>https://www.g4media.ro/lovitura-pentru-cfr-cluj-feroviarii-au-fost-depunctati-cu-11-puncte-de-frf-si-au-ajuns-la-retrogradare.html</link>
-        <description>CFR Cluj a primit o sancțiune extrem de dură din partea Federației Române de Fotbal. Comisia de Licențiere a penalizat formația din Gruia cu 11 puncte în clasamentul Superligii, ca urmare a nerespectării criteriilor de monitorizare financiară, informează ActualdeCluj. Decizia vine într-un moment extrem de complicat pentru clubul patronat de Neluțu Varga, care se confruntă…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/lovitura-pentru-cfr-cluj-feroviarii-au-fost-depunctati-cu-11-puncte-de-frf-si-au-ajuns-la-retrogradare.html</guid>
-        <pubDate>Wed, 09 Dec 2026 19:51:12 +0000</pubDate>
-    </item>
-    <item>
-        <title>Grindeanu, despre bugetul din 2027: Mă interesează să finanțăm și proiecte locale | Ce decizie s-ar putea lua cu privire la salariul minim?</title>
-        <link>https://www.mediafax.ro/politic/grindeanu-despre-bugetul-din-2027-ma-intereseaza-sa-finantam-si-proiecte-locale-ce-decizie-s-ar-putea-lua-cu-privire-la-salariul-minim-23857207</link>
-        <description>Liderul PSD, Sorin Grindeanu, a vorbit într-un interviu live la România TV, despre prioritățile bugetului în 2027. Acesta menționat finanțările locale prin Anghel Saligny, dar și cele prin Compania Națională de Investiții.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/politic/grindeanu-despre-bugetul-din-2027-ma-intereseaza-sa-finantam-si-proiecte-locale-ce-decizie-s-ar-putea-lua-cu-privire-la-salariul-minim-23857207</guid>
-        <pubDate>Wed, 09 Dec 2026 19:54:07 +0000</pubDate>
     </item>
 </channel>
 </rss>
