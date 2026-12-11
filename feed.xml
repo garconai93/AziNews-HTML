@@ -5,8 +5,48 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:01:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:01:23 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>ChatGPT i-ar fi spus autoarei unui atac armat că nu o va denunța / Opt luni mai târziu, aceasta ucidea opt persoane</title>
+        <link>https://www.mediafax.ro/life-inedit/chatgpt-i-ar-fi-spus-autoarei-unui-atac-armat-ca-nu-o-va-denunta-opt-luni-mai-tarziu-aceasta-ucidea-opt-persoane-23857957</link>
+        <description>„Nu te predau”: acesta ar fi fost răspunsul ChatGPT către o tânără care, luni mai târziu, avea să ucidă opt oameni în Canada, potrivit unei plângeri depuse în SUA.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/life-inedit/chatgpt-i-ar-fi-spus-autoarei-unui-atac-armat-ca-nu-o-va-denunta-opt-luni-mai-tarziu-aceasta-ucidea-opt-persoane-23857957</guid>
+        <pubDate>Fri, 11 Dec 2026 00:56:04 +0000</pubDate>
+    </item>
+    <item>
+        <title>Aeroportul care a concentrat 60% din traficul aerian al României. Restul investesc în terminale, dar nu au curse directe</title>
+        <link>https://adevarul.ro/economie/aeroportul-care-a-concentrat-60percent-din-traficul-2577743.html</link>
+        <description>Aeroporturile din România au înregistrat 28,55 milioane de pasageri în 2025, cu aproape 10% mai mulți decât în anul precedent. Creșterea nu a redus însă diferențele dintre Capitală și restul țării. Aeroportul Henri Coandă din Otopeni a concentrat aproape 60% din traficul național.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/aeroportul-care-a-concentrat-60percent-din-traficul-2577743.html</guid>
+        <pubDate>Fri, 11 Dec 2026 00:09:26 +0000</pubDate>
+    </item>
+    <item>
+        <title>Banii din Pilonul 2 și Pilonul 3: ce se întâmplă după 5 ianuarie 2027 și până când intră în vigoare noile reguli de plată</title>
+        <link>https://adevarul.ro/economie/banii-din-pilonul-2-si-pilonul-3-ce-se-intampla-2577996.html</link>
+        <description>Legea care schimbă modul în care sunt plătiți banii acumulați în fondurile de pensii private intră în vigoare la 5 ianuarie 2027. Noile reguli nu vor fi însă aplicate chiar din această zi, ci după ce ASF va autoriza cel puțin un fond de plată a pensiilor.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/banii-din-pilonul-2-si-pilonul-3-ce-se-intampla-2577996.html</guid>
+        <pubDate>Fri, 11 Dec 2026 00:47:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Tatăl lui Meghan Markle pledează nevinovat în dosarul privind materiale cu abuzuri asupra copiilor</title>
+        <link>https://www.mediafax.ro/life-entertaiment/tatal-lui-meghan-markle-pledeaza-nevinovat-in-dosarul-privind-materiale-cu-abuzuri-asupra-copiilor-23857952</link>
+        <description>Thomas Markle, tatăl lui Meghan Markle, Ducesă de Sussex, a pledat joi nevinovat la acuzațiile de posesie de materiale cu abuzuri sexuale asupra copiilor, într-o instanță federală din Los Angeles.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/life-entertaiment/tatal-lui-meghan-markle-pledeaza-nevinovat-in-dosarul-privind-materiale-cu-abuzuri-asupra-copiilor-23857952</guid>
+        <pubDate>Fri, 11 Dec 2026 00:06:48 +0000</pubDate>
+    </item>
+    <item>
+        <title>În plin secol XXI, România riscă o nouă epidemie de rujeolă. Lumea reduce cazurile, noi rămânem vulnerabili</title>
+        <link>https://adevarul.ro/stiri-interne/sanatate/in-plin-secol-xxi-romania-risca-o-noua-epidemie-2576987.html</link>
+        <description>Mortalitatea provocată de rujeolă a atins un minim istoric la nivel global. În România, doar 66% dintre copii au primit prima doză de vaccin ROR.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-interne/sanatate/in-plin-secol-xxi-romania-risca-o-noua-epidemie-2576987.html</guid>
+        <pubDate>Fri, 11 Dec 2026 00:25:25 +0000</pubDate>
+    </item>
     <item>
         <title>Un panou uriaș s-a prăbușit la Gala Mediului de Afaceri din Iași. Președintele Camerei de Comerț și o jurnalistă au fost răniți ușor</title>
         <link>https://www.libertatea.ro/stiri/panou-urias-cazut-gala-oamenilor-de-afaceri-iasi-paul-butnariu-ranit-jd81rzf</link>
@@ -446,46 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Digi24</source>
         <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/politica/usr-acuza-un-troc-periculos-la-senat-dominic-fritz-cat-mai-poate-sa-pretinda-aur-ca-este-un-partid-anti-psd-sau-antisistem-4074639</guid>
         <pubDate>Thu, 10 Dec 2026 20:20:00 +0000</pubDate>
-    </item>
-    <item>
-        <title>Dominic Fritz cere un buget „serios și onest” și respinge asumarea răspunderii de către Guvern. Ce spune despre o posibilă moțiune de cenzură</title>
-        <link>https://www.mediafax.ro/stirile-zilei/dominic-fritz-cere-un-buget-serios-si-onest-si-respinge-asumarea-raspunderii-de-catre-guvern-ce-spune-despre-o-posibila-motiune-de-cenzura-23857915</link>
-        <description>Președintele USR, Dominic Fritz, a declarat că formațiunea sa așteaptă un proiect de buget „serios și onest”, adoptat prin procedură parlamentară obișnuită și nu prin angajarea răspunderii Guvernului. Totodată, liderul opoziției a precizat că USR nu exclude nicio pârghie parlamentară, inclusiv susținerea unei moțiuni de cenzură.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/stirile-zilei/dominic-fritz-cere-un-buget-serios-si-onest-si-respinge-asumarea-raspunderii-de-catre-guvern-ce-spune-despre-o-posibila-motiune-de-cenzura-23857915</guid>
-        <pubDate>Thu, 10 Dec 2026 20:23:12 +0000</pubDate>
-    </item>
-    <item>
-        <title>Cum alegi bradul artificial pentru un Crăciun în cea mai spectaculoasă formă? Cele mai frumoase 10 modele pentru un decor de poveste: clasici, ninși și premium</title>
-        <link>https://adevarul.ro/ghid-de-cumparaturi/casa-si-gradina/cum-alegi-bradul-artificial-pentru-un-craciun-in-2578080.html</link>
-        <description>Descoperă 10 brazi artificiali atent aleși pentru toate gusturile și bugetele: modele bogate, verzi, ninse sau decorate, inclusiv variante premium. Inspiră-te și profită de ofertele eMAG pentru un Crăciun de poveste!</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/ghid-de-cumparaturi/casa-si-gradina/cum-alegi-bradul-artificial-pentru-un-craciun-in-2578080.html</guid>
-        <pubDate>Thu, 10 Dec 2026 20:10:43 +0000</pubDate>
-    </item>
-    <item>
-        <title>Ursula von der Leyen anunță că va părăsi conducerea Comisiei Europene în 2029. Nu va candida pentru un al treilea mandat</title>
-        <link>https://www.digi24.ro/stiri/externe/ue/ursula-von-der-leyen-anunta-ca-va-parasi-conducerea-comisiei-europene-in-2029-nu-va-candida-pentru-un-al-treilea-mandat-4074649</link>
-        <description>Președinta Comisiei Europene, Ursula von der Leyen, a anunțat că nu intenționează să candideze pentru un al treilea mandat la conducerea executivului comunitar. Politiciana germană, în vârstă de 68 de ani, dorește să se retragă din această funcție în 2029, după un deceniu petrecut la conducerea instituției.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/ue/ursula-von-der-leyen-anunta-ca-va-parasi-conducerea-comisiei-europene-in-2029-nu-va-candida-pentru-un-al-treilea-mandat-4074649</guid>
-        <pubDate>Thu, 10 Dec 2026 20:25:43 +0000</pubDate>
-    </item>
-    <item>
-        <title>Gadi Eisenkot – primul prim ministru sefard/oriental al Israelului, militar de carieră, succesor al lui Benjamin Netanyahu care a exercitat funcția de trei ori, timp de 19 ani în ultimii 30 de ani</title>
-        <link>https://www.g4media.ro/gadi-eisenkot-primul-prim-ministru-sefard-oriental-al-israelului-militar-de-cariera-succesor-al-lui-benjamin-netanyahu-care-a-exercitat-functia-de-trei-ori-timp-de-19-ani-in-ultimii-30-de.html</link>
-        <description>Eisenkot a fost însărcinat de președintele Israelului Isaac Herzog pe 8 noiembrie cu formarea noului guvern, în urma rezultatului nedecis al alegerilor parlamentare din 27 octombrie și a reușit acest lucru în termenul de 28 de zile prevăzut de legea de bază. În discursul său după învestirea de către președintele Isaac Herzog, Eisenkot a pus…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/gadi-eisenkot-primul-prim-ministru-sefard-oriental-al-israelului-militar-de-cariera-succesor-al-lui-benjamin-netanyahu-care-a-exercitat-functia-de-trei-ori-timp-de-19-ani-in-ultimii-30-de.html</guid>
-        <pubDate>Thu, 10 Dec 2026 20:37:55 +0000</pubDate>
-    </item>
-    <item>
-        <title>Poliție politică în Ungaria / Serviciile secrete au adunat ilegal informații despre Péter Magyar la comanda unui secretar de stat / Dosar declasificat</title>
-        <link>https://www.g4media.ro/politie-politica-in-ungaria-serviciile-secrete-au-adunat-ilegal-informatii-despre-peter-magyar-la-comanda-unui-secretar-de-stat-dosar-declasificat.html</link>
-        <description>Un dosar privind securitatea națională din Ungaria, recent declasificat, confirmă că Oficiul pentru Apărarea Constituției (AH) a colectat date în mod ilegal despre liderul opoziției Péter Magyar, la comanda directă a eșaloanelor politice., scrie presa maghiară. Documentul dezvăluie întocmirea unor dosare secrete denumite „rapoarte MP zilnice”, interceptări neautorizate și supravegherea abuzivă a unor influenceri și…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/politie-politica-in-ungaria-serviciile-secrete-au-adunat-ilegal-informatii-despre-peter-magyar-la-comanda-unui-secretar-de-stat-dosar-declasificat.html</guid>
-        <pubDate>Thu, 10 Dec 2026 20:27:48 +0000</pubDate>
     </item>
 </channel>
 </rss>
