@@ -5,8 +5,32 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:01:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:56:37 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Cădere puternică pe Wall Street: Dow Jones coboară sub 50.000 de puncte</title>
+        <link>https://www.mediafax.ro/financiar/cadere-puternica-pe-wall-street-dow-jones-coboara-sub-50-000-de-puncte-23857959</link>
+        <description>Bursele americane au închis joi în scădere abruptă, pe fondul temerilor legate de cheltuielile uriașe pentru inteligența artificială, de inflația persistentă și de perspectiva unor noi majorări ale dobânzilor în 2027.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/financiar/cadere-puternica-pe-wall-street-dow-jones-coboara-sub-50-000-de-puncte-23857959</guid>
+        <pubDate>Fri, 11 Dec 2026 01:45:52 +0000</pubDate>
+    </item>
+    <item>
+        <title>Munca part-time, mai accesibilă din 2027. Cine ar putea avea mai multe șanse să lucreze cu program redus</title>
+        <link>https://adevarul.ro/economie/munca-part-time-mai-accesibila-din-2027-cine-ar-2578085.html</link>
+        <description>Părinții care vor să revină treptat la serviciu după nașterea unui copil, studenții care caută un loc de muncă în paralel cu studiile, pensionarii care vor să rămână activi și persoanele care îngrijesc membri ai familiei ar putea avea mai multe oportunități de angajare cu program redus.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/munca-part-time-mai-accesibila-din-2027-cine-ar-2578085.html</guid>
+        <pubDate>Fri, 11 Dec 2026 01:37:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Cât costă să construiești o casă de 115 mp în 2026. Diferență de 60.000 de euro între lucrările în regie proprie și cele cu o firmă</title>
+        <link>https://adevarul.ro/economie/cat-costa-sa-construiesti-o-casa-de-115-mp-in-2576931.html</link>
+        <description>O casă de 115 metri pătrați poate costa aproximativ 80.000 de euro dacă proprietarul coordonează singur lucrările și în jur de 140.000 de euro dacă apelează la o firmă de construcții. Diferența nu vine doar din prețul materialelor, ci mai ales din manoperă și organizarea șantierului.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/cat-costa-sa-construiesti-o-casa-de-115-mp-in-2576931.html</guid>
+        <pubDate>Fri, 11 Dec 2026 01:10:25 +0000</pubDate>
+    </item>
     <item>
         <title>ChatGPT i-ar fi spus autoarei unui atac armat că nu o va denunța / Opt luni mai târziu, aceasta ucidea opt persoane</title>
         <link>https://www.mediafax.ro/life-inedit/chatgpt-i-ar-fi-spus-autoarei-unui-atac-armat-ca-nu-o-va-denunta-opt-luni-mai-tarziu-aceasta-ucidea-opt-persoane-23857957</link>
@@ -462,30 +486,6 @@
         <source url="https://azinews.ro/feed.xml">G4Media</source>
         <guid isPermaLink="true">https://www.g4media.ro/judecatoarea-sorina-marinas-dupa-ce-nicusor-dan-a-cerut-magistratilor-sa-aduca-dovezi-din-spetele-respinse-de-inspectia-judiciara-domnule-presedinte-v-am-spus-ca-solutiile-de-clasare-sau-respingere.html</guid>
         <pubDate>Thu, 10 Dec 2026 20:38:27 +0000</pubDate>
-    </item>
-    <item>
-        <title>Horoscop 11 decembrie 2026: Zodia care va fi cerută în căsătorie, dar și cea care își va întâlni marea iubire</title>
-        <link>https://www.mediafax.ro/horoscop/horoscop-11-decembrie-2026-zodia-care-va-fi-ceruta-in-casatorie-dar-si-cea-care-isi-va-intalni-marea-iubire-23857921</link>
-        <description>Horoscopul zilei de vineri, aduce oportunități profesionale, câștiguri financiare și schimbări în viața sentimentală. O zodie ar putea primi o cerere în căsătorie, în timp ce o altă zodie și-ar putea întâlni marea iubire. Se pare că vineri este o zi mare pentru unele zodii, în timp ce altele ar putea întâmpina probleme.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/horoscop/horoscop-11-decembrie-2026-zodia-care-va-fi-ceruta-in-casatorie-dar-si-cea-care-isi-va-intalni-marea-iubire-23857921</guid>
-        <pubDate>Thu, 10 Dec 2026 20:55:54 +0000</pubDate>
-    </item>
-    <item>
-        <title>Rusia cumpără din China roboți submarini de mare adâncime. Echipamentele ar putea fi folosite pentru operațiuni militare și sabotaje</title>
-        <link>https://adevarul.ro/stiri-externe/rusia/rusia-cumpara-din-china-roboti-submarini-de-mare-2577858.html</link>
-        <description>Rusia achiziționează de mai mulți ani din China roboți submarini proiectați pentru lucrări inginerești la mare adâncime, dar care ar putea avea și utilizări militare, inclusiv în operațiuni de recunoaștere și amplasare de mine marine, potrivit unei investigații publicate de Bloomberg.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/rusia/rusia-cumpara-din-china-roboti-submarini-de-mare-2577858.html</guid>
-        <pubDate>Thu, 10 Dec 2026 20:39:33 +0000</pubDate>
-    </item>
-    <item>
-        <title>USR acuză un troc periculos la Senat. Dominic Fritz: „Cât mai poate să pretindă AUR că este un partid anti-PSD sau antisistem?”</title>
-        <link>https://www.digi24.ro/stiri/actualitate/politica/usr-acuza-un-troc-periculos-la-senat-dominic-fritz-cat-mai-poate-sa-pretinda-aur-ca-este-un-partid-anti-psd-sau-antisistem-4074639</link>
-        <description>Dominic Fritz, președintele USR, a declarat, în exclusivitate pentru Digi24, că „trocul” PSD-AUR de la Senat este un lucru „grav și periculos” pentru România și că strategia de a păstra PSD în tabăra proocidentală, ca AUR să nu ajungă la putere, are acum efect invers. În același timp, liderul USR nu se așteaptă ca Guvernul Niculescu să fie înlocuit cu un Executiv al unei majorități PSD-AUR, pentru că cele două partide au o relație „profitabilă” în prezent, care funcționează pentru ambele părți…</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/politica/usr-acuza-un-troc-periculos-la-senat-dominic-fritz-cat-mai-poate-sa-pretinda-aur-ca-este-un-partid-anti-psd-sau-antisistem-4074639</guid>
-        <pubDate>Thu, 10 Dec 2026 20:20:00 +0000</pubDate>
     </item>
 </channel>
 </rss>
