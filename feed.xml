@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:58:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:01:24 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Rogobete: Peste 250.000 de furnizori de servicii medicale și farmacii vor fi conectați la noua platformă digitală de sănătate</title>
+        <link>https://www.mediafax.ro/politic/rogobete-peste-250-000-de-furnizori-de-servicii-medicale-si-farmacii-vor-fi-conectati-la-noua-platforma-digitala-de-sanatate-23858490</link>
+        <description>Peste 250.000 de furnizori de servicii medicale și farmacii vor fi conectați la noua Platformă Informatică a Asigurărilor de Sănătate, în cadrul procesului de digitalizare a sistemului medical, a anunțat ministrul Sănătății, Alexandru Rogobete. Aplicația „e-Sănătatea mea” va primi noi funcționalități, iar documente precum biletele de trimitere, scrisorile medicale și recomandările vor putea fi digitalizate.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/politic/rogobete-peste-250-000-de-furnizori-de-servicii-medicale-si-farmacii-vor-fi-conectati-la-noua-platforma-digitala-de-sanatate-23858490</guid>
+        <pubDate>Fri, 11 Dec 2026 17:59:55 +0000</pubDate>
+    </item>
+    <item>
+        <title>După un an de stagnare a veniturilor pensionarilor, Guvernul avertizează că economia ar putea încheia 2026 pe zero. Ce urmează pentru pensii</title>
+        <link>https://adevarul.ro/economie/dupa-un-an-de-stagnare-a-veniturilor-2578423.html</link>
+        <description>România ar putea încheia anul 2026 fără creștere economică, în contextul presiunilor asupra finanțelor publice și al măsurilor necesare pentru reducerea deficitului bugetar, avertizează purtătorul de cuvânt al Guvernului.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/dupa-un-an-de-stagnare-a-veniturilor-2578423.html</guid>
+        <pubDate>Fri, 11 Dec 2026 17:58:51 +0000</pubDate>
+    </item>
     <item>
         <title>Mexic. Un candidat la primărie a fost împușcat mortal după ce i-a luat locul fiicei sale, asasinată în septembrie</title>
         <link>https://www.digi24.ro/stiri/externe/mexic-un-candidat-la-primarie-a-fost-impuscat-mortal-dupa-ce-i-a-luat-locul-fiicei-sale-asasinata-in-septembrie-4076091</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/stiri-interne/educatie/cine-este-carmen-elena-dobrota-noul-2578413.html</guid>
         <pubDate>Fri, 11 Dec 2026 16:48:02 +0000</pubDate>
-    </item>
-    <item>
-        <title>Moșteanu: Îi cer premierului Luca Niculescu să elimine prin ordonanță de urgență articolul 210 din Codul administrativ, articolul care oferă pensii speciale primarilor și baronilor</title>
-        <link>https://www.g4media.ro/mosteanu-ii-cer-premierului-luca-niculescu-sa-elimine-prin-ordonanta-de-urgenta-articolul-210-din-codul-administrativ-articolul-care-ofera-pensii-speciale-primarilor-si-baronilor.html</link>
-        <description>Deputatul USR Ionuș Moșteanu arată că mai sunt 21 de zile până când statul ar putea începe să plătească pensii speciale foștilor primari, viceprimari, șefi de consilii județene. „Îi cer premierului Luca Niculescu să elimine prin ordonanță de urgență articolul 210 din Codul administrativ, articolul care oferă pensii speciale primarilor și baronilor”, transmite Moșteanu, subliniind…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/mosteanu-ii-cer-premierului-luca-niculescu-sa-elimine-prin-ordonanta-de-urgenta-articolul-210-din-codul-administrativ-articolul-care-ofera-pensii-speciale-primarilor-si-baronilor.html</guid>
-        <pubDate>Fri, 11 Dec 2026 16:17:26 +0000</pubDate>
-    </item>
-    <item>
-        <title>Un explorator a descoperit un Pontiac Firebird abandonat, cu cheile în contact, în garajul unui conac părăsit cu peste 70 de camere</title>
-        <link>https://www.libertatea.ro/stiri/pontiac-firebird-descoperit-garaj-conac-abandonat-chei-in-contact-k53pl6s</link>
-        <description>Colin Smith, cunoscut pe YouTube drept The Bearded Explorer, a găsit un Pontiac Firebird acoperit de praf în garajul unui conac abandonat. Cheile garajului erau în casă, iar cele ale mașinii rămăseseră în contact, relatează Supercar Blondie.</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/stiri/pontiac-firebird-descoperit-garaj-conac-abandonat-chei-in-contact-k53pl6s</guid>
-        <pubDate>Fri, 11 Dec 2026 16:20:08 +0000</pubDate>
     </item>
 </channel>
 </rss>
