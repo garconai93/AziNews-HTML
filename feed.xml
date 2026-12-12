@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:01:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:01:27 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Încercând să distrugă Ucraina, Putin distruge Rusia, susține The Economist</title>
+        <link>https://adevarul.ro/stiri-externe/rusia/incercand-sa-distruga-ucraina-putin-distruge-2578143.html</link>
+        <description>Războiul declanșat de Vladimir Putin în urma unui calcul greșit continuă aproape cinci ani mai târziu, iar consecințele sunt tot mai grave pentru economia și societatea rusă.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/rusia/incercand-sa-distruga-ucraina-putin-distruge-2578143.html</guid>
+        <pubDate>Sat, 12 Dec 2026 01:00:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Ce este sindromul inimii de vacanță și de ce trebuie să te ferești de el chiar și când nu ești în vacanțăa</title>
+        <link>https://www.mediafax.ro/externe/ce-este-sindromul-inimii-de-vacanta-si-de-ce-trebuie-sa-te-feresti-de-el-chiar-si-cand-nu-esti-in-vacantaa-23858611</link>
+        <description>Petrecerile, mesele îmbelșugate și paharele în plus pot ascunde un pericol la care puțini se gândesc. Medicii avertizează asupra unui fenomen cunoscut drept „sindromul inimii de vacanță”, care poate afecta inclusiv persoane tinere, fără antecedente de boli cardiovasculare. Un studiu recent a urmărit ce se întâmplă cu inima după un episod de consum excesiv de alcool, iar rezultatele ridică semne de întrebare.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/ce-este-sindromul-inimii-de-vacanta-si-de-ce-trebuie-sa-te-feresti-de-el-chiar-si-cand-nu-esti-in-vacantaa-23858611</guid>
+        <pubDate>Sat, 12 Dec 2026 01:55:06 +0000</pubDate>
+    </item>
     <item>
         <title>Un procent în plus pentru Apărare ar costa România 21 de miliarde de lei anual. De unde ar putea lua statul banii ceruți de Trump</title>
         <link>https://adevarul.ro/stiri-interne/evenimente/un-procent-in-plus-pentru-aparare-ar-costa-romania-2577484.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Digi24</source>
         <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/salariile-medicilor-vor-fi-plafonate-in-polonia-venitul-maxim-care-le-va-fi-permis-cadrelor-medicale-din-sectorul-public-4076147</guid>
         <pubDate>Fri, 11 Dec 2026 19:17:10 +0000</pubDate>
-    </item>
-    <item>
-        <title>Siegfried Mureșan, după numirea lui Bușoi: O încălcare a acordului pe care PNL l-a semnat cu premierul</title>
-        <link>https://www.mediafax.ro/politic/siegfried-muresan-dupa-numirea-lui-busoi-o-incalcare-a-acordului-pe-care-pnl-l-a-semnat-cu-premierul-23858516</link>
-        <description>Europarlamentarul PNL Siegfried Mureșan critică decizia lui Cristian Bușoi de a părăsi Partidul Național Liberal pentru a face parte din Guvern și susține că numirea acestuia încalcă spiritul și prevederile acordului semnat cu Luca Niculescu prin care liberalii și-au asumat statutul de partid de opoziție.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/politic/siegfried-muresan-dupa-numirea-lui-busoi-o-incalcare-a-acordului-pe-care-pnl-l-a-semnat-cu-premierul-23858516</guid>
-        <pubDate>Fri, 11 Dec 2026 19:04:52 +0000</pubDate>
-    </item>
-    <item>
-        <title>Monitorizare alarmă și intervenție rapidă: cine răspunde când se declanșează alarma la 2 noaptea?</title>
-        <link>https://adevarul.ro/stil-de-viata/monitorizare-alarma-si-interventie-rapida-cine-2578444.html</link>
-        <description>Atunci când un sistem de alarmă monitorizat detectează o posibilă intruziune, semnalul este transmis către dispeceratul firmei de securitate. Un operator preia alerta, verifică informațiile disponibile și, conform procedurii stabilite, poate trimite un echipaj de intervenție rapidă</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/monitorizare-alarma-si-interventie-rapida-cine-2578444.html</guid>
-        <pubDate>Fri, 11 Dec 2026 19:37:50 +0000</pubDate>
     </item>
 </channel>
 </rss>
