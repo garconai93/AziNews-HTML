@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sun, 13 Dec 2026 14:58:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:01:23 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>VIDEO Preşedintele Portugaliei, Antonio Jose Martins Seguro, primit cu onoruri militare de Nicușor Dan la Palatul Cotroceni într-o vizită oficială</title>
+        <link>https://www.g4media.ro/video-presedintele-portugaliei-antonio-jose-martins-seguro-primit-cu-onoruri-militare-de-nicusor-dan-la-palatul-cotroceni-intr-o-vizita-oficiala.html</link>
+        <description>Preşedintele Nicuşor Dan l-a primit, duminică, la Palatul Cotroceni, pe preşedintele Republicii Portugheze, Antonio Jose Martins Seguro, aflat într-o vizită oficială în România, transmite Agerpres. Preşedintele portughez a fost primit cu onoruri militare pe platoul de ceremonii. Cei doi preşedinţi vor avea convorbiri tete-a-tete şi oficiale, la finalul cărora vor susţine declaraţii de presă comune.…</description>
+        <source url="https://azinews.ro/feed.xml">G4Media</source>
+        <guid isPermaLink="true">https://www.g4media.ro/video-presedintele-portugaliei-antonio-jose-martins-seguro-primit-cu-onoruri-militare-de-nicusor-dan-la-palatul-cotroceni-intr-o-vizita-oficiala.html</guid>
+        <pubDate>Sun, 13 Dec 2026 14:58:49 +0000</pubDate>
+    </item>
     <item>
         <title>„Ayrton Senna e cel mai bun din toate timpurile”, spune fostul pilot de F1 Martin Brundle</title>
         <link>https://www.g4media.ro/ayrton-senna-e-cel-mai-bun-din-toate-timpurile-spune-fostul-pilot-de-f1-martin-brundle.html</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/stirile-zilei/abia-am-inceput-prima-reactie-a-lui-benjamin-netanyahu-dupa-protestele-violente-de-la-tel-aviv-23859151</guid>
         <pubDate>Sun, 13 Dec 2026 12:11:56 +0000</pubDate>
-    </item>
-    <item>
-        <title>Prim-ministrul român Luca Niculescu se întâlnește luni cu premierul Bulgariei, Rumen Radev</title>
-        <link>https://www.g4media.ro/prim-ministrul-roman-luca-niculescu-se-intalneste-luni-cu-premierul-bulgariei-rumen-radev.html</link>
-        <description>Premierul Luca Niculescu se întâlnește luni cu omologul său bulgar, Rumen Radev, în cadrul unei vizite de lucru la Giurgiu și Ruse, informează Mediafax. Premierul Luca Niculescu va efectua luni o vizită de lucru la Giurgiu și Ruse. Potrivit programului anunțat de Guvern, vizita va începe la ora 11:00, cu o întâlnire cu parlamentarii și…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/prim-ministrul-roman-luca-niculescu-se-intalneste-luni-cu-premierul-bulgariei-rumen-radev.html</guid>
-        <pubDate>Sun, 13 Dec 2026 11:24:39 +0000</pubDate>
     </item>
 </channel>
 </rss>
