@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:01:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:01:23 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Cum arată viața în Oleșki, orașul ucrainean aflat sub ocupație rusă: „Făceam ceai din crenguțe și împărțeam o ciocolată expirată”</title>
+        <link>https://adevarul.ro/stiri-externe/europa/cum-arata-viata-in-oleski-orasul-ucrainean-aflat-2578574.html</link>
+        <description>Foametea a devenit o problemă atât de gravă, încât, în toamna acestui an, autoritățile ucrainene au recurs la drone pentru a le trimite civililor alimente și alte produse de strictă necesitate.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/cum-arata-viata-in-oleski-orasul-ucrainean-aflat-2578574.html</guid>
+        <pubDate>Sun, 13 Dec 2026 00:03:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Zelenski la Sky News: „Nu știu de ce președintele Trump are încredere în Putin. Chiar nu știu”</title>
+        <link>https://www.mediafax.ro/externe/zelenski-la-sky-news-nu-stiu-de-ce-presedintele-trump-are-incredere-in-putin-chiar-nu-stiu-23859032</link>
+        <description>Președintele ucrainean Volodimir Zelenski i-a oferit un interviu corespondentului Sky News, Stuart Ramsay, în care a vorbit despre încălcarea de către Rusia a armistițiului umanitar din octombrie, pentru evacuarea civililor din orașul ocupat Oleșki, despre relația dintre Trump și Putin și despre regretul că țara sa nu a fost invitată la reuniunea G20 de la MIami, care are loc între 14 și 15 decembrie 2026.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/zelenski-la-sky-news-nu-stiu-de-ce-presedintele-trump-are-incredere-in-putin-chiar-nu-stiu-23859032</guid>
+        <pubDate>Sun, 13 Dec 2026 00:25:57 +0000</pubDate>
+    </item>
     <item>
         <title>Donald Trump i-a cerut lui Volodimir Zelenski să meargă la Moscova pentru negocieri directe cu Vladimir Putin: ce s-a discutat în convorbirea tensionată de 50 de minute</title>
         <link>https://www.libertatea.ro/stiri/donald-trump-ii-cere-lui-volodimir-zelenski-sa-mearga-la-moscova-pentru-negocieri-de-pace-cu-vladimir-putin-x4vklfk</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">G4Media</source>
         <guid isPermaLink="true">https://www.g4media.ro/bolojan-discutii-cu-tinerii-liberali-reconstructia-pnl-presupune-munca-seriozitate-si-performanta.html</guid>
         <pubDate>Sat, 12 Dec 2026 19:10:22 +0000</pubDate>
-    </item>
-    <item>
-        <title>Momentul în care un șofer beat lovește un polițist în București, după ce a avariat mai multe mașini. Bărbatul, arestat la domiciliu</title>
-        <link>https://www.digi24.ro/stiri/momentul-in-care-un-sofer-beat-loveste-un-politist-in-bucuresti-dupa-ce-a-avariat-mai-multe-masini-barbatul-arestat-la-domiciliu-4076999</link>
-        <description>Au fost făcute publice imaginile cu momentul în care un șofer beat din București lovește un polițist, după ce a avariat mai multe mașini. Probele din sânge arată că, la o oră după incident, bărbatul avea o alcoolemie de 2,50 grame per litru alcool pur în sânge. Inițial etilotestul indica peste 1 la mie. Instanța a dispus ca el să fie arestat la domiciliu.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/momentul-in-care-un-sofer-beat-loveste-un-politist-in-bucuresti-dupa-ce-a-avariat-mai-multe-masini-barbatul-arestat-la-domiciliu-4076999</guid>
-        <pubDate>Sat, 12 Dec 2026 19:03:50 +0000</pubDate>
-    </item>
-    <item>
-        <title>Un bărbat a fost împuşcat mortal de poliţiști după ce a atacat mai mulţi trecători la Viena</title>
-        <link>https://www.g4media.ro/un-barbat-a-fost-impuscat-mortal-de-politisti-dupa-ce-a-atacat-mai-multi-trecatori-la-viena.html</link>
-        <description>Un bărbat în vârstă de 22 de ani a fost împuşcat mortal de poliţie după ce a atacat mai mulţi trecători la Viena, a anunţat sâmbătă poliţia austriacă, citată de Agerpres. Potrivit poliţiei, bărbatul a rănit patru persoane înainte de a fi împuşcat. Incidentul a avut loc în jurul prânzului în zona din apropierea Dunării,…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/un-barbat-a-fost-impuscat-mortal-de-politisti-dupa-ce-a-atacat-mai-multi-trecatori-la-viena.html</guid>
-        <pubDate>Sat, 12 Dec 2026 19:13:20 +0000</pubDate>
     </item>
 </channel>
 </rss>
