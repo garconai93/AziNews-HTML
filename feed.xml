@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:01:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:01:42 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>A doua seară de doliu național în Serbia: Numărul morților a urcat la 14. Slujbă la Catedrala Sfântul Sava din Belgrad</title>
+        <link>https://www.mediafax.ro/externe/a-doua-seara-de-doliu-national-in-serbia-numarul-mortilor-a-urcat-la-14-slujba-la-catedrala-sfantul-sava-din-belgrad-23859337</link>
+        <description>Duminică, în a doua seară de doliu național în Serbia, sârbii care-i plâng pe cetățenii care au murit după exploziile din Barič, s-au adunat, atât la Belgrad, cât și la Novi Sad și au aprins lumânări. La catedrala Sfântul Sava din Belgrad a avut loc o slujbă de pomenire a victimelor.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/a-doua-seara-de-doliu-national-in-serbia-numarul-mortilor-a-urcat-la-14-slujba-la-catedrala-sfantul-sava-din-belgrad-23859337</guid>
+        <pubDate>Mon, 14 Dec 2026 00:16:41 +0000</pubDate>
+    </item>
+    <item>
+        <title>Polonia, a 21-a economie a lumii, încearcă să obțină un loc permanent în G20. SUA ar vrea, dar ideea întâmpină opoziția altor țări</title>
+        <link>https://adevarul.ro/stiri-externe/europa/polonia-a-21-a-economie-a-lumii-incearca-sa-2578656.html</link>
+        <description>Pentru Polonia, țară cu un produs intern brut de peste 1.000 de miliarde de dolari, obținerea unui loc permanent în G20 reprezintă un test al capacității sale de a transforma creșterea economică în influență politică la nivel internațional. Dar Rusia și alte țări se opun.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/polonia-a-21-a-economie-a-lumii-incearca-sa-2578656.html</guid>
+        <pubDate>Mon, 14 Dec 2026 00:01:25 +0000</pubDate>
+    </item>
     <item>
         <title>„Viața mea este mai rea decât a lor“. Capcana în care cad adolescenții pe Instagram și TikTok</title>
         <link>https://adevarul.ro/stiri-interne/societate/viata-mea-este-mai-rea-decat-a-lor-capcana-in-2561219.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Digi24</source>
         <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/politica/avertismentul-lui-traian-basescu-pentru-psd-sper-sa-se-trezeasca-si-sa-nu-dea-a-doua-pozitie-in-stat-unui-partid-anti-european-4077727</guid>
         <pubDate>Sun, 13 Dec 2026 19:37:27 +0000</pubDate>
-    </item>
-    <item>
-        <title>Arsenal, lider în prima ligă engleză de fotbal de Crăciun</title>
-        <link>https://www.g4media.ro/arsenal-lider-in-prima-liga-engleza-de-fotbal-de-craciun.html</link>
-        <description>Arsenal va sărbători Crăciunul pe primul loc în Premier League, după victoria cu 4-1 obținută duminică în fața lui Bournemouth. Echipa antrenată de Mikel Arteta are un avans de șase puncte față de Manchester City, ocupanta locului secund, potrivit Mediafax. Victoria de duminică i-a asigurat echipei Arsenal un avans de șase puncte față de Manchester…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/arsenal-lider-in-prima-liga-engleza-de-fotbal-de-craciun.html</guid>
-        <pubDate>Sun, 13 Dec 2026 19:43:33 +0000</pubDate>
-    </item>
-    <item>
-        <title>Noul premier israelian Gadi Eisenkot urmează să se întâlnească cu Donald Trump în Florida</title>
-        <link>https://www.g4media.ro/noul-premier-israelian-gadi-eisenkot-urmeaza-sa-se-intalneasca-cu-donald-trump-in-florida.html</link>
-        <description>Noul prim-ministru israelian Gadi Eisenkot urmează să se întâlnească cu preşedintele american Donald Trump în Florida după data de 20 decembrie, potrivit unui înalt oficial israelian, transmite duminică Agerpres. Întrevederea ar fi prima dintre Trump şi Eisenkot de când fostul şef al Statului Major israelian a devenit prim-ministru, joi, după ce a obţinut aprobarea parlamentului…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/noul-premier-israelian-gadi-eisenkot-urmeaza-sa-se-intalneasca-cu-donald-trump-in-florida.html</guid>
-        <pubDate>Sun, 13 Dec 2026 19:22:58 +0000</pubDate>
     </item>
 </channel>
 </rss>
