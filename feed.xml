@@ -5,8 +5,48 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:01:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:01:26 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>ChatGPT poate controla acum întregul computer prin voce. Cum funcționează noua tehnologie OpenAI</title>
+        <link>https://www.mediafax.ro/tehnologie/chatgpt-poate-controla-acum-intregul-computer-prin-voce-cum-functioneaza-noua-tehnologie-openai-23859965</link>
+        <description>OpenAI a lansat Skydive, o tehnologie care îi permite inteligenței artificiale să controleze un computer, să deschidă aplicații, să redacteze e-mailuri și să execute operațiuni complexe doar pe baza unor instrucțiuni rostite sau scrise.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/tehnologie/chatgpt-poate-controla-acum-intregul-computer-prin-voce-cum-functioneaza-noua-tehnologie-openai-23859965</guid>
+        <pubDate>Mon, 14 Dec 2026 23:31:29 +0000</pubDate>
+    </item>
+    <item>
+        <title>Kim Jong-un accelerează programul nuclear. Avertisment pentru Japonia: „O țintă importantă”</title>
+        <link>https://www.mediafax.ro/externe/kim-jong-un-accelereaza-programul-nuclear-avertisment-pentru-japonia-o-tinta-importanta-23859968</link>
+        <description>Liderul nord-coreean Kim Jong-un transmite că intenționează să accelereze programul nuclear, în ciuda apelurilor lansate de Statele Unite ale Americii și Coreea de Sud pentru denuclearizarea Peninsulei Coreene.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/kim-jong-un-accelereaza-programul-nuclear-avertisment-pentru-japonia-o-tinta-importanta-23859968</guid>
+        <pubDate>Mon, 14 Dec 2026 23:57:39 +0000</pubDate>
+    </item>
+    <item>
+        <title>Zelenski, reacție în timpul summitului G20: „Doar presiunea asupra Rusiei poate pune capăt războiului”. Ce i-a transmis lui Putin</title>
+        <link>https://www.mediafax.ro/externe/zelenski-reactie-in-timpul-summitului-g20-doar-presiunea-asupra-rusiei-poate-pune-capat-razboiului-ce-i-a-transmis-lui-putin-23859962</link>
+        <description>Volodimir Zelenski a reacționat după intervențiile liderilor mondiali de la summitul G20, unde Vladimir Putin a vorbit prin videoconferință, iar Donald Trump a susținut că atât Rusia, cât și Ucraina trebuie să contribuie la încheierea războiului.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/zelenski-reactie-in-timpul-summitului-g20-doar-presiunea-asupra-rusiei-poate-pune-capat-razboiului-ce-i-a-transmis-lui-putin-23859962</guid>
+        <pubDate>Mon, 14 Dec 2026 23:18:41 +0000</pubDate>
+    </item>
+    <item>
+        <title>Diabetul la copii, boala pentru care se învinovățesc părinții. Numărul uriaș de înțepături pe care îl suportă bolnavii până la 18 ani</title>
+        <link>https://adevarul.ro/stiri-interne/sanatate/diabetul-la-copii-boala-pentru-care-se-2578757.html</link>
+        <description>Peste 4.000 de copii din România trăiesc cu diabet zaharat de tip 1, astfel că ajung să nu se mai teamă de ace. Boala înseamnă monitorizarea permanentă a glicemiei, calcule înaintea meselor, atenție la efortul fizic și o responsabilitate pe care copilul o împarte, ani la rând, cu părinții.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-interne/sanatate/diabetul-la-copii-boala-pentru-care-se-2578757.html</guid>
+        <pubDate>Mon, 14 Dec 2026 23:30:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Acum 37 de ani la Timișoara începea Revoluția din Decembrie 1989. Ce a stârnit primele proteste</title>
+        <link>https://adevarul.ro/stil-de-viata/magazin/acum-37-de-ani-la-timisoara-incepea-revolutia-din-2578834.html</link>
+        <description>Revoluția română din Decembrie 1989 a pornit de fapt de la un protest pașnic, confesional, organizat de o mână de enoriași din Timișoara. Oamenii care-l susțineau în tăcere pe pastorul Laszlo Tokes au declanșat chiar scânteia care a aprins butoiul cu pulbere al nemulțumirilor populației.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/acum-37-de-ani-la-timisoara-incepea-revolutia-din-2578834.html</guid>
+        <pubDate>Mon, 14 Dec 2026 23:00:25 +0000</pubDate>
+    </item>
     <item>
         <title>Ionuț Radu, seară fabuloasă în Spania! A apărat un penalty după ce fusese jefuit și legat în propria casă</title>
         <link>https://www.mediafax.ro/sport/ionut-radu-seara-fabuloasa-in-spania-a-aparat-un-penalty-dupa-ce-fusese-jefuit-si-legat-in-propria-casa-23859955</link>
@@ -446,46 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/politica/dragos-benea-anunta-calendarul-reorganizarii-2579083.html</guid>
         <pubDate>Mon, 14 Dec 2026 19:18:53 +0000</pubDate>
-    </item>
-    <item>
-        <title>Extinderea Magistralei 3 de metrou spre vestul Bucureștiului: 11,36 km de rețea nouă și opt stații spre Chiajna, Bragadiru și Centura Vest</title>
-        <link>https://www.libertatea.ro/stiri/extinderea-magistralei-3-metrou-bucuresti-vest-protocol-chiajna-cartierul-latin-bragadiru-centura-vest-metrorex-52e38pz</link>
-        <description>A fost semnat luni, 14 decembrie, protocolul de asociere pentru extinderea Magistralei 3 de metrou, proiect care vizează 11,36 kilometri de rețea nouă și opt stații pe trei direcții din vestul Capitalei și zona limitrofă.</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/stiri/extinderea-magistralei-3-metrou-bucuresti-vest-protocol-chiajna-cartierul-latin-bragadiru-centura-vest-metrorex-52e38pz</guid>
-        <pubDate>Mon, 14 Dec 2026 17:45:53 +0000</pubDate>
-    </item>
-    <item>
-        <title>„Aș prefera 12-13 județe la final”. Dragoș Benea, despre reorganizarea teritorială: Harta ADR-urilor este prea drastică</title>
-        <link>https://www.mediafax.ro/stirile-zilei/as-prefera-12-13-judete-la-final-dragos-benea-despre-reorganizarea-teritoriala-harta-adr-urilor-este-prea-drastica-23859879</link>
-        <description>Europarlamentarul Dragoș Benea, coordonatorul proiectului de reorganizare administrativ-teritorială, a declarat luni seara că ar prefera „12-13 județe” la finalul reformei. Potrivit acestuia, structura celor opt Agenții pentru Dezvoltare Regională (ADR) avansată de Lia Olguța Vasilescu este „prea drastică”.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/stirile-zilei/as-prefera-12-13-judete-la-final-dragos-benea-despre-reorganizarea-teritoriala-harta-adr-urilor-este-prea-drastica-23859879</guid>
-        <pubDate>Mon, 14 Dec 2026 19:08:38 +0000</pubDate>
-    </item>
-    <item>
-        <title>Este Dacia Striker de 3 stele mai sigură decât un BMW de 5 stele din 2010? De ce testele Euro NCAP s-au schimbat</title>
-        <link>https://www.libertatea.ro/stiri/cat-de-sigura-este-dacia-striker-cu-3-stele-euro-ncap-comparatie-cu-bmw-de-5-stele-din-2010-cmm9x73</link>
-        <description>Dacia Striker a obținut 3 stele din 5 la Euro NCAP. Cât de îngrijorător e rezultatul pentru o familie care vrea să cumpere noul model? Dacia a pierdut cele mai multe puncte la evitarea accidentelor, dar testele au scos la iveală și câteva puncte slabe în protecția șoferului.</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/stiri/cat-de-sigura-este-dacia-striker-cu-3-stele-euro-ncap-comparatie-cu-bmw-de-5-stele-din-2010-cmm9x73</guid>
-        <pubDate>Mon, 14 Dec 2026 18:30:09 +0000</pubDate>
-    </item>
-    <item>
-        <title>Kelemen Hunor respinge ideea unui referendum național pentru comasarea localităților: „Un nonsens”</title>
-        <link>https://adevarul.ro/politica/kelemen-hunor-respinge-ideea-unui-referendum-2579091.html</link>
-        <description>Liderul UDMR, Kelemen Hunor, respinge ideea unui referendum național pentru comasarea localităților și susține că decizia trebuie să aparțină comunităților vizate. El afirmă că UDMR nu a discutat cu PSD despre reforma administrativă de la instalarea Guvernului.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/politica/kelemen-hunor-respinge-ideea-unui-referendum-2579091.html</guid>
-        <pubDate>Mon, 14 Dec 2026 19:40:45 +0000</pubDate>
-    </item>
-    <item>
-        <title>Singurul suspect arestat în operațiunea globală împotriva grupării ransomware Akira, coordonată din Rusia, a fost prins în România</title>
-        <link>https://www.libertatea.ro/stiri/singurul-suspect-arestat-gruparea-ransomware-akira-prins-romania-coordonata-din-rusia-4qvqyse</link>
-        <description>Singurul suspect arestat în cadrul amplei operațiuni internaționale împotriva grupării de criminalitate informatică Akira, despre care anchetatorii spun că este probabil coordonată din Rusia, a fost prins în România. Acțiunea coordonată s-a desfășurat pe 9 decembrie 2026 la nivelul a 13 țări, sub coordonarea Europol și Eurojust, iar detaliile au fost făcute publice pe 14 decembrie 2026.</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/stiri/singurul-suspect-arestat-gruparea-ransomware-akira-prins-romania-coordonata-din-rusia-4qvqyse</guid>
-        <pubDate>Mon, 14 Dec 2026 16:54:38 +0000</pubDate>
     </item>
 </channel>
 </rss>
