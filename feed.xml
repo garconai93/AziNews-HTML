@@ -5,8 +5,48 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:01:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:01:23 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>O persoană a murit și peste 20 au fost rănite după atacurile rusești asupra sud-estului Ucrainei</title>
+        <link>https://www.mediafax.ro/externe/o-persoana-a-murit-si-peste-20-au-fost-ranite-dupa-atacurile-rusesti-asupra-sud-estului-ucrainei-23861288</link>
+        <description>Atacurile rusești asupra orașului Zaporojie, din sud-estul Ucrainei, s-au soldat cu moartea unei persoane și rănirea a cel puțin 23 de oameni, printre care doi copii, în noaptea de miercuri spre joi.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/o-persoana-a-murit-si-peste-20-au-fost-ranite-dupa-atacurile-rusesti-asupra-sud-estului-ucrainei-23861288</guid>
+        <pubDate>Thu, 17 Dec 2026 03:48:34 +0000</pubDate>
+    </item>
+    <item>
+        <title>Erling Haaland, deghizat în Moș Crăciun, invitat la Manchester United de un copil: „Nu sunt chiar atât de sigur!”</title>
+        <link>https://www.mediafax.ro/sport/erling-haaland-deghizat-in-mos-craciun-invitat-la-manchester-united-de-un-copil-nu-sunt-chiar-atat-de-sigur-23861284</link>
+        <description>Erling Haaland a avut parte de un dialog amuzant cu un mic suporter al lui Manchester United, care i-a cerut să se alăture rivalei lui Manchester City. Atacantul norvegian s-a deghizat în Moș Crăciun și a vizitat mai multe familii din Manchester, oferindu-le cadouri copiilor.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/sport/erling-haaland-deghizat-in-mos-craciun-invitat-la-manchester-united-de-un-copil-nu-sunt-chiar-atat-de-sigur-23861284</guid>
+        <pubDate>Thu, 17 Dec 2026 03:22:56 +0000</pubDate>
+    </item>
+    <item>
+        <title>Previziuni economice pentru 2027, Flavius Valentin Jakubowicz: „Va fi un an de tranziție, de la supraviețuire la o redresare ușoară”</title>
+        <link>https://www.g4media.ro/previziuni-economice-pentru-2027-flavius-valentin-jakubowicz-va-fi-un-an-de-tranzitie-de-la-supravietuire-la-o-redresare-usoara.html</link>
+        <description>Flavius Valentin Jakubowicz, vicepreședinte al Asociației Analiștilor Financiar-Bancari din România, a discutat despre anul economic 2026 și previziunile pentru anul ce urmează, date fiind ultimele luni de instabilitate politică din România, în emisiunea „Harta de impact” de miercuri, 16 decembrie. Vizionează emisiunea integral. În ultima ediție a emisiunii „Harta de Impact” din sezonul 2026, vicepreședintele…</description>
+        <source url="https://azinews.ro/feed.xml">G4Media</source>
+        <guid isPermaLink="true">https://www.g4media.ro/previziuni-economice-pentru-2027-flavius-valentin-jakubowicz-va-fi-un-an-de-tranzitie-de-la-supravietuire-la-o-redresare-usoara.html</guid>
+        <pubDate>Thu, 17 Dec 2026 04:00:12 +0000</pubDate>
+    </item>
+    <item>
+        <title>Câte puncte de pensie acumulezi într-un an în funcție de salariu. Ce bani ai putea primi în 2027</title>
+        <link>https://adevarul.ro/economie/cate-puncte-de-pensie-acumulezi-intr-un-an-in-2579275.html</link>
+        <description>Salariul pe care îl încasează un angajat influențează numărul de puncte de pensie pe care le acumulează în fiecare an. În 2027, valoarea punctului de referință ar urma să crească la 87 de lei, potrivit proiectului de Ordonanță de Urgență publicat de Ministerul Muncii.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/cate-puncte-de-pensie-acumulezi-intr-un-an-in-2579275.html</guid>
+        <pubDate>Thu, 17 Dec 2026 03:00:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Vrei să rezervi un apartament nou? 5 lucruri pe care ar trebui să le știi înainte să dai banii</title>
+        <link>https://adevarul.ro/economie/vrei-sa-rezervi-un-apartament-nou-5-lucruri-pe-2579609.html</link>
+        <description>Cumpărarea unui apartament aflat în construcție poate ascunde riscuri încă din etapa rezervării. O taxă plătită fără verificări sau clauzele dezavantajoase din contract pot îngreuna recuperarea banilor.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/vrei-sa-rezervi-un-apartament-nou-5-lucruri-pe-2579609.html</guid>
+        <pubDate>Thu, 17 Dec 2026 03:30:25 +0000</pubDate>
+    </item>
     <item>
         <title>Cel mai mare schimb de prizonieri din războiul dintre Rusia și Ucraina. Peste 2.000 de militari s-au întors acasă în două zile</title>
         <link>https://www.mediafax.ro/externe/cel-mai-mare-schimb-de-prizonieri-din-razboiul-dintre-rusia-si-ucraina-peste-2-000-de-militari-s-au-intors-acasa-in-doua-zile-23861280</link>
@@ -446,46 +486,6 @@
         <source url="https://azinews.ro/feed.xml">G4Media</source>
         <guid isPermaLink="true">https://www.g4media.ro/macron-si-eisenkot-au-discutat-despre-relansarea-relatiilor-dintre-franta-si-israel-dupa-ani-de-tensiuni.html</guid>
         <pubDate>Wed, 16 Dec 2026 20:37:00 +0000</pubDate>
-    </item>
-    <item>
-        <title>Rogobete, discuții la Washington despre consolidarea parteneriatului dintre Ministerul Sănătății și Banca Mondială. Negocieri pentru reformarea sistemului de sănătate și atragerea investițiilor privat</title>
-        <link>https://www.mediafax.ro/stirile-zilei/rogobete-discutii-la-washington-despre-consolidarea-parteneriatului-dintre-ministerul-sanatatii-si-banca-mondiala-negocieri-pentru-reformarea-sistemului-de-sanatate-si-atragerea-investitiilor-privat-23861207</link>
-        <description>Ministrul Sănătății, Alexandru Rogobete, a anunțat miercuri că a fost prezent la sediul Băncii Mondiale din Washington, unde au avut loc discuții despre consolidarea parteneriatului pe care Ministerul Sănătății îl are cu Banca Mondială. Accentul a fost pus pe două direcții prioritare, asistența tehnică pentru implementarea reformelor structurale și dezvoltarea mecanismelor de atragere a capitalului privat în sănătate.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/stirile-zilei/rogobete-discutii-la-washington-despre-consolidarea-parteneriatului-dintre-ministerul-sanatatii-si-banca-mondiala-negocieri-pentru-reformarea-sistemului-de-sanatate-si-atragerea-investitiilor-privat-23861207</guid>
-        <pubDate>Wed, 16 Dec 2026 20:36:38 +0000</pubDate>
-    </item>
-    <item>
-        <title>România trimite specialiști și autospeciale în Serbia, prin Mecanismul de Protecție Civilă al UE, după exploziile devastatoare de la fabrica de muniții din Barič</title>
-        <link>https://www.g4media.ro/romania-trimite-specialisti-si-autospeciale-in-serbia-prin-mecanismul-de-protectie-civila-al-ue-dupa-exploziile-devastatoare-de-la-fabrica-de-munitii-din-baric.html</link>
-        <description>Comisia Europeană a anunțat miercuri mobilizarea unei misiuni internaționale de sprijin pentru Serbia, în urma exploziilor produse la uzina de explozibili și muniții Prva Iskra din localitatea Barič, în apropiere de Belgrad. România participă activ la operațiune, alături de Italia și Slovenia, cu experți și mijloace tehnice specializate pentru evaluarea riscurilor asupra sănătății publice și…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/romania-trimite-specialisti-si-autospeciale-in-serbia-prin-mecanismul-de-protectie-civila-al-ue-dupa-exploziile-devastatoare-de-la-fabrica-de-munitii-din-baric.html</guid>
-        <pubDate>Wed, 16 Dec 2026 20:10:04 +0000</pubDate>
-    </item>
-    <item>
-        <title>O educatoare, condamnată în Suedia pentru că a lipit bandă adezivă peste gură unor copii de grădiniţă</title>
-        <link>https://www.g4media.ro/o-educatoare-condamnata-pentru-ca-a-lipit-banda-adeziva-peste-gura-unor-copii-de-gradinita.html</link>
-        <description>O educatoare din Suedia a fost condamnată miercuri la o amendă de circa 8.000 de euro şi la plata unor daune-interese după ce a lipit bandă adezivă peste gura mai multor copii de grădiniţă în încercarea de a restabili liniştea în sala de clasă, relatează Agerpres. Copiii aveau şase ani la momentul faptelor, în decembrie…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/o-educatoare-condamnata-pentru-ca-a-lipit-banda-adeziva-peste-gura-unor-copii-de-gradinita.html</guid>
-        <pubDate>Wed, 16 Dec 2026 20:26:06 +0000</pubDate>
-    </item>
-    <item>
-        <title>Președintele polonez, optimist în privința unei baze militare americane permanente după discuțiile cu Trump la Miami</title>
-        <link>https://www.digi24.ro/stiri/externe/presedintele-polonez-optimist-in-privinta-unei-baze-militare-americane-permanente-dupa-discutiile-cu-trump-la-miami-4083117</link>
-        <description>Președintele polonez Karol Nawrocki a declarat că este optimist în ceea ce privește perspectivele unei baze militare americane permanente în Polonia, în urma discuțiilor cu președintele american Donald Trump la summitul G20 de la Miami. O prezență militară permanentă a militarilor SUA în Polonia s-a numărat printre subiectele discutate la întâlnirea lor, a declarat Nawrocki într-o conferință de presă de la sfârșitul summitului de două zile, informează polskieradio.pl.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/presedintele-polonez-optimist-in-privinta-unei-baze-militare-americane-permanente-dupa-discutiile-cu-trump-la-miami-4083117</guid>
-        <pubDate>Wed, 16 Dec 2026 20:05:28 +0000</pubDate>
-    </item>
-    <item>
-        <title>Horoscop joi, 17 decembrie. Leii primesc critici din partea apropiaților, iar Fecioarele caută noi oportunități</title>
-        <link>https://adevarul.ro/stil-de-viata/horoscop/horoscop-joi-17-decembrie-leii-primesc-critici-2579751.html</link>
-        <description>Lorina, astrologul Click!, vine cu predicțiile complete pentru toate cele 12 semne zodiacale, pentru ziua de joi, 17 decembrie.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/horoscop/horoscop-joi-17-decembrie-leii-primesc-critici-2579751.html</guid>
-        <pubDate>Wed, 16 Dec 2026 20:02:23 +0000</pubDate>
     </item>
 </channel>
 </rss>
