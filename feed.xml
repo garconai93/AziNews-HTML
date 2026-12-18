@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:01:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:01:28 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>David Lisnard, candidatul-surpriză din Franța. Cum a transformat rețelele de socializare într-o mașinărie electorală</title>
+        <link>https://adevarul.ro/stiri-externe/europa/david-lisnard-candidatul-surpriza-din-franta-cum-2579984.html</link>
+        <description>Primarul orașului Cannes a devenit unul dintre numele surpriză ale competiției pentru președinția Franței. Ascensiunea sa rapidă este alimentată de o campanie digitală neconvențională, videoclipuri generate cu inteligență artificială și o rețea de susținători care promovează activ candidatura sa.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/david-lisnard-candidatul-surpriza-din-franta-cum-2579984.html</guid>
+        <pubDate>Fri, 18 Dec 2026 03:00:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Elizabeth Holmes cere să fie eliberată din închisoare și acuză procurorii că au ascuns probe în cazul Theranos</title>
+        <link>https://www.mediafax.ro/externe/elizabeth-holmes-cere-sa-fie-eliberata-din-inchisoare-si-acuza-procurorii-ca-au-ascuns-probe-in-cazul-theranos-23862019</link>
+        <description>Elizabeth Holmes, fondatoarea companiei Theranos, condamnată la peste 10 ani de închisoare pentru fraudarea investitorilor, încearcă o nouă strategie pentru a-și anula condamnarea. Avocații săi susțin că procurorii federali au ascuns probe esențiale privind tehnologia de testare a sângelui.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/elizabeth-holmes-cere-sa-fie-eliberata-din-inchisoare-si-acuza-procurorii-ca-au-ascuns-probe-in-cazul-theranos-23862019</guid>
+        <pubDate>Fri, 18 Dec 2026 03:33:33 +0000</pubDate>
+    </item>
     <item>
         <title>Pompeiul din Carpați, dezvăluit de natură, vizibil din dronă. Arheolog: „Pe două parcele de lucernă se desenase orașul roman!“ FOTO</title>
         <link>https://adevarul.ro/stiri-interne/evenimente/pompeiul-din-carpati-dezvaluit-de-natura-vizibil-2579865.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/externe/o-noua-forta-de-politie-in-fasia-gaza-egiptul-va-instrui-palestinienii-23861934</guid>
         <pubDate>Thu, 17 Dec 2026 20:02:32 +0000</pubDate>
-    </item>
-    <item>
-        <title>Cristian Buşoi: Anul viitor vom avea capacităţi noi care vor putea suplini o eventuală nouă secetă care să afecteze Cernavodă</title>
-        <link>https://www.digi24.ro/stiri/economie/energie/cristian-busoi-anul-viitor-vom-avea-capacitati-noi-care-vor-putea-suplini-o-eventuala-noua-seceta-care-sa-afecteze-cernavoda-4085223</link>
-        <description>Ministrul Energiei, Cristian Buşoi, a spus că România va depăşi perioada de „provocare” în ceea ce priveşte asigurarea necesarului de energie electrică la jumătatea anului viitor. El a precizat că în lunile care urmează vor fi puse în funcţiune capacităţi de producţie a energiei care ar putea să suplinească centrala nucleară de la Cernavodă.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/economie/energie/cristian-busoi-anul-viitor-vom-avea-capacitati-noi-care-vor-putea-suplini-o-eventuala-noua-seceta-care-sa-afecteze-cernavoda-4085223</guid>
-        <pubDate>Thu, 17 Dec 2026 20:15:12 +0000</pubDate>
-    </item>
-    <item>
-        <title>Accident rutier în județul Bacău: Un autocar s-a izbit de insula centrală a unui sens giratoriu. 22 de persoane implicate</title>
-        <link>https://www.mediafax.ro/stirile-zilei/accident-rutier-in-judetul-bacau-un-autocar-s-a-izbit-de-insula-centrala-a-unui-sens-giratoriu-22-de-persoane-implicate-23861938</link>
-        <description>Joi seara, un accident rutier s-a produs în comuna Săucești, satul Bogdan Vodă, din județul Bacău. Un autocar a intrat pe insula centrală a unui sens giratoriu. 22 de persoane au fost implicate în accident.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/stirile-zilei/accident-rutier-in-judetul-bacau-un-autocar-s-a-izbit-de-insula-centrala-a-unui-sens-giratoriu-22-de-persoane-implicate-23861938</guid>
-        <pubDate>Thu, 17 Dec 2026 20:07:38 +0000</pubDate>
     </item>
 </channel>
 </rss>
