@@ -5,8 +5,48 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:01:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:01:41 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Pompeiul din Carpați, dezvăluit de natură, vizibil din dronă. Arheolog: „Pe două parcele de lucernă se desenase orașul roman!“ FOTO</title>
+        <link>https://adevarul.ro/stiri-interne/evenimente/pompeiul-din-carpati-dezvaluit-de-natura-vizibil-2579865.html</link>
+        <description>O descoperire făcută în împrejurări neobișnuite i-a surprins pe arheologi într-o vestită așezare din România. Contururile unor clădiri romane, ascunse sub pământ de secole, au devenit vizibile pentru câteva zile, pe două terenuri agricole care însumează circa 5.000 de metri pătrați.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-interne/evenimente/pompeiul-din-carpati-dezvaluit-de-natura-vizibil-2579865.html</guid>
+        <pubDate>Fri, 18 Dec 2026 02:00:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Universitatea Craiova ratează calificarea directă în optimile Conference League: înfrângere clară cu Copenhaga / Posibil duel cu Ajax în play-off</title>
+        <link>https://www.g4media.ro/universitatea-craiova-rateaza-calificarea-directa-in-optimile-conference-league-infrangere-clara-cu-copenhaga-posibil-duel-cu-ajax-in-play-off.html</link>
+        <description>Universitatea Craiova a pierdut ultimul meci din faza ligii a Conference League, joi seară, împotriva formației FC Copenhaga, scor 0-3, pe Stadionul Ion Obemenco. Thapelo Maseko (’29), Robert (’50) și Mohamed Elyounoussi (’71) au marcat pentru danezi. Campioana României termină astfel pe locul al 15-lea grupa extinsă a competiției, cu 10 puncte adunate. Un succes…</description>
+        <source url="https://azinews.ro/feed.xml">G4Media</source>
+        <guid isPermaLink="true">https://www.g4media.ro/universitatea-craiova-rateaza-calificarea-directa-in-optimile-conference-league-infrangere-clara-cu-copenhaga-posibil-duel-cu-ajax-in-play-off.html</guid>
+        <pubDate>Fri, 18 Dec 2026 02:33:03 +0000</pubDate>
+    </item>
+    <item>
+        <title>Un nou medicament pentru slăbit, aprobat în SUA. Promite o scădere în greutate de 20%</title>
+        <link>https://www.mediafax.ro/sanatate/un-nou-medicament-pentru-slabit-aprobat-in-sua-promite-o-scadere-in-greutate-de-20-23862015</link>
+        <description>Administrația pentru Alimente și Medicamente din SUA (FDA) a aprobat un nou tratament pentru obezitate, dezvoltat de compania farmaceutică Novo Nordisk, producătorul Ozempic și Wegovy. În studiile clinice, participanții au pierdut în medie aproximativ 20% din greutatea corporală în 68 de săptămâni.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/sanatate/un-nou-medicament-pentru-slabit-aprobat-in-sua-promite-o-scadere-in-greutate-de-20-23862015</guid>
+        <pubDate>Fri, 18 Dec 2026 02:52:46 +0000</pubDate>
+    </item>
+    <item>
+        <title>Iranul ar fi atacat cel puțin opt petroliere într-o singură zi, număr record de la începutul războiului din Orientul Mijlociu</title>
+        <link>https://www.mediafax.ro/externe/iran-atacuri-petroliere-stramtoarea-ormuz-23862011</link>
+        <description>Cel puțin opt petroliere au fost lovite în incidente maritime produse într-un interval de 24 de ore în Orientul Mijlociu, acesta fiind cel mai mare număr de atacuri înregistrat într-o singură zi de la începutul războiului dintre SUA, Israel și Iran.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/iran-atacuri-petroliere-stramtoarea-ormuz-23862011</guid>
+        <pubDate>Fri, 18 Dec 2026 02:18:17 +0000</pubDate>
+    </item>
+    <item>
+        <title>Donald Trump îi oferă lui Vladimir Putin exact ce are nevoie pentru a continua războiul din Ucraina</title>
+        <link>https://adevarul.ro/stiri-externe/sua/donald-trump-ii-ofera-lui-vladimir-putin-exact-ce-2579920.html</link>
+        <description>Relaxarea sancțiunilor, reducerea sprijinului pentru Ucraina și tensiunile dintre Statele Unite ale Americii și aliații europeni îi transmit lui Vladimir Putin că timpul lucrează în favoarea sa.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/sua/donald-trump-ii-ofera-lui-vladimir-putin-exact-ce-2579920.html</guid>
+        <pubDate>Fri, 18 Dec 2026 02:30:25 +0000</pubDate>
+    </item>
     <item>
         <title>Japonia încearcă să fabrice bere în spațiu. Experiment inedit pe Stația Spațială Internațională</title>
         <link>https://www.mediafax.ro/life-inedit/japonia-incearca-sa-fabrice-bere-in-spatiu-experiment-inedit-pe-statia-spatiala-internationala-23862009</link>
@@ -446,46 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/stirile-zilei/accident-rutier-in-judetul-bacau-un-autocar-s-a-izbit-de-insula-centrala-a-unui-sens-giratoriu-22-de-persoane-implicate-23861938</guid>
         <pubDate>Thu, 17 Dec 2026 20:07:38 +0000</pubDate>
-    </item>
-    <item>
-        <title>Primăria Capitalei pregăteşte o aplicaţie unică. Aceasta va avea o componentă pentru bucureşteni şi alta pentru turişti</title>
-        <link>https://www.g4media.ro/primaria-capitalei-pregateste-o-aplicatie-unica-aceasta-va-avea-o-componenta-pentru-bucuresteni-si-alta-pentru-turisti.html</link>
-        <description>Primăria Municipiului Bucureşti pregăteşte o aplicaţie unică, gratuită, utilă atât pentru locuitori, cât şi pentru turişti. „Cu buget zero, pregătim o aplicație unică a Bucureștiului! Utilă atât pentru locuitori, cât și pentru turiști”, anunță edilul Capitalei, Ciprian Ciucul Câteva din facilitățile pe care le va oferi aplicația: plătești parcarea; afli cel mai bun traseu prin…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/primaria-capitalei-pregateste-o-aplicatie-unica-aceasta-va-avea-o-componenta-pentru-bucuresteni-si-alta-pentru-turisti.html</guid>
-        <pubDate>Thu, 17 Dec 2026 20:08:02 +0000</pubDate>
-    </item>
-    <item>
-        <title>Trump a demis-o pe ambasadoarea adjunctă a SUA la ONU / Tammy Bruce: „În curând îmi voi spune povestea”</title>
-        <link>https://www.g4media.ro/trump-a-demis-o-pe-ambasadoarea-adjuncta-a-sua-la-onu-tammy-bruce-in-curand-imi-voi-spune-povestea.html</link>
-        <description>Preşedintele SUA, Donald Trump, a demis-o pe Tammy Bruce, ambasadoare adjunctă a SUA la Naţiunile Unite, a confirmat Casa Albă joi, conform dpa. Bruce, fostă prezentatoare la Fox News, a transmis pe platforma X că ziua de miercuri a fost ultima în care a făcut parte din administraţia Trump. Ea a reamintit că s-a simţit…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/trump-a-demis-o-pe-ambasadoarea-adjuncta-a-sua-la-onu-tammy-bruce-in-curand-imi-voi-spune-povestea.html</guid>
-        <pubDate>Thu, 17 Dec 2026 20:36:30 +0000</pubDate>
-    </item>
-    <item>
-        <title>Stare de urgență și mobilizarea Gărzii Naționale în SUA. Zeci de instituții publice, ținta unor atacuri cibernetice</title>
-        <link>https://www.mediafax.ro/externe/stare-de-urgenta-si-mobilizarea-garzii-nationale-in-sua-zeci-de-institutii-publice-tinta-unor-atacuri-cibernetice-23861951</link>
-        <description>Instituții publice din cel puțin 17 state americane au fost ținta unui val de atacuri cibernetice. Autoritățile din Maryland și Missouri au declarat stare de urgență, iar Garda Națională a fost mobilizată în Maryland și Virginia.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/externe/stare-de-urgenta-si-mobilizarea-garzii-nationale-in-sua-zeci-de-institutii-publice-tinta-unor-atacuri-cibernetice-23861951</guid>
-        <pubDate>Thu, 17 Dec 2026 20:45:33 +0000</pubDate>
-    </item>
-    <item>
-        <title>Au fost sau nu teroriști în decembrie 1989? Autorul rechizitoriului din Dosarul Revoluției, despre teza loviturii de stat</title>
-        <link>https://www.digi24.ro/stiri/actualitate/au-fost-sau-nu-teroristi-in-decembrie-1989-autorul-rechizitoriului-din-dosarul-revolutiei-despre-teza-loviturii-de-stat-4085229</link>
-        <description>Cătălin Ranco Pițu, fostul șef al Secției Parchetelor Militare și procurorul care a întocmit rechizitoriul în Dosarul Revoluției, a explicat la emisiunea Jurnalul de Seară, de la Digi24, cum a fost construită, în opinia sa, diversiunea privind existența teroriștilor în decembrie 1989 și cine a avut de câștigat de pe urma acesteia. Potrivit fostului procuror militar, gruparea politico-militară din jurul lui Ion Iliescu a urmărit atât legitimarea noii puteri, cât și protejarea unor șefi ai…</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/au-fost-sau-nu-teroristi-in-decembrie-1989-autorul-rechizitoriului-din-dosarul-revolutiei-despre-teza-loviturii-de-stat-4085229</guid>
-        <pubDate>Thu, 17 Dec 2026 20:43:35 +0000</pubDate>
-    </item>
-    <item>
-        <title>Patriarhul Daniel: Prin colinde, copiii şi tinerii învaţă credinţa adevărată, bucuria dăruirii şi frumuseţea comuniunii / Patriarhul și președintele Nicușor Dan, prezenți la concertul tradiţional de c</title>
-        <link>https://www.g4media.ro/patriarhul-daniel-prin-colinde-copiii-si-tinerii-invata-credinta-adevarata-bucuria-daruirii-si-frumusetea-comuniunii-colindele-ne-invita-sa-ascultam-glasul-credintei-si-sa-redescoperim-valorile-ca.html</link>
-        <description>Păstrarea şi transmiterea colindelor româneşti reprezintă nu doar o datorie culturală, ci şi o responsabilitate spirituală, acestea constituind un tezaur preţios al patrimoniului nostru identitar, a afirmat Patriarhul Bisericii Ortodoxe Române, Daniel, conform Agerpres. Întâistătorul BOR a participat, joi seară, la Concertul tradiţional de colinde „Răsăritul cel de Sus”, organizat de Centrul de Presă Basilica…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/patriarhul-daniel-prin-colinde-copiii-si-tinerii-invata-credinta-adevarata-bucuria-daruirii-si-frumusetea-comuniunii-colindele-ne-invita-sa-ascultam-glasul-credintei-si-sa-redescoperim-valorile-ca.html</guid>
-        <pubDate>Thu, 17 Dec 2026 20:50:10 +0000</pubDate>
     </item>
 </channel>
 </rss>
