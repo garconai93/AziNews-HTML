@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:01:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:01:29 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Supranumit „omul-pisică”. Primul Crăciun în libertate după trei decenii de închisoare și nouă execuții contramandate</title>
+        <link>https://www.mediafax.ro/justitie/supranumit-omul-pisica-primul-craciun-in-libertate-dupa-trei-decenii-de-inchisoare-si-noua-executii-contramandate-23862769</link>
+        <description>Un american în vârstă de 63 de ani, care și-a petrecut aproape jumătate din viață în închisoare, a aflat joi că nu se va mai întoarce în penitenciar. Condamnat la moarte într-un dosar de omor, bărbatul a ajuns de trei ori atât de aproape de execuție, încât i-a fost servită ultima masă.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/justitie/supranumit-omul-pisica-primul-craciun-in-libertate-dupa-trei-decenii-de-inchisoare-si-noua-executii-contramandate-23862769</guid>
+        <pubDate>Sat, 19 Dec 2026 03:17:50 +0000</pubDate>
+    </item>
+    <item>
+        <title>Cum s-a născut cel mai lung tunel din România. A străpuns Munții Bucegi după 633 de zile de lucru, „cu o precizie demnă de invidiat“</title>
+        <link>https://adevarul.ro/stil-de-viata/magazin/cum-s-a-nascut-cel-mai-lung-tunel-din-romania-a-2579280.html</link>
+        <description>În 2026 s-a împlinit un secol de la străpungerea celui mai lung tunel feroviar din România. Tunelul Teliu, de aproape 4,4 kilometri, își păstrează recordul, în timp ce lucrările la tunelurile Ormeniș și Homorod, care ar urma să îl depășească în lungime, înregistrează întârzieri mari.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/cum-s-a-nascut-cel-mai-lung-tunel-din-romania-a-2579280.html</guid>
+        <pubDate>Sat, 19 Dec 2026 03:00:25 +0000</pubDate>
+    </item>
     <item>
         <title>De ce se teme cu adevărat Putin de Europa. Ce instrumente are la dispoziție împotriva Rusiei</title>
         <link>https://adevarul.ro/stiri-externe/europa/de-ce-se-teme-cu-adevarat-putin-de-europa-ce-2580276.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Digi24</source>
         <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/sanatate/alexandru-rogobete-anunta-ca-repartitia-suplimentara-la-rezidentiat-va-avea-loc-luni-4087153</guid>
         <pubDate>Fri, 18 Dec 2026 20:16:27 +0000</pubDate>
-    </item>
-    <item>
-        <title>Valeri Zalujnîi, fostul comandant al armatei ucrainene, și-a depus demisia din funcția de ambasador la Londra</title>
-        <link>https://www.mediafax.ro/externe/valeri-zalujnii-fostul-comandant-al-armatei-ucrainene-si-a-depus-demisia-din-functia-de-ambasador-la-londra-23862714</link>
-        <description>Valeri Zalujnîi, ambasadorul Ucrainei în Marea Britanie și fostul comandant-șef al forțelor armate ucrainene, și-a depus demisia, a confirmat vineri, 18 decembrie, purtătoarea sa de cuvânt, Oksana Torop.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/externe/valeri-zalujnii-fostul-comandant-al-armatei-ucrainene-si-a-depus-demisia-din-functia-de-ambasador-la-londra-23862714</guid>
-        <pubDate>Fri, 18 Dec 2026 20:37:24 +0000</pubDate>
-    </item>
-    <item>
-        <title>MAE condamnă atacurile asupra navelor comerciale din Marea Neagră: O nouă escaladare iresponsabilă</title>
-        <link>https://www.mediafax.ro/politic/mae-condamna-atacurile-asupra-navelor-comerciale-din-marea-neagra-o-noua-escaladare-iresponsabila-23862708</link>
-        <description>Ministerul Afacerilor Externe condamnă atacurile asupra unor nave comerciale din Marea Neagră și le califică drept „o nouă escaladare iresponsabilă”, susținând că acțiunile Rusiei în războiul împotriva Ucrainei au consecințe directe asupra securității României.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/politic/mae-condamna-atacurile-asupra-navelor-comerciale-din-marea-neagra-o-noua-escaladare-iresponsabila-23862708</guid>
-        <pubDate>Fri, 18 Dec 2026 20:08:39 +0000</pubDate>
     </item>
 </channel>
 </rss>
