@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:56:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:01:26 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>I-a convins pe Tom Jones și will.i.am în Marea Britanie, iar acum a câștigat „Vocea României”. Povestea Teodorei Sava</title>
+        <link>https://adevarul.ro/showbiz/muzica/i-a-convins-pe-tom-jones-si-william-in-marea-2580354.html</link>
+        <description>Deși părinții săi, un avocat și o economistă, i-au remarcat talentul încă din copilărie, aceștia nu au fost inițial convinși că fiica lor ar trebui să urmeze o carieră muzicală.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/showbiz/muzica/i-a-convins-pe-tom-jones-si-william-in-marea-2580354.html</guid>
+        <pubDate>Sat, 19 Dec 2026 06:53:30 +0000</pubDate>
+    </item>
     <item>
         <title>Finala „Vocea României” 2026 a pus capăt seriei de victorii a lui Tudor Chirilă. Cine a câștigat premiul de 100.000 de euro</title>
         <link>https://adevarul.ro/showbiz/muzica/finala-vocea-romaniei-2026-a-pus-capat-seriei-de-2580352.html</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/cum-s-a-nascut-cel-mai-lung-tunel-din-romania-a-2579280.html</guid>
         <pubDate>Sat, 19 Dec 2026 03:00:25 +0000</pubDate>
-    </item>
-    <item>
-        <title>De ce se teme cu adevărat Putin de Europa. Ce instrumente are la dispoziție împotriva Rusiei</title>
-        <link>https://adevarul.ro/stiri-externe/europa/de-ce-se-teme-cu-adevarat-putin-de-europa-ce-2580276.html</link>
-        <description>Rusia ar prefera să negocieze cu Washingtonul decât cu aliații Ucrainei din Europa, care își mențin sprijinul pentru Kiev și își consolidează capacitățile militare.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/de-ce-se-teme-cu-adevarat-putin-de-europa-ce-2580276.html</guid>
-        <pubDate>Sat, 19 Dec 2026 02:30:25 +0000</pubDate>
     </item>
 </channel>
 </rss>
