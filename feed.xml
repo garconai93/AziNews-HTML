@@ -5,8 +5,32 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:01:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:01:28 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Mierea românească din păduri, cu efecte antibacteriene remarcabile. Ce au descoperit cercetătorii despre produsul comparat cu Manuka</title>
+        <link>https://adevarul.ro/stil-de-viata/magazin/mierea-romaneasca-din-paduri-cu-efecte-2580322.html</link>
+        <description>Un produs apicol românesc, specific zonelor de munte și de pădure, se dovedește a avea o eficiență antibacteriană mai mare decât cea a unor antibiotice. Mai mult, proprietățile sale le depășesc inclusiv pe cele ale faimoasei mieri de Manuka, iar prețul este mult mai accesibil.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/mierea-romaneasca-din-paduri-cu-efecte-2580322.html</guid>
+        <pubDate>Sun, 20 Dec 2026 00:07:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Atac rusesc cu drone asupra unei clădiri care găzduiește un centru cultural francez în Ucraina</title>
+        <link>https://www.mediafax.ro/externe/atac-rusesc-cu-drone-asupra-unei-cladiri-care-gazduieste-un-centru-cultural-francez-in-ucraina-23863204</link>
+        <description>Un centru al Alianței Franceze din orașul ucrainean Dnipro a fost avariat în noaptea de vineri spre sâmbătă, într-un atac rusesc cu drone. Ministerele de Externe ale Franței și Ucrainei au condamnat atacul.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/atac-rusesc-cu-drone-asupra-unei-cladiri-care-gazduieste-un-centru-cultural-francez-in-ucraina-23863204</guid>
+        <pubDate>Sun, 20 Dec 2026 00:11:23 +0000</pubDate>
+    </item>
+    <item>
+        <title>Israelul, zguduit de noi proteste violente. Netanyahu, acuzat că împinge țara spre un război civil</title>
+        <link>https://www.mediafax.ro/externe/israelul-zguduit-de-noi-proteste-violente-netanyahu-acuzat-ca-impinge-tara-spre-un-razboi-civil-23863207</link>
+        <description>Mii de israelieni au ieșit sâmbătă seara pe străzile din Tel Aviv, la îndemnul fostului premier Benjamin Netanyahu, care cere înlăturarea guvernului condus de Gadi Eisenkot. Cel puțin 29 de polițiști au fost răniți și peste 20 de persoane au fost arestate.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/israelul-zguduit-de-noi-proteste-violente-netanyahu-acuzat-ca-impinge-tara-spre-un-razboi-civil-23863207</guid>
+        <pubDate>Sun, 20 Dec 2026 00:48:33 +0000</pubDate>
+    </item>
     <item>
         <title>O piață de două miliarde de oameni se deschide pentru România. „Depinde de noi dacă facem treabă”</title>
         <link>https://adevarul.ro/stiri-externe/in-lume/o-piata-de-doua-miliarde-de-oameni-se-deschide-2580337.html</link>
@@ -462,30 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Digi24</source>
         <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/proiect-pmb-elevii-studentii-si-masteranzii-scutiti-de-taxa-de-promovare-turistica-atunci-cand-se-cazeaza-in-scop-educational-4087939</guid>
         <pubDate>Sat, 19 Dec 2026 17:53:15 +0000</pubDate>
-    </item>
-    <item>
-        <title>Secțiile ATI din București, ocupate în proporție de peste 95%, în prag de sărbători. Programul spitalelor ar putea fi schimbat astfel încât și unitățile normale să primească urgențe</title>
-        <link>https://www.libertatea.ro/stiri/paturi-ati-bucuresti-ocupate-peste-95-ordin-ministru-sanatate-sarbatori-yvcq7w0</link>
-        <description>Ministrul Sănătății, Alexandru Rogobete, a anunțat că va emite săptămâna viitoare un ordin de ministru prin care să reglementeze funcționarea spitalelor în perioada sărbătorilor de iarnă, astfel încât și unitățile care nu au statut de spital de urgență, dar dispun de paturi de Anestezie și Terapie Intensivă (ATI), să accepte transferul pacienților. Măsura vine pe fondul unei presiuni majore asupra sistemului medical din Capitală, unde gradul de ocupare a secțiilor ATI a depășit 95%.</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/stiri/paturi-ati-bucuresti-ocupate-peste-95-ordin-ministru-sanatate-sarbatori-yvcq7w0</guid>
-        <pubDate>Sat, 19 Dec 2026 15:44:54 +0000</pubDate>
-    </item>
-    <item>
-        <title>Ponta povestește cum Grindeanu i-ar fi propus să intre în Guvernul Luca Niculescu. Apoi totul a căzut: „Vă mulțumesc. La revedere!”</title>
-        <link>https://www.digi24.ro/stiri/actualitate/politica/ponta-povesteste-cum-grindeanu-i-ar-fi-propus-sa-intre-in-guvernul-luca-niculescu-apoi-totul-a-cazut-va-multumesc-la-revedere-4087945</link>
-        <description>Fostul premier Victor Ponta susține că liderul PSD, Sorin Grindeanu, i-a propus să facă parte din viitorul Guvern, în timpul negocierilor politice din toamna anului 2026. Ponta afirmă că reușise să strângă 20 de voturi pentru susținerea noului Executiv, însă discuțiile privind intrarea sa la guvernare s-au încheiat după desemnarea lui Luca Niculescu în funcția de prim-ministru.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/politica/ponta-povesteste-cum-grindeanu-i-ar-fi-propus-sa-intre-in-guvernul-luca-niculescu-apoi-totul-a-cazut-va-multumesc-la-revedere-4087945</guid>
-        <pubDate>Sat, 19 Dec 2026 18:12:06 +0000</pubDate>
-    </item>
-    <item>
-        <title>El Niño: cel puțin 11 oameni au murit și 12 sunt dați dispăruți, în urma inundațiilor din Ecuador</title>
-        <link>https://www.libertatea.ro/stiri/el-nino-face-dezastru-in-ecuador-oameni-morti-si-disparuti-din-cauza-ploilor-puternice-v39z6ep</link>
-        <description>Cel puțin 11 persoane au murit, iar alte 12 sunt date dispărute de vineri în două localități din Ecuador, pe fondul unor ploi intense asociate fenomenului El Niño, relatează Deutsche Welle.</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/stiri/el-nino-face-dezastru-in-ecuador-oameni-morti-si-disparuti-din-cauza-ploilor-puternice-v39z6ep</guid>
-        <pubDate>Sat, 19 Dec 2026 18:32:00 +0000</pubDate>
     </item>
 </channel>
 </rss>
