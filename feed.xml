@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:01:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:01:27 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Un cont bancar te poate costa 60 sau 600 de lei pe an. Diferența stă într-un detaliu pe care mulți clienți îl ignoră</title>
+        <link>https://adevarul.ro/economie/un-cont-bancar-te-poate-costa-60-sau-600-de-lei-pe-2578904.html</link>
+        <description>Un cont bancar care pare gratuit poate ajunge să coste sute de lei pe an dacă nu sunt îndeplinite condițiile impuse de bancă. O comparație a ofertelor de la opt instituții bancare arată că, pentru aceleași operațiuni, cheltuielile anuale pot varia de la 60 la 600 de lei.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/un-cont-bancar-te-poate-costa-60-sau-600-de-lei-pe-2578904.html</guid>
+        <pubDate>Sun, 20 Dec 2026 23:36:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Marea Neagră, printre cele mai periculoase rute maritime din lume. Peste 170 de atacuri asupra navelor comerciale</title>
+        <link>https://www.mediafax.ro/externe/marea-neagra-printre-cele-mai-periculoase-rute-maritime-din-lume-peste-170-de-atacuri-asupra-navelor-comerciale-23863612</link>
+        <description>Peste 170 de atacuri asupra navelor comerciale au fost raportate în Marea Neagră și Marea Azov din iulie până în decembrie 2026. Intensificarea atacurilor în largul coastelor României și Bulgariei accentuează temerile legate de extinderea războiului din Ucraina și de securitatea comerțului internațional.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/marea-neagra-printre-cele-mai-periculoase-rute-maritime-din-lume-peste-170-de-atacuri-asupra-navelor-comerciale-23863612</guid>
+        <pubDate>Sun, 20 Dec 2026 23:28:44 +0000</pubDate>
+    </item>
     <item>
         <title>Mbappé și-a sărbătorit ziua de naștere cu o dublă pentru Real Madrid. Napoli, încă un pas greșit în Serie A</title>
         <link>https://www.mediafax.ro/sport/mbappe-si-a-sarbatorit-ziua-de-nastere-cu-o-dubla-pentru-real-madrid-napoli-inca-un-pas-gresit-in-serie-a-23863603</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/sport/javier-rodriguez-23863512</guid>
         <pubDate>Sun, 20 Dec 2026 17:13:37 +0000</pubDate>
-    </item>
-    <item>
-        <title>Un pilot easyJet a demisionat după ce a fost filmat beat înaintea unui zbor din Egipt către Marea Britanie</title>
-        <link>https://www.mediafax.ro/externe/un-pilot-easyjet-a-demisionat-dupa-ce-a-fost-filmat-beat-inaintea-unui-zbor-din-egipt-catre-marea-britanie-23863516</link>
-        <description>Un copilot al companiei aeriene easyJet a demisionat după ce a fost filmat în stare avansată de ebrietate în timpul unei escale în Egipt, în ziua în care urma să efectueze un zbor către Marea Britanie.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/externe/un-pilot-easyjet-a-demisionat-dupa-ce-a-fost-filmat-beat-inaintea-unui-zbor-din-egipt-catre-marea-britanie-23863516</guid>
-        <pubDate>Sun, 20 Dec 2026 17:33:16 +0000</pubDate>
-    </item>
-    <item>
-        <title>Marine Le Pen își nuanțează poziția: Franța va continua să livreze arme Ucrainei dacă va deveni președinte</title>
-        <link>https://www.digi24.ro/stiri/externe/ue/marine-le-pen-isi-nuanteaza-pozitia-franta-va-continua-sa-livreze-arme-ucrainei-daca-va-deveni-presedinte-4088713</link>
-        <description>Marine Le Pen, lidera extremei drepte franceze și potențial candidat la alegerile prezidențiale din 2027, afirmă că Franța va continua să furnizeze armament Ucrainei dacă va câștiga scrutinul. Declarația nuanțează poziția exprimată anterior de aceasta, potrivit căreia Parisul nu ar mai trebui să acorde noi ajutoare Kievului, dincolo de angajamentele deja asumate. Le Pen invocă situația dificilă a finanțelor publice franceze, dar susține că sprijinul militar și umanitar pentru Ucraina trebuie…</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/ue/marine-le-pen-isi-nuanteaza-pozitia-franta-va-continua-sa-livreze-arme-ucrainei-daca-va-deveni-presedinte-4088713</guid>
-        <pubDate>Sun, 20 Dec 2026 17:10:32 +0000</pubDate>
     </item>
 </channel>
 </rss>
