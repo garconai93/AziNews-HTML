@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:01:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:01:29 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Roman Abramovici și Ilan Șor, roluri-cheie în crearea sistemului rusesc de plăți folosit pentru ocolirea sancțiunilor</title>
+        <link>https://adevarul.ro/stiri-externe/rusia/roman-abramovici-si-ilan-sor-roluri-cheie-in-2580898.html</link>
+        <description>Miliardarul Roman Abramovici a jucat un rol important în crearea A7, un sistem rusesc de plăți care permite Moscovei să ocolească sancțiunile atunci când cumpără componente cu dublă utilizare pentru industria militară, relatează Financial Times.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/rusia/roman-abramovici-si-ilan-sor-roluri-cheie-in-2580898.html</guid>
+        <pubDate>Tue, 22 Dec 2026 02:40:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Fenomenul „Costul mort al Crăciunului“. Câți bani se pierd din darurile nepotrivite</title>
+        <link>https://adevarul.ro/economie/fenomenul-costul-mort-al-craciunului-cati-bani-2580208.html</link>
+        <description>Un pulover care rămâne în dulap, un parfum care nu este pe gustul celui care îl primește sau o decorațiune de care acesta nu are nevoie sunt cadouri care pot costa sute de lei, dar care valorează mult mai puțin pentru destinatari.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/fenomenul-costul-mort-al-craciunului-cati-bani-2580208.html</guid>
+        <pubDate>Tue, 22 Dec 2026 02:05:25 +0000</pubDate>
+    </item>
     <item>
         <title>Polul Nord magnetic al Pământului își încetinește deplasarea către Siberia. Ce arată cele mai recente măsurători</title>
         <link>https://adevarul.ro/stil-de-viata/stiinta/polul-nord-magnetic-al-pamantului-isi-incetineste-2580868.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">G4Media</source>
         <guid isPermaLink="true">https://www.g4media.ro/grindeanu-spune-ca-psd-nu-poate-avea-un-parteneriat-pe-termen-lung-cu-aur-nu-si-tine-cuvantul.html</guid>
         <pubDate>Mon, 21 Dec 2026 20:31:59 +0000</pubDate>
-    </item>
-    <item>
-        <title>Nelămurirea lui Kelemen Hunor privind bugetul pe 2027: pe ce se bazează creșterea economică și inflația? „Eu nu văd premisele”</title>
-        <link>https://www.digi24.ro/stiri/actualitate/politica/nelamurirea-lui-kelemen-hunor-privind-bugetul-prezentat-de-guvern-pe-ce-bazeaza-cresterea-economica-si-inflatia-eu-nu-vad-premisele-4090367</link>
-        <description>Liderul UDMR, Kelemen Hunor, a declarat, luni seară, că ţinta de deficit pare respectată în proiectul de buget pe anul 2027, dar că nu înţelege pe ce se bazează creşterea de 1,9 la sută şi că nu vede premisele pentru această creştere. Kelemen Hunor a precizat că UDMR va încerca să formuleze unele amendamente.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/politica/nelamurirea-lui-kelemen-hunor-privind-bugetul-prezentat-de-guvern-pe-ce-bazeaza-cresterea-economica-si-inflatia-eu-nu-vad-premisele-4090367</guid>
-        <pubDate>Mon, 21 Dec 2026 20:19:22 +0000</pubDate>
-    </item>
-    <item>
-        <title>Moscova şi-a intensificat legăturile aeriene către Kaliningrad în decembrie. Cel puţin 10 curse au fost făcute de un gigant Antonov-124</title>
-        <link>https://www.digi24.ro/stiri/externe/moscova-si-a-intensificat-legaturile-aeriene-catre-kaliningrad-in-decembrie-cel-putin-10-curse-au-fost-facute-de-un-gigant-antonov-124-4090375</link>
-        <description>Puntea aeriană dintre Rusia şi exclava sa Kaliningrad s-a intensificat puternic în decembrie, cu cel puţin o cursă la fiecare patru zile a celui mai mare avion de marfă rus, potrivit unei analize realizate de AFP pe baza datelor privind traficul aerian, în contextul în care Vladimir Putin a anunţat că doreşte să consolideze instalaţiile militare din această zonă.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/moscova-si-a-intensificat-legaturile-aeriene-catre-kaliningrad-in-decembrie-cel-putin-10-curse-au-fost-facute-de-un-gigant-antonov-124-4090375</guid>
-        <pubDate>Mon, 21 Dec 2026 20:35:54 +0000</pubDate>
     </item>
 </channel>
 </rss>
