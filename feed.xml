@@ -5,8 +5,32 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:01:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:01:38 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Cât te costă un cont bancar aparent gratuit. Diferența poate ajunge la 240 de lei pe an pentru aceleași operațiuni</title>
+        <link>https://adevarul.ro/economie/cat-te-costa-un-cont-bancar-aparent-gratuit-2578058.html</link>
+        <description>Pentru aceleași operațiuni bancare, diferența de cost poate ajunge la 240 de lei pe an. Irina Chițu, director general FinZoom, explică pentru „Adevărul” când pierd clienții gratuitatea și ce comisioane pot evita.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/cat-te-costa-un-cont-bancar-aparent-gratuit-2578058.html</guid>
+        <pubDate>Thu, 24 Dec 2026 01:00:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Rodri dezvăluie obiectivul pentru care a venit la FC Barcelona</title>
+        <link>https://www.mediafax.ro/sport/rodri-dezvaluie-obiectivul-pentru-care-a-venit-la-fc-barcelona-23865128</link>
+        <description>Rodri, câștigător al Balonului de Aur în 2024, și-a stabilit un obiectiv clar la FC Barcelona: să contribuie la construirea unei echipe tot mai puternice de la un sezon la altul și să ajute clubul catalan să câștige din nou Liga Campionilor.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/sport/rodri-dezvaluie-obiectivul-pentru-care-a-venit-la-fc-barcelona-23865128</guid>
+        <pubDate>Thu, 24 Dec 2026 01:33:56 +0000</pubDate>
+    </item>
+    <item>
+        <title>Explozie puternică la o fabrică chimică din China. Cel puțin doi morți și peste 1.000 de oameni evacuați</title>
+        <link>https://www.mediafax.ro/externe/explozie-fabrica-chimica-china-doi-morti-23865125</link>
+        <description>O explozie puternică a distrus parțial o fabrică de produse chimice din nordul Chinei, provocând moartea a cel puțin două persoane și declanșând o amplă operațiune de salvare. Autoritățile au evacuat peste 1.000 de locuitori din trei sate învecinate, din cauza riscului producerii unor noi explozii.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/explozie-fabrica-chimica-china-doi-morti-23865125</guid>
+        <pubDate>Thu, 24 Dec 2026 01:01:33 +0000</pubDate>
+    </item>
     <item>
         <title>Rețeta secretă a băuturii de iarnă, cu efect afrodisiac, băută de strămoșii noștri în preajma Crăciunului</title>
         <link>https://adevarul.ro/stil-de-viata/magazin/reteta-secreta-a-bauturii-de-iarna-cu-efect-2581219.html</link>
@@ -462,30 +486,6 @@
         <source url="https://azinews.ro/feed.xml">G4Media</source>
         <guid isPermaLink="true">https://www.g4media.ro/sania-lui-mos-craciun-e-monitorizata-pe-flightradar24-zborul-are-indicativul-r3dn053-a-plecat-de-la-polul-nord-si-se-va-intoarce-tot-acolo-dupa-ce-va-da-ocolul-pamantului.html</guid>
         <pubDate>Wed, 23 Dec 2026 20:17:30 +0000</pubDate>
-    </item>
-    <item>
-        <title>Fostul primar al metropolei chineze Chongqing, exclus din partid după ce ar fi citit cărți interzise</title>
-        <link>https://www.g4media.ro/fostul-primar-al-metropolei-chineze-chongqing-exclus-din-partid-dupa-ce-ar-fi-citit-carti-interzise.html</link>
-        <description>Fostul primar al metropolei chineze Chongqing, Hu Henghua, a fost exclus miercuri din Partidul Comunist și destituit din funcțiile publice, în urma unei anchete care vizează acuzații de corupție și abuz de putere, relatează Xinhua. Printre abaterile care i se impută se numără și lectura unor cărți considerate de autorități ca având un conținut politic…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/fostul-primar-al-metropolei-chineze-chongqing-exclus-din-partid-dupa-ce-ar-fi-citit-carti-interzise.html</guid>
-        <pubDate>Wed, 23 Dec 2026 20:40:32 +0000</pubDate>
-    </item>
-    <item>
-        <title>Nicușor Dan: România este pregătită pentru unirea cu Republica Moldova, dacă cetățenii o vor</title>
-        <link>https://www.g4media.ro/nicusor-dan-romania-este-pregatita-pentru-unirea-cu-republica-moldova-daca-cetatenii-o-vor.html</link>
-        <description>Președintele Nicușor Dan a declarat miercuri seară că România este pregătită pentru unirea cu Republica Moldova, însă a subliniat că o eventuală decizie în acest sens aparține exclusiv cetățenilor de peste Prut, relatează Mediafax. Șeful statului a spus că își dorește reunificarea celor două țări și a reconfirmat disponibilitatea Bucureștiului, exprimată și printr-o declarație a…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/nicusor-dan-romania-este-pregatita-pentru-unirea-cu-republica-moldova-daca-cetatenii-o-vor.html</guid>
-        <pubDate>Wed, 23 Dec 2026 20:41:24 +0000</pubDate>
-    </item>
-    <item>
-        <title>VIDEO | Un influencer brazilian susține că a primit implanturi mamare feminine fără acordul său, la o clinică din Turcia</title>
-        <link>https://www.g4media.ro/video-un-influencer-brazilian-sustine-ca-a-primit-implanturi-mamare-feminine-fara-acordul-sau-la-o-clinica-din-turcia.html</link>
-        <description>Un influencer brazilian afirmă că o clinică din Turcia i-a implantat proteze mamare feminine, deși el solicitase o intervenție pentru mărirea mușchilor pectorali, relatează People.com și New York Post. Bărbatul susține că medicul a schimbat dimensiunea și tipul implanturilor fără să-i ceară acordul. Acesta a început ședințe de psihoterapie și intenționează să dea clinica în…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/video-un-influencer-brazilian-sustine-ca-a-primit-implanturi-mamare-feminine-fara-acordul-sau-la-o-clinica-din-turcia.html</guid>
-        <pubDate>Wed, 23 Dec 2026 20:20:07 +0000</pubDate>
     </item>
 </channel>
 </rss>
