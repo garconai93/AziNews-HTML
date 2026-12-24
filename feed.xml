@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:01:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:01:27 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Rețeta secretă a băuturii de iarnă, cu efect afrodisiac, băută de strămoșii noștri în preajma Crăciunului</title>
+        <link>https://adevarul.ro/stil-de-viata/magazin/reteta-secreta-a-bauturii-de-iarna-cu-efect-2581219.html</link>
+        <description>Faimosul vin fiert nu este nici pe departe o băutură tradițională la români. A fost important pe la mijlocul secolului al XIX lea și era considerat „băutură englezească”. În schimb românii preferau o băutură caldă delicioasă de origine turcească, dar și un rachiu fiert cu totul special.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/reteta-secreta-a-bauturii-de-iarna-cu-efect-2581219.html</guid>
+        <pubDate>Thu, 24 Dec 2026 00:30:25 +0000</pubDate>
+    </item>
     <item>
         <title>Cât mai rezistă Putin? Istoricul Adrian Cioroianu definește „termenul de garanție“ al regimului de la Kremlin: „Există o ciclicitate în istoria Rusiei“</title>
         <link>https://adevarul.ro/stiri-interne/evenimente/cat-mai-rezista-putin-istoricul-adrian-cioroianu-2581209.html</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">G4Media</source>
         <guid isPermaLink="true">https://www.g4media.ro/video-un-influencer-brazilian-sustine-ca-a-primit-implanturi-mamare-feminine-fara-acordul-sau-la-o-clinica-din-turcia.html</guid>
         <pubDate>Wed, 23 Dec 2026 20:20:07 +0000</pubDate>
-    </item>
-    <item>
-        <title>Un tată și-a găsit soția și copilul de 10 ani inconștienți în casă. Minorul a murit. Ce suspectează polițiștii</title>
-        <link>https://adevarul.ro/stiri-locale/constanta/un-tata-si-a-gasit-sotia-si-copilul-de-10-ani-2581486.html</link>
-        <description>Un copil de 10 ani a murit, iar mama sa, în vârstă de 48 de ani, a fost transportată la spital, după ce amândoi au fost găsiți inconștienți într-o locuință din municipiul Constanța.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stiri-locale/constanta/un-tata-si-a-gasit-sotia-si-copilul-de-10-ani-2581486.html</guid>
-        <pubDate>Wed, 23 Dec 2026 20:14:29 +0000</pubDate>
     </item>
 </channel>
 </rss>
