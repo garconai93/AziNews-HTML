@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:53:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:01:27 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Cum au reușit rușii să redeschidă Podul Crimeea după o lună și jumătate de blocaj. Improvizația prin care a fost reluat traficul auto</title>
+        <link>https://adevarul.ro/stiri-externe/europa/cum-au-reusit-rusii-sa-redeschida-podul-crimeea-2581720.html</link>
+        <description>Traficul rutier pe Podul Crimeea a fost reluat în dimineața zilei de 25 decembrie, după o perioadă de aproximativ o lună și jumătate în care circulația mașinilor a fost întreruptă. Redeschiderea s-a făcut însă în condiții speciale, printr-o schemă temporară de ocolire.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/cum-au-reusit-rusii-sa-redeschida-podul-crimeea-2581720.html</guid>
+        <pubDate>Fri, 25 Dec 2026 08:55:15 +0000</pubDate>
+    </item>
+    <item>
+        <title>Sentimentul pro-european se consolidează în Ungaria după înfrângerea categorică în alegeri a lui Viktor Orban, iar rezervele față de Ucraina se atenuează</title>
+        <link>https://www.g4media.ro/sentimentul-pro-european-se-consolideaza-in-ungaria-dupa-infrangerea-categorica-in-alegeri-a-lui-viktor-orban-iar-rezervele-fata-de-ucraina-se-atenueaza.html</link>
+        <description>Analiză NÉPSZABADSÁG (Ungaria), via Rador: Dintre cele 27 de state membre ale Uniunii Europene, Ungaria a înregistrat cea mai mare creștere a încrederii în UE în ultimele luni. În timp ce în primăvară 51% dintre unguri au declarat că au mai degrabă încredere în UE, toamna procentul acestora a ajuns deja la 60%. Aceasta plasează…</description>
+        <source url="https://azinews.ro/feed.xml">G4Media</source>
+        <guid isPermaLink="true">https://www.g4media.ro/sentimentul-pro-european-se-consolideaza-in-ungaria-dupa-infrangerea-categorica-in-alegeri-a-lui-viktor-orban-iar-rezervele-fata-de-ucraina-se-atenueaza.html</guid>
+        <pubDate>Fri, 25 Dec 2026 08:54:48 +0000</pubDate>
+    </item>
     <item>
         <title>Tensiuni noi între SUA și China, după ce Trump a anunțat noi restricții privind cipurile pentru inteligență artificială</title>
         <link>https://adevarul.ro/stiri-externe/sua/tensiuni-noi-intre-sua-si-china-dupa-ce-trump-a-2581709.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/stiri-interne/evenimente/fiul-lui-tudorel-toader-nu-renunta-cere-din-nou-2581694.html</guid>
         <pubDate>Fri, 25 Dec 2026 06:25:46 +0000</pubDate>
-    </item>
-    <item>
-        <title>Românii care își serbează onomastica pe 25 decembrie. Prenume pe care mulți nu le asociază cu sărbătoarea Nașterii Domnului</title>
-        <link>https://adevarul.ro/stil-de-viata/magazin/romanii-care-isi-serbeaza-onomastica-pe-25-2581697.html</link>
-        <description>Prima zi de Crăciun este și prilej de sărbătoare pentru românii care poartă anumite prenume cu semnificație creștină. Pe 25 decembrie, tradiția îi include pe cei care poartă nume asociate cu Iisus Hristos și cu Nașterea Domnului.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/romanii-care-isi-serbeaza-onomastica-pe-25-2581697.html</guid>
-        <pubDate>Fri, 25 Dec 2026 06:45:23 +0000</pubDate>
-    </item>
-    <item>
-        <title>Marile provocări ale anului 2026 în domeniul energetic din România. Monica David, vicepreședinte AEI: „Investiții de miliarde și vulnerabilitate la fiecare factură”</title>
-        <link>https://www.mediafax.ro/economic/marile-provocari-ale-anului-2026-in-domeniul-energetic-din-romania-monica-david-vicepresedinte-aei-investitii-de-miliarde-si-vulnerabilitate-la-fiecare-factura-23865015</link>
-        <description>Anul care tocmai se încheie a forțat din toate direcțiile și pe toate componentele sistemul energetic național, dar, dincolo de creșterea facturilor, acesta și-a dovedit reziliența, iar românii au avut acces la energie, gaze și combustibili. La solicitare reporterului Mediafax, Monica David, vicepreședinte al Asociației Energia Inteligentă (AEI), a coagulat poziția experților din cadrul organizației într-o amplă retrospectivă a provocărilor și reușitelor din ultimele 12 luni.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/economic/marile-provocari-ale-anului-2026-in-domeniul-energetic-din-romania-monica-david-vicepresedinte-aei-investitii-de-miliarde-si-vulnerabilitate-la-fiecare-factura-23865015</guid>
-        <pubDate>Fri, 25 Dec 2026 06:00:48 +0000</pubDate>
     </item>
 </channel>
 </rss>
