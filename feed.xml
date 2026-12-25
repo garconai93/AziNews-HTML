@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:55:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:01:27 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Senzație de prea plin după mesele de Crăciun? Cum poți trece mai ușor peste acest disconfort</title>
+        <link>https://www.mediafax.ro/social/senzatie-de-prea-plin-dupa-mesele-de-craciun-cum-poti-trece-mai-usor-peste-acest-disconfort-23865444</link>
+        <description>Mesele bogate de Crăciun, deserturile și gustările dintre întâlnirile cu familia și prietenii pot duce rapid la supraalimentare și la un disconfort digestiv. Specialiștii în nutriție explică de ce excesele alimentare sunt greu de evitat în perioada sărbătorilor și ce putem face pentru a calma stomacul după un festin prea consistent.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/social/senzatie-de-prea-plin-dupa-mesele-de-craciun-cum-poti-trece-mai-usor-peste-acest-disconfort-23865444</guid>
+        <pubDate>Fri, 25 Dec 2026 01:56:39 +0000</pubDate>
+    </item>
     <item>
         <title>„Situația nu trebuie trecută cu vederea”. Purtătorul de cuvânt al Patriarhiei Române, reacție după ce preotul român din Ucraina, mobilizat pentru război, a fost eliberat</title>
         <link>https://www.mediafax.ro/social/situatia-nu-trebuie-trecuta-cu-vederea-purtatorul-de-cuvant-al-patriarhiei-romane-reactie-dupa-ce-preotul-roman-din-ucraina-mobilizat-pentru-razboi-a-fost-eliberat-23865440</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Digi24</source>
         <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/mapamond/caldura-extrema-in-brazilia-cate-grade-s-au-inregistrat-in-rio-de-janeiro-si-pana-cand-ar-putea-persista-fenomenul-4094009</guid>
         <pubDate>Thu, 24 Dec 2026 19:11:56 +0000</pubDate>
-    </item>
-    <item>
-        <title>Bernadette Szocs, desemnată sportiva anului 2026 de Federația Română de Tenis de Masă</title>
-        <link>https://www.mediafax.ro/sport/bernadette-szocs-desemnata-sportiva-anului-2026-de-federatia-romana-de-tenis-de-masa-23865409</link>
-        <description>Bernadette Szocs a fost desemnată laureata anului 2026 de Federația Română de Tenis de Masă, potrivit clasamentului publicat joi.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/sport/bernadette-szocs-desemnata-sportiva-anului-2026-de-federatia-romana-de-tenis-de-masa-23865409</guid>
-        <pubDate>Thu, 24 Dec 2026 19:19:14 +0000</pubDate>
     </item>
 </channel>
 </rss>
