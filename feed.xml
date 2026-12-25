@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:01:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:02:03 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Natalitatea ca misiune patriotică. Conservatorii din Japonia vor mai mulți copii pentru a „salva cultura tradițională“ a țării</title>
+        <link>https://adevarul.ro/stiri-externe/in-lume/natalitatea-ca-misiune-patriotica-conservatorii-2581439.html</link>
+        <description>În plin declin demografic accelerat, un grup de activiste, influenceri și politicieni conservatori din Japonia promovează ideea că a avea mai mulți copii nu este doar o alegere personală, ci și o datorie față de națiune.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/in-lume/natalitatea-ca-misiune-patriotica-conservatorii-2581439.html</guid>
+        <pubDate>Fri, 25 Dec 2026 21:33:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Fată de 13 ani, luată cu forța din casă de trei bărbați, în Caraș-Severin</title>
+        <link>https://www.mediafax.ro/social/fata-de-13-ani-luata-cu-forta-din-casa-de-trei-barbati-in-caras-severin-23865705</link>
+        <description>Trei bărbați, cu vârste între 18 și 31 de ani, au fost arestați preventiv pentru 30 de zile, după ce ar fi luat cu forța o fată de 13 ani din locuința sa, în orașul Bocșa din județul Caraș-Severin. Minora a fost găsită de polițiști pe un teren viran, împreună cu cei trei bărbați.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/social/fata-de-13-ani-luata-cu-forta-din-casa-de-trei-barbati-in-caras-severin-23865705</guid>
+        <pubDate>Fri, 25 Dec 2026 21:15:39 +0000</pubDate>
+    </item>
     <item>
         <title>„Este iresponsabil și superficial”. Candidatul favorit la președinția Serbiei refuză să acuze Rusia pentru explozia de la fabrica de muniție</title>
         <link>https://adevarul.ro/stiri-externe/europa/este-iresponsabil-si-superficial-candidatul-2581810.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/externe/livrare-speciala-in-ziua-de-craciun-militarii-ucraineni-au-trimis-un-brad-impodobit-cu-ajutorul-unei-drone-cadoul-a-ajuns-intr-o-regiune-afectata-de-razboi-23865646</guid>
         <pubDate>Fri, 25 Dec 2026 16:11:14 +0000</pubDate>
-    </item>
-    <item>
-        <title>Armistițiul de Crăciun din 1914. Ziua în care soldații britanici și germani au încetat să lupte în Primul Război Mondial</title>
-        <link>https://www.mediafax.ro/life-inedit/armistitiul-de-craciun-din-1914-ziua-in-care-soldatii-britanici-si-germani-au-incetat-sa-lupte-in-primul-razboi-mondial-23865649</link>
-        <description>În urmă cu 112 ani, în timpul Primului Război Mondial, soldații britanici și germani au depus temporar armele pentru a sărbători împreună Crăciunul. Au cântat colinde, au făcut schimb de cadouri și, în unele locuri, au jucat chiar și fotbal.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/life-inedit/armistitiul-de-craciun-din-1914-ziua-in-care-soldatii-britanici-si-germani-au-incetat-sa-lupte-in-primul-razboi-mondial-23865649</guid>
-        <pubDate>Fri, 25 Dec 2026 16:10:07 +0000</pubDate>
-    </item>
-    <item>
-        <title>Reacția României după încălcarea spațiului aerian finlandez de o rachetă rusă. Ce spune MAE</title>
-        <link>https://www.digi24.ro/stiri/reactia-romaniei-dupa-incalcarea-spatiului-aerian-finlandez-de-o-racheta-rusa-ce-spune-mae-4094863</link>
-        <description>Ministrul de Externe, Dan Neculăescu, îşi exprimă vineri solidaritatea deplină cu Finlanda, în urma încălcării spaţiului aerian de către ceea ce Finlanda a identificat ca fiind o rachetă rusă. De la Extremul Nord, trecând prin Marea Baltică, până la Marea Neagră, unitatea şi hotărârea aliaţilor rămân esenţiale pentru apărarea securităţii noastre colective, mai spune ministrul.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/reactia-romaniei-dupa-incalcarea-spatiului-aerian-finlandez-de-o-racheta-rusa-ce-spune-mae-4094863</guid>
-        <pubDate>Fri, 25 Dec 2026 16:00:11 +0000</pubDate>
     </item>
 </channel>
 </rss>
