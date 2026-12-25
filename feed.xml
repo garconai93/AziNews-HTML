@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:01:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:01:25 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Un fragment de papirus vechi de aproape 1.850 de ani dezvăluie un mesaj al lui Iisus Hristos adresat creștinilor din Efes</title>
+        <link>https://adevarul.ro/stiri-externe/in-lume/un-fragment-de-papirus-vechi-de-aproape-1850-de-2581650.html</link>
+        <description>Un document funciar din Egiptul antic, reutilizat în urmă cu aproape 1.850 de ani, a păstrat un fragment considerat important pentru istoria creștinismului timpuriu.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/in-lume/un-fragment-de-papirus-vechi-de-aproape-1850-de-2581650.html</guid>
+        <pubDate>Thu, 24 Dec 2026 23:26:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Pământ pe hârtie, sărăcie în bătătură. Marea lecție ratată a reformelor agrare din România care a dus țărănimea la sapă de lemn</title>
+        <link>https://adevarul.ro/stil-de-viata/magazin/pamant-pe-hartie-saracie-in-batatura-marea-2578786.html</link>
+        <description>Țăranul reprezenta cea mai mare parte a populației în România. Cu toate acestea, viața sa a fost mereu grea. Singurele reforme făcute pentru „talpa țării” au sfârșit prin a fi un eșec răsunător cu efecte grave asupra economiei naționale.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/pamant-pe-hartie-saracie-in-batatura-marea-2578786.html</guid>
+        <pubDate>Thu, 24 Dec 2026 23:20:25 +0000</pubDate>
+    </item>
     <item>
         <title>A murit Iosif Rus, cel mai în vârstă român. Generalul în retragere din Cluj avea 111 ani și va fi înmormântat cu onoruri militare</title>
         <link>https://www.libertatea.ro/stiri/a-murit-iosif-rus-cel-mai-in-varsta-roman-111-ani-general-cluj-gherla-0tb97wd</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/stiri-locale/constanta/un-bebelus-nascut-intr-un-apartament-din-mamaia-a-2581674.html</guid>
         <pubDate>Thu, 24 Dec 2026 18:53:12 +0000</pubDate>
-    </item>
-    <item>
-        <title>BREAKING Cadoul Liei Savonea pentru magistrați de sărbători: A publicat decizia prin care acordă sporul SIIJ de 2% din salariu pe zi tuturor magistraților în activitate la data existenței fostei Secți</title>
-        <link>https://www.g4media.ro/breaking-cadoul-liei-savonea-pentru-magistrati-de-sarbatori-a-publicat-decizia-prin-care-acorda-sporul-siij-de-2-din-salariu-pe-zi-tuturor-magistratilor-in-activitate-la-data-existentei-fostei-sectii.html</link>
-        <description>Înalta Curte de Casație și Justiție a publicat în Monitorul Oficial din 22 decembrie decizia – luată de altfel încă din aprilie – prin care acordă sporul SIIJ de 2% din salariu pe zi tuturor magistraților în activitate la data existenței fostei Secții Speciale, însă doar pe perioada limitată a funcționării acestei Secții, 2018-2022. Fără…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/breaking-cadoul-liei-savonea-pentru-magistrati-de-sarbatori-a-publicat-decizia-prin-care-acorda-sporul-siij-de-2-din-salariu-pe-zi-tuturor-magistratilor-in-activitate-la-data-existentei-fostei-sectii.html</guid>
-        <pubDate>Thu, 24 Dec 2026 18:14:18 +0000</pubDate>
-    </item>
-    <item>
-        <title>Ce spune despre personalitatea ta modul în care alegi să împodobești bradul de Crăciun</title>
-        <link>https://www.europafm.ro/ce-spune-despre-personalitatea-ta-modul-in-care-alegi-sa-impodobesti-bradul-de-craciun/</link>
-        <description>De la tradiționalist și iubitor de natură, la modernist și sentimentalist, felul în care împodobim bradul de Crăciun poate reflecta personalitatea și preferințele noastre.</description>
-        <source url="https://azinews.ro/feed.xml">Europa FM</source>
-        <guid isPermaLink="true">https://www.europafm.ro/ce-spune-despre-personalitatea-ta-modul-in-care-alegi-sa-impodobesti-bradul-de-craciun/</guid>
-        <pubDate>Thu, 24 Dec 2026 18:00:14 +0000</pubDate>
     </item>
 </channel>
 </rss>
