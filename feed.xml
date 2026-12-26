@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:01:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:01:43 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Donald Trump schimbă tonul de la Washington: Casa Albă caută în secret înțelegeri cu democrații. Ce vrea liderul SUA să negocieze</title>
+        <link>https://adevarul.ro/stiri-externe/sua/donald-trump-schimba-tonul-de-la-washington-casa-2581618.html</link>
+        <description>Sănătatea, prețul medicamentelor și comisioanele la plățile cu cardul ar putea fi domenii de compromis, spun consilierii președintelui SUA Donald Trump. Democrații rămân însă precauți.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/sua/donald-trump-schimba-tonul-de-la-washington-casa-2581618.html</guid>
+        <pubDate>Sat, 26 Dec 2026 02:36:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Tensiunile dintre Washington și Havana cresc. Navă militară americană, surprinsă în apropierea Cubei</title>
+        <link>https://www.mediafax.ro/externe/tensiunile-dintre-washington-si-havana-cresc-nava-militara-americana-surprinsa-in-apropierea-cubei-23865724</link>
+        <description>O navă militară a Marinei SUA, identificată drept Hershel „Woody” Williams, a fost observată în apropierea coastelor Cubei de pasagerii unei nave de croazieră, în Ajunul Crăciunului, pe fondul tensiunilor dintre Washington și Havana și al temerilor privind un posibil atac american asupra insulei.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/tensiunile-dintre-washington-si-havana-cresc-nava-militara-americana-surprinsa-in-apropierea-cubei-23865724</guid>
+        <pubDate>Sat, 26 Dec 2026 02:44:49 +0000</pubDate>
+    </item>
     <item>
         <title>LeBron James a învins-o pe fosta sa echipă chiar la Los Angeles. Moment special cu fiul său, Bronny, în ziua de Crăciun</title>
         <link>https://www.mediafax.ro/sport/lebron-james-a-invins-o-pe-fosta-sa-echipa-chiar-la-los-angeles-moment-special-cu-fiul-sau-bronny-in-ziua-de-craciun-23865722</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/de-la-o-cariera-in-domeniul-bancar-la-zugravit-2581804.html</guid>
         <pubDate>Fri, 25 Dec 2026 19:08:04 +0000</pubDate>
-    </item>
-    <item>
-        <title>Antrenorul Barcelonei, Hansi Flick, și-a stabilit obiectivul pentru 2027: Îmi doresc Liga Campionilor</title>
-        <link>https://www.mediafax.ro/stirile-zilei/antrenorul-barcelonei-hansi-flick-si-a-stabilit-obiectivul-pentru-2027-imi-doresc-liga-campionilor-23865689</link>
-        <description>Hansi Flick, antrenorul de pe Camp Nou, a tras concluziile anului 2026 și a vorbit deschis despre obiectivul suprem al catalanilor pentru 2027. Deși visează la al treilea titlu consecutiv în La Liga, tehnicianul recunoaște că Liga Campionilor rămâne marea dorință a clubului și a fanilor.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/stirile-zilei/antrenorul-barcelonei-hansi-flick-si-a-stabilit-obiectivul-pentru-2027-imi-doresc-liga-campionilor-23865689</guid>
-        <pubDate>Fri, 25 Dec 2026 19:44:56 +0000</pubDate>
-    </item>
-    <item>
-        <title>Prețul aurului își va reveni în 2027 după valul masiv de vânzări de la sfârșitul anului, estimează băncile de pe Wall Street</title>
-        <link>https://www.mediafax.ro/economic/pretul-aurului-isi-va-reveni-in-2027-dupa-valul-masiv-de-vanzari-de-la-sfarsitul-anului-estimeaza-bancile-de-pe-wall-street-23865686</link>
-        <description>Prețul aurului ar putea crește cu peste 20% până la sfârșitul anului 2027, potrivit unui sondaj realizat de Financial Times în rândul analiștilor de pe Wall Street.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/economic/pretul-aurului-isi-va-reveni-in-2027-dupa-valul-masiv-de-vanzari-de-la-sfarsitul-anului-estimeaza-bancile-de-pe-wall-street-23865686</guid>
-        <pubDate>Fri, 25 Dec 2026 19:40:53 +0000</pubDate>
     </item>
 </channel>
 </rss>
