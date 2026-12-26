@@ -5,8 +5,48 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sat, 26 Dec 2026 03:01:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:01:27 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>A învățat singur limba română, fără profesori și fără cursuri. Tânărul poliglot care visează să viziteze Transilvania</title>
+        <link>https://adevarul.ro/stil-de-viata/magazin/a-invatat-singur-limba-romana-fara-profesori-si-2581728.html</link>
+        <description>Un videoclip de pe canalul Youtube în care un tânăr pasionat de limbi străine povestește cum a învățat să vorbească românește fără profesori sau cursuri a atras atenția internauților și a adunat numeroase comentarii de apreciere.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/a-invatat-singur-limba-romana-fara-profesori-si-2581728.html</guid>
+        <pubDate>Sat, 26 Dec 2026 03:44:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Un sat creștin din Siria renaște după ani de război. 90% dintre locuitori s-au întors acasă</title>
+        <link>https://www.mediafax.ro/externe/un-sat-crestin-din-siria-renaste-dupa-ani-de-razboi-90-dintre-locuitori-s-au-intors-acasa-23865726</link>
+        <description>Un sat creștin din provincia siriană Idlib încearcă să-și revină după aproape 14 ani de război, iar aproximativ 90% dintre locuitorii săi s-au întors acasă după căderea regimului Bashar al-Assad. Peste 100 de credincioși au participat la slujba de Crăciun organizată vineri în biserica din al-Quniyah, un semn al revenirii treptate la viața de dinaintea conflictului, relatează Associated Press (AP).</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/un-sat-crestin-din-siria-renaste-dupa-ani-de-razboi-90-dintre-locuitori-s-au-intors-acasa-23865726</guid>
+        <pubDate>Sat, 26 Dec 2026 03:10:19 +0000</pubDate>
+    </item>
+    <item>
+        <title>De ce a ales România comunistă Pepsi-Cola în loc de Coca-Cola. Cum a ajuns gigantul american la fabrica de la Ovidiu</title>
+        <link>https://adevarul.ro/stil-de-viata/magazin/de-ce-a-ales-romania-comunista-pepsi-cola-in-loc-2581497.html</link>
+        <description>România a fost prima țară din blocul comunist care a produs sucurile Pepsi și a doua țară din Pactul de la Varșovia care fabrica răcoritoare americane. Evident, Pepsi era disponibil pentru turiștii străini, protipendada comunistă și mai puțin pentru omul de rând.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/de-ce-a-ales-romania-comunista-pepsi-cola-in-loc-2581497.html</guid>
+        <pubDate>Sat, 26 Dec 2026 03:03:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Cine este „bărbatul-șarpe” care s-a pliat într-un dulap de gară, în Germania, la 88 de ani</title>
+        <link>https://www.libertatea.ro/lifestyle/cine-este-barbatul-sarpe-care-s-a-pliat-intr-un-dulap-de-gara-in-germania-6blwttz</link>
+        <description>Bărbatul șarpe din Ecuador, Cesar Pindo, 88 ani, cunoscut și sub numele artistice Gummimensch sau Elastic Man, a demonstrat o flexibilitate incredibilă chiar în gara din Magdeburg, Germania, au relatat RP Online și Mitteldeutsche Zeitung.</description>
+        <source url="https://azinews.ro/feed.xml">Libertatea</source>
+        <guid isPermaLink="true">https://www.libertatea.ro/lifestyle/cine-este-barbatul-sarpe-care-s-a-pliat-intr-un-dulap-de-gara-in-germania-6blwttz</guid>
+        <pubDate>Sat, 26 Dec 2026 03:30:14 +0000</pubDate>
+    </item>
+    <item>
+        <title>Moș Crăciun a călătorit pe Amazon cu barca pentru a duce daruri pentru copiii din sate izolate</title>
+        <link>https://www.libertatea.ro/stiri/mos-craciun-vine-pe-amazon-cu-barca-sa-aduca-daruri-pentru-copiii-din-sate-izolate-g48qsq8</link>
+        <description>Voluntarul brazilian Jorge Alberto Moreira a navigat ca Moș Crăciun înainte de Crăciun către sate izolate de pe râurile din bazinul Amazonului.</description>
+        <source url="https://azinews.ro/feed.xml">Libertatea</source>
+        <guid isPermaLink="true">https://www.libertatea.ro/stiri/mos-craciun-vine-pe-amazon-cu-barca-sa-aduca-daruri-pentru-copiii-din-sate-izolate-g48qsq8</guid>
+        <pubDate>Sat, 26 Dec 2026 03:45:09 +0000</pubDate>
+    </item>
     <item>
         <title>Donald Trump schimbă tonul de la Washington: Casa Albă caută în secret înțelegeri cu democrații. Ce vrea liderul SUA să negocieze</title>
         <link>https://adevarul.ro/stiri-externe/sua/donald-trump-schimba-tonul-de-la-washington-casa-2581618.html</link>
@@ -446,46 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/externe/favoritul-la-presedintia-serbiei-afirma-ca-nu-se-cunoaste-cauza-exploziilor-si-ca-este-prematur-sa-fie-acuzata-rusia-23865692</guid>
         <pubDate>Fri, 25 Dec 2026 20:12:02 +0000</pubDate>
-    </item>
-    <item>
-        <title>HOROSCOP 26 decembrie 2026. Revederi și motive de bucurie pentru mai multe zodii în a doua zi de Crăciun</title>
-        <link>https://www.mediafax.ro/horoscop/horoscop-26-decembrie-2026-revederi-si-motive-de-bucurie-pentru-mai-multe-zodii-in-a-doua-zi-de-craciun-23865701</link>
-        <description>În a doua zi de Crăciun, multe zodii se bucură de timpul petrecut alături de cei dragi, iar unii nativi încep deja să își facă planuri pentru Revelion.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/horoscop/horoscop-26-decembrie-2026-revederi-si-motive-de-bucurie-pentru-mai-multe-zodii-in-a-doua-zi-de-craciun-23865701</guid>
-        <pubDate>Fri, 25 Dec 2026 21:01:18 +0000</pubDate>
-    </item>
-    <item>
-        <title>Iranul a executat 1.303 persoane în 2026 / 41 doar în urma protestelor din ianuarie / Datele au fost publicate de organizația Activiștii pentru Drepturile Omului din Iran, cu sediul în SUA</title>
-        <link>https://www.g4media.ro/iranul-a-executat-1-303-persoane-in-2026-41-doar-in-urma-protestelor-din-ianuarie-datele-au-fost-publicate-de-organizatia-activistii-pentru-drepturile-omului-din-iran-cu-sediul-in-sua.html</link>
-        <description>Autoritățile iraniene au executat cel puțin 1.303 persoane în 2026, inclusiv 41 în legătură cu protestele naționale din ianuarie, potrivit unui raport anual preliminar publicat vineri de organizația Activiștii pentru Drepturile Omului din Iran (HRA), cu sediul în SUA, citat de Iran International. ONG-ul a documentat 59.712 arestări din cauza convingerilor sau activităților civice și…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/iranul-a-executat-1-303-persoane-in-2026-41-doar-in-urma-protestelor-din-ianuarie-datele-au-fost-publicate-de-organizatia-activistii-pentru-drepturile-omului-din-iran-cu-sediul-in-sua.html</guid>
-        <pubDate>Fri, 25 Dec 2026 20:45:45 +0000</pubDate>
-    </item>
-    <item>
-        <title>Șofer filmat în timp ce mergea cu spatele pe autostrada A3, în zona Nădășelu: „Nu toți trebuie să aibă permis. Nu toți trebuie să aibă mașină”</title>
-        <link>https://adevarul.ro/stiri-interne/evenimente/sofer-filmat-in-timp-ce-mergea-cu-spatele-pe-2581809.html</link>
-        <description>Un șofer a fost surprins în timp ce conducea cu spatele pe autostrada A3, în zona localității Nădășelu, din județul Cluj. Manevra periculoasă a fost filmată, iar imaginile au fost publicate pe rețelele sociale. Internauții l-au ironizat pe conducătorul auto.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stiri-interne/evenimente/sofer-filmat-in-timp-ce-mergea-cu-spatele-pe-2581809.html</guid>
-        <pubDate>Fri, 25 Dec 2026 20:10:53 +0000</pubDate>
-    </item>
-    <item>
-        <title>Dragoș Cîrneci explică de ce la reuniunile de familie ne certăm cu aceiași oameni. Mecanismul din spatele conflictelor de sărbători</title>
-        <link>https://www.digi24.ro/stiri/actualitate/sanatate/dragos-cirneci-explica-de-ce-la-reuniunile-de-familie-ne-certam-cu-aceiasi-oameni-mecanismul-din-spatele-conflictelor-de-sarbatori-4094977</link>
-        <description>Reuniunile de familie din perioada sărbătorilor pot deveni, pentru unele persoane, prilejul unor conflicte care se repetă an de an. Dragoș Cîrneci, psiholog și specialist în neuroștiințe, a explicat, într-un interviu acordat Digi24, de ce tindem să reacționăm la fel în prezența acelorași oameni și cum putem evita repetarea unor situații neplăcute.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/sanatate/dragos-cirneci-explica-de-ce-la-reuniunile-de-familie-ne-certam-cu-aceiasi-oameni-mecanismul-din-spatele-conflictelor-de-sarbatori-4094977</guid>
-        <pubDate>Fri, 25 Dec 2026 19:43:14 +0000</pubDate>
-    </item>
-    <item>
-        <title>De la o carieră în domeniul bancar la zugrăvit pereți. Decizia radicală a unei femei după 14 ani la birou: „Îmi cădea și părul”</title>
-        <link>https://adevarul.ro/stiri-externe/europa/de-la-o-cariera-in-domeniul-bancar-la-zugravit-2581804.html</link>
-        <description>După 14 ani petrecuți într-o bancă, o femeie a decis să renunțe la cariera în domeniul financiar și să înceapă o viață complet diferită. A învățat să zugrăvească și să restaureze mobilier.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/de-la-o-cariera-in-domeniul-bancar-la-zugravit-2581804.html</guid>
-        <pubDate>Fri, 25 Dec 2026 19:08:04 +0000</pubDate>
     </item>
 </channel>
 </rss>
