@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:01:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:59:01 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>A mărturisit că și-a ucis familia. Tragedie în SUA, la o zi după Crăciun: trei copii au murit, alți doi sunt grav răniți</title>
+        <link>https://www.mediafax.ro/externe/a-marturisit-ca-si-a-ucis-familia-tragedie-in-sua-la-o-zi-dupa-craciun-trei-copii-au-murit-alti-doi-sunt-grav-raniti-23865999</link>
+        <description>O tragedie familială s-a petrecut la o zi după Crăciun, în statul american Florida. O femeie și trei copii au fost uciși prin înjunghiere, iar alți doi copii sunt internați în stare critică. Un bărbat de 38 de ani, care depusese în octombrie cerere de divorț, a sunat la serviciul de urgență și a mărturisit că și-a ucis familia.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/a-marturisit-ca-si-a-ucis-familia-tragedie-in-sua-la-o-zi-dupa-craciun-trei-copii-au-murit-alti-doi-sunt-grav-raniti-23865999</guid>
+        <pubDate>Sun, 27 Dec 2026 01:32:10 +0000</pubDate>
+    </item>
+    <item>
+        <title>Cursa pentru succesiunea lui Donald Trump la Casa Albă. Republicanii și democrații își pregătesc candidații</title>
+        <link>https://adevarul.ro/stiri-externe/sua/cursa-pentru-succesiunea-lui-donald-trump-la-casa-2581895.html</link>
+        <description>Întrucât actualul președinte nu poate candida pentru un al treilea mandat, ambele partide se pregătesc pentru o cursă deschisă, fără un favorit care să pornească din postura de președinte în funcție.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/sua/cursa-pentru-succesiunea-lui-donald-trump-la-casa-2581895.html</guid>
+        <pubDate>Sun, 27 Dec 2026 01:31:25 +0000</pubDate>
+    </item>
     <item>
         <title>De ce spun unii că vor o relație serioasă, când caută de fapt altceva. Semnele care îi dau de gol</title>
         <link>https://adevarul.ro/dezvoltare-personala/relatii/de-ce-spun-unii-ca-vor-o-relatie-serioasa-cand-2557791.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Digi24</source>
         <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/alerta-in-marea-baltica-polonia-a-interceptat-un-avion-militar-rus-care-zbura-fara-plan-de-zbor-4095707</guid>
         <pubDate>Sat, 26 Dec 2026 19:03:45 +0000</pubDate>
-    </item>
-    <item>
-        <title>Acord pentru conducerea OSCE în următorii patru ani / Organizația ar putea monitoriza un eventual armistițiu în Ucraina</title>
-        <link>https://www.g4media.ro/acord-pentru-conducerea-osce-in-urmatorii-patru-ani-organizatia-ar-putea-monitoriza-un-eventual-armistitiu-in-ucraina.html</link>
-        <description>Organizația pentru Securitate și Cooperare în Europa (OSCE) a depășit blocajul diplomatic care risca să îi afecteze activitatea și capacitatea de a monitoriza un eventual armistițiu în Ucraina, scrie Mediafax. Reprezentanții celor 57 de state participante au ajuns sâmbătă la un acord privind țările care vor prelua conducerea organizației în perioada 2027-2030, după luni întregi…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/acord-pentru-conducerea-osce-in-urmatorii-patru-ani-organizatia-ar-putea-monitoriza-un-eventual-armistitiu-in-ucraina.html</guid>
-        <pubDate>Sat, 26 Dec 2026 19:57:19 +0000</pubDate>
-    </item>
-    <item>
-        <title>Avion rusesc de recunoaștere, interceptat deasupra Mării Baltice. Polonia a trimis două avioane de vânătoare</title>
-        <link>https://adevarul.ro/stiri-externe/europa/avion-rusesc-de-recunoastere-interceptat-deasupra-2581953.html</link>
-        <description>Polonia a ridicat două avioane de vânătoare pentru a intercepta un avion de recunoaștere rus Il-20, detectat deasupra apelor internaționale din Marea Baltică. Aeronava nu avea activat sistemul de identificare și nu depusese un plan de zbor, a anunțat ministrul polonez al Apărării.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/avion-rusesc-de-recunoastere-interceptat-deasupra-2581953.html</guid>
-        <pubDate>Sat, 26 Dec 2026 19:32:35 +0000</pubDate>
     </item>
 </channel>
 </rss>
