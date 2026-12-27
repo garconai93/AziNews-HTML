@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:01:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:01:26 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>De ce spun unii că vor o relație serioasă, când caută de fapt altceva. Semnele care îi dau de gol</title>
+        <link>https://adevarul.ro/dezvoltare-personala/relatii/de-ce-spun-unii-ca-vor-o-relatie-serioasa-cand-2557791.html</link>
+        <description>Spune că își dorește o relație serioasă, vorbește despre viitor și pare la fel de implicat, pentru ca, după o vreme, să se retragă sau să recunoască faptul că nu caută, de fapt, același lucru. Situația, povestită recent de o femeie pe internet, a adunat sute de reacții și explicații.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/dezvoltare-personala/relatii/de-ce-spun-unii-ca-vor-o-relatie-serioasa-cand-2557791.html</guid>
+        <pubDate>Sun, 27 Dec 2026 00:25:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Proteste violente în Israel, cu zeci de polițiști răniți. Susținătorii lui Netanyahu cer înlăturarea noului guvern</title>
+        <link>https://www.mediafax.ro/externe/proteste-violente-in-israel-cu-zeci-de-politisti-raniti-sustinatorii-lui-netanyahu-cer-inlaturarea-noului-guvern-23865990</link>
+        <description>Zeci de polițiști au fost răniți sâmbătă seara, la Tel Aviv, în confruntările cu manifestanții care contestă noul guvern al Israelului. Fostul premier Benjamin Netanyahu le-a transmis susținătorilor săi că protestele vor continua până la căderea Executivului condus de Gadi Eisenkot.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/proteste-violente-in-israel-cu-zeci-de-politisti-raniti-sustinatorii-lui-netanyahu-cer-inlaturarea-noului-guvern-23865990</guid>
+        <pubDate>Sun, 27 Dec 2026 00:51:41 +0000</pubDate>
+    </item>
     <item>
         <title>Locația buncărului secret de la Casa Albă a fost expusă de construcția sălii de bal dorită de Donald Trump, arată The New York Times</title>
         <link>https://www.libertatea.ro/stiri/constructia-salii-de-bal-donald-trump-casa-alba-buncar-prezidential-secret-evvw2x4</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/avion-rusesc-de-recunoastere-interceptat-deasupra-2581953.html</guid>
         <pubDate>Sat, 26 Dec 2026 19:32:35 +0000</pubDate>
-    </item>
-    <item>
-        <title>Amintirea care l-a marcat pe Luca Niculescu: povestea bunicului deportat în Bărăgan: „Îi era teamă să iasă pe stradă”</title>
-        <link>https://www.digi24.ro/stiri/actualitate/politica/amintirea-care-l-a-marcat-pe-luca-niculescu-povestea-bunicului-deportat-in-baragan-ii-era-teama-sa-iasa-pe-strada-4095727</link>
-        <description>Premierul Luca Niculescu a povestit, într-un interviu difuzat sâmbătă pe Digi24, realizat la emisiunea „La cină”, despre una dintre amintirile care l-au marcat din istoria familiei sale: experiența bunicului său, deportat în Bărăgan în perioada comunistă. După ce s-a întors, acesta a trăit o vreme ascuns în subsolurile unor case din București, de teamă să nu fie arestat din nou.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/politica/amintirea-care-l-a-marcat-pe-luca-niculescu-povestea-bunicului-deportat-in-baragan-ii-era-teama-sa-iasa-pe-strada-4095727</guid>
-        <pubDate>Sat, 26 Dec 2026 19:34:36 +0000</pubDate>
-    </item>
-    <item>
-        <title>Satul în care Nicușor Dan își petrecea vacanțele copilăriei. Președintele a revenit de Crăciun, alături de familie: „Ne trăgea bunicul cu sania”</title>
-        <link>https://adevarul.ro/stiri-interne/evenimente/satul-in-care-nicusor-dan-isi-petrecea-vacantele-2581952.html</link>
-        <description>Președintele României, Nicușor Dan, a petrecut a doua zi de Crăciun în satul bunicilor materni, un loc de care îl leagă amintiri din copilărie. Șeful statului a mers împreună cu partenera sa, Mirabela Grădinaru, și cu cei doi copii ai lor în localitatea Ileni, din județul Brașov.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stiri-interne/evenimente/satul-in-care-nicusor-dan-isi-petrecea-vacantele-2581952.html</guid>
-        <pubDate>Sat, 26 Dec 2026 19:18:01 +0000</pubDate>
     </item>
 </channel>
 </rss>
