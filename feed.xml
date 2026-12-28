@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:59:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:01:39 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Incendiu la un complex turistic din Mureș, în toiul nopții. Șapte persoane au părăsit clădirea</title>
+        <link>https://www.mediafax.ro/social/incendiu-la-un-complex-turistic-din-mures-in-toiul-noptii-sapte-persoane-au-parasit-cladirea-23866337</link>
+        <description>Un incendiu a izbucnit în noaptea de duminică spre luni la subsolul unui complex cu restaurant și spații de cazare din localitatea Corunca, județul Mureș. Șapte persoane s-au autoevacuat, iar mai multe echipaje de intervenție au fost mobilizate la fața locului.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/social/incendiu-la-un-complex-turistic-din-mures-in-toiul-noptii-sapte-persoane-au-parasit-cladirea-23866337</guid>
+        <pubDate>Mon, 28 Dec 2026 06:00:02 +0000</pubDate>
+    </item>
+    <item>
+        <title>„Trebuie să știi ce acțiuni vor crește”. Cum poți investi fără să încerci să prezici viitorul?</title>
+        <link>https://www.mediafax.ro/economic/diversificarea-portofoliului-prin-etf-uri-23865295</link>
+        <description>Să descoperi din timp următorul gigant al tehnologiei pare rețeta ideală pentru succes la bursă. Dar ce faci dacă nu știi care companie va domina piața peste cinci sau zece ani? Din fericire, alegerea fiecărui câștigător în parte nu este o condiție pentru a investi. Te uiți la evoluția unei companii cunoscute și îți spui…</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/economic/diversificarea-portofoliului-prin-etf-uri-23865295</guid>
+        <pubDate>Mon, 28 Dec 2026 06:00:43 +0000</pubDate>
+    </item>
     <item>
         <title>De ce unii oameni merg cu mâinile în buzunare. Explicațiile psihologilor</title>
         <link>https://www.libertatea.ro/lifestyle/de-ce-unii-oameni-merg-cu-mainile-in-buzunare-6rd7x64</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/externe/trump-avem-sansa-de-a-elibera-cuba-comunitatea-caraibelor-s-a-oferit-sa-medieze-discutiile-dintre-sua-si-cuba-23866308</guid>
         <pubDate>Sun, 27 Dec 2026 23:50:10 +0000</pubDate>
-    </item>
-    <item>
-        <title>Ce superstiții respectă vedetele din România în noaptea de Revelion 2027. De la dolari în sân și bancnote sub talpă până la pahare sparte la miezul nopții</title>
-        <link>https://www.libertatea.ro/entertainment/ce-superstitii-respecta-vedetele-din-romania-in-noaptea-de-revelion-2027-de-la-dolari-in-san-si-bancnote-sub-talpa-pana-la-pahare-sparte-la-miezul-noptii-13vej8z</link>
-        <description>Trecerea în 2027 aduce cu ea și tradiționalele superstiții de Revelion, de la care multe dintre vedetele din România nu se abat nici atunci când se află pe scenă.</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/entertainment/ce-superstitii-respecta-vedetele-din-romania-in-noaptea-de-revelion-2027-de-la-dolari-in-san-si-bancnote-sub-talpa-pana-la-pahare-sparte-la-miezul-noptii-13vej8z</guid>
-        <pubDate>Sun, 27 Dec 2026 16:41:12 +0000</pubDate>
-    </item>
-    <item>
-        <title>2.355 de zboruri, inclusiv unele ale Wizz Air și Ryanair, au fost ținta hackerilor ruși, care atacau sistemul GPS</title>
-        <link>https://www.libertatea.ro/stiri/mii-de-zboruri-comerciale-marea-britanie-locatii-gps-false-spoofing-rusia-15j9mbn</link>
-        <description>Mii de zboruri comerciale au primit locații GPS false în ultimul an, în urma unor presupuse incidente de hacking atribuite Rusiei, arată o dezvăluire a publicației britanice The Telegraph. Potrivit datelor furnizate de firma de informații aeronautice SkAI Data Services, cele mai mari șase companii aeriene din Marea Britanie - British Airways, easyJet, Jet2, Virgin Atlantic, Wizz Air și Ryanair UK - au înregistrat împreună 2.355 de incidente de tip „spoofing” în ultimele 12 luni, relatează The…</description>
-        <source url="https://azinews.ro/feed.xml">Libertatea</source>
-        <guid isPermaLink="true">https://www.libertatea.ro/stiri/mii-de-zboruri-comerciale-marea-britanie-locatii-gps-false-spoofing-rusia-15j9mbn</guid>
-        <pubDate>Sun, 27 Dec 2026 16:49:28 +0000</pubDate>
     </item>
 </channel>
 </rss>
