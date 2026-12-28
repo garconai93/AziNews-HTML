@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Mon, 28 Dec 2026 03:01:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:01:25 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Gigantul energetic ascuns în Carpați. Cum au săpat românii 186 de kilometri de galerii în inima munților FOTO</title>
+        <link>https://adevarul.ro/stil-de-viata/magazin/gigantul-energetic-ascuns-in-carpati-cum-au-sapat-2579974.html</link>
+        <description>Munții Parâng adăpostesc cea mai complexă amenajare hidroenergetică de pe râurile interioare ale României. Începute în 1966, lucrările la hidrocentrala Lotru–Ciunget (Vâlcea) au mobilizat mii de muncitori, care au construit 700 de kilometri de drumuri și o rețea uriașă de galerii subterane.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/gigantul-energetic-ascuns-in-carpati-cum-au-sapat-2579974.html</guid>
+        <pubDate>Mon, 28 Dec 2026 03:49:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Viața într-un sat cu doar patru case locuite. Fiul își îngrijește tatăl la pat de 15 ani: „Pământ avem. Dar este multă singurătate“ FOTO</title>
+        <link>https://adevarul.ro/stiri-interne/societate/viata-intr-un-sat-cu-doar-patru-case-locuite-fiul-2581894.html</link>
+        <description>Doar patru case mai sunt locuite în Bărăștii Iliei, un sat izolat din Hunedoara, care număra în trecut aproape 500 de suflete. Alin, unul dintre ultimii săi locuitori, a rămas aici pentru a-și îngriji tatăl, imobilizat la pat. La 41 de ani, se gândește să înceapă o viață nouă la oraș.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-interne/societate/viata-intr-un-sat-cu-doar-patru-case-locuite-fiul-2581894.html</guid>
+        <pubDate>Mon, 28 Dec 2026 03:02:25 +0000</pubDate>
+    </item>
     <item>
         <title>Semnalul discret prin care poți cere ajutor fără să fii observat de agresor. Îți folosești doar degetele unei mâini</title>
         <link>https://adevarul.ro/stiri-interne/societate/semnalul-discret-prin-care-poti-cere-ajutor-fara-2581626.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/sport/manchester-united-a-iesit-din-zona-retrogradarii-rashford-a-marcat-din-nou-pentru-echipa-dupa-756-de-zile-23866264</guid>
         <pubDate>Sun, 27 Dec 2026 19:06:27 +0000</pubDate>
-    </item>
-    <item>
-        <title>Polonia anunță că drona prăbușită în estul țării ar fi un model rusesc Geran-5, echipat cu focos exploziv</title>
-        <link>https://www.mediafax.ro/externe/polonia-anunta-ca-drona-prabusita-in-estul-tarii-ar-fi-un-model-rusesc-geran-5-echipat-cu-focos-exploziv-23866271</link>
-        <description>Autoritățile poloneze consideră că drona care s-a prăbușit sâmbătă în estul țării este un model rusesc Geran-5, echipat cu un focos exploziv.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/externe/polonia-anunta-ca-drona-prabusita-in-estul-tarii-ar-fi-un-model-rusesc-geran-5-echipat-cu-focos-exploziv-23866271</guid>
-        <pubDate>Sun, 27 Dec 2026 19:38:26 +0000</pubDate>
-    </item>
-    <item>
-        <title>Ce ar fi prezis Nostradamus pentru 2027: Incendii, criză financiară și turbulențe politice</title>
-        <link>https://www.g4media.ro/ce-ar-fi-prezis-nostradamus-pentru-2027-incendii-criza-financiara-si-turbulente-politice.html</link>
-        <description>Incendii devastatoare, o posibilă criză a datoriilor globale, conflicte în Orientul Mijlociu și răsturnări de situație pe scena politică franceză se numără printre evenimentele pe care interpreții contemporani le asociază cu profețiile lui Nostradamus pentru 2027, relatează Euronews.com. Legăturile pornesc însă de la interpretări moderne ale unor versuri scrise în urmă cu aproape cinci secole,…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/ce-ar-fi-prezis-nostradamus-pentru-2027-incendii-criza-financiara-si-turbulente-politice.html</guid>
-        <pubDate>Sun, 27 Dec 2026 19:39:41 +0000</pubDate>
     </item>
 </channel>
 </rss>
