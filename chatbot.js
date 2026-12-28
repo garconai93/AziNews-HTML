@@ -150,6 +150,22 @@
         lifestyle: ['vedet', 'showbiz', 'monden', 'film', 'muzic', 'horoscop', 'calator']
     };
 
+    // Numele surselor, așa cum pot apărea în întrebare (fără diacritice). „adevarul” și „descopera” sunt și cuvinte
+    // obișnuite, deci le socotim surse doar după „pe”, „la”, „scrie”, „are” etc.
+    const ASK = '(?:pe|la|din|scrie|scriu|are|sursa|publica|publicat|ziarul|site-ul)\\s+(?:de\\s+|cei de la\\s+)?';
+    const SOURCE_RX = {
+        'Digi24': /\bdigi ?24\b/g,
+        'Mediafax': /\bmediafax\b/g,
+        'Europa FM': /\beuropa ?fm\b/g,
+        'Adevarul': new RegExp('\\b' + ASK + 'adevarul\\b|\\badevarul\\.ro\\b', 'g'),
+        'G4Media': /\bg4 ?media\b|\bg4\b/g,
+        'Economedia': /\beconomedia\b/g,
+        'Digi Sport': /\bdigi ?sport\b/g,
+        'CSID': /\bcsid\b|\bce se intampla doctore\b/g,
+        'Descopera': new RegExp('\\b' + ASK + 'descopera\\b|\\bdescopera\\.ro\\b', 'g'),
+        'Spotmedia': /\bspot ?media\b/g
+    };
+
     const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
     // text simplu -> HTML sigur: paragrafe, liste cu „-” sau „1.”, **bold**
@@ -300,10 +316,16 @@
                 } catch (e) {}
             }
             if (!items.length) return 'Nu am informații despre știri momentan.';
-            const q = norm(question);
+            let q = norm(question);
+            // întrebare despre o sursă anume („ce scrie Spotmedia?”): luăm doar știrile ei
+            const asked = Object.keys(SOURCE_RX).filter(s => q.search(SOURCE_RX[s]) >= 0);
+            if (asked.length) {
+                for (const s of asked) q = q.replace(SOURCE_RX[s], ' ');   // numele nu mai contează drept cuvânt căutat
+                items = await this.fromSources(items, asked);
+            }
             const words = new Set(q.split(/[^a-z0-9]+/).filter(w => w.length > 3 && !STOP.has(w)).map(w => w.slice(0, 6)));
             const cats = Object.keys(CAT_HINTS).filter(c => CAT_HINTS[c].some(h => q.includes(h)));
-            const scored = items.slice(0, 300).map((n, i) => {
+            const scored = items.slice(0, asked.length ? 600 : 300).map((n, i) => {
                 const text = norm(n.title + ' ' + (n.content || ''));
                 let score = 0;
                 for (const w of words) if (text.includes(w)) score += 2;
@@ -317,6 +339,24 @@
                 const when = (n.ts || n.fetched_at || '').slice(0, 16).replace('T', ' ');
                 return `[${n.source}${when ? ', ' + when + ' UTC' : ''}] ${n.title}${n.content ? ' - ' + n.content.slice(0, 280) : ''}`;
             }).join('\n\n');
+        }
+
+        // Știrile surselor cerute; dacă sunt puține printre cele recente, căutăm și în arhiva de azi și de ieri.
+        async fromSources(items, asked) {
+            const pick = list => list.filter(n => asked.includes(n.source));
+            let found = pick(items);
+            if (found.length < 6) {
+                for (const back of [0, 1]) {
+                    const day = new Date(Date.now() - back * 864e5).toLocaleDateString('sv-SE', { timeZone: 'Europe/Bucharest' });
+                    try {
+                        const r = await fetch(`data/archive/${day}.json`, { cache: 'no-cache' });
+                        if (r.ok) found = found.concat(pick(await r.json()));
+                    } catch (e) {}
+                }
+                const seen = new Set();
+                found = found.filter(n => !seen.has(n.url) && seen.add(n.url));
+            }
+            return found.length ? found : items;
         }
 
         async ask(text, isRetry) {
