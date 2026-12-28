@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:01:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:01:32 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>21 de morți înaintea concertului organizat de un rapper francez. Înghesuiala „fatală” de la intrarea de pe stadionul din Camerun</title>
+        <link>https://www.mediafax.ro/externe/21-de-morti-inaintea-concertului-organizat-de-un-rapper-francez-inghesuiala-fatala-de-la-intrarea-de-pe-stadionul-din-camerun-23866314</link>
+        <description>Cel puțin 21 de persoane și-au pierdut viața în urma unei înghesuieli la intrarea pe stadionul din Camerun, unde urma să cânte rapperul francez Tiakola.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/21-de-morti-inaintea-concertului-organizat-de-un-rapper-francez-inghesuiala-fatala-de-la-intrarea-de-pe-stadionul-din-camerun-23866314</guid>
+        <pubDate>Mon, 28 Dec 2026 01:22:07 +0000</pubDate>
+    </item>
+    <item>
+        <title>Câți soldați ruși au murit, de fapt, în Ucraina? Metodele prin care presa sparge cenzura Moscovei</title>
+        <link>https://adevarul.ro/stiri-externe/rusia/cati-soldati-rusi-au-murit-de-fapt-in-ucraina-2582065.html</link>
+        <description>În lipsa unor date oficiale privind pierderile armatei, jurnaliștii independenți au recurs la metode alternative pentru a documenta numărul victimelor războiului din Ucraina, dezvăluind cifre mult mai mari decât cele recunoscute public de Moscova.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/rusia/cati-soldati-rusi-au-murit-de-fapt-in-ucraina-2582065.html</guid>
+        <pubDate>Mon, 28 Dec 2026 01:27:25 +0000</pubDate>
+    </item>
     <item>
         <title>Strategia Kremlinului. De ce îi convine lui Putin un război care nu se mai încheie</title>
         <link>https://adevarul.ro/stiri-externe/europa/strategia-kremlinului-de-ce-ii-convine-lui-putin-2582004.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Digi24</source>
         <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/arestari-masive-in-israel-dupa-revoltele-din-weekend-4096673</guid>
         <pubDate>Sun, 27 Dec 2026 19:54:15 +0000</pubDate>
-    </item>
-    <item>
-        <title>Ministrul Investițiilor și Proiectelor Europene: România ar putea recupera o parte importantă din cele 2,17 miliarde de euro blocate din PNRR</title>
-        <link>https://www.g4media.ro/ministrul-investitiilor-si-proiectelor-europene-romania-ar-putea-recupera-o-parte-importanta-din-cele-217-miliarde-de-euro-blocate-din-pnrr.html</link>
-        <description>România ar putea recupera „o sumă importantă” din cele 2,17 miliarde de euro suspendate de Comisia Europeană în cadrul Planului Național de Redresare și Reziliență (PNRR), însă nu întreaga sumă, a declarat duminică seara ministrul Investițiilor și Proiectelor Europene, Mihai Ghigiu, scrie Mediafax. Guvernul are termen până la 11 februarie 2027 pentru a transmite Comisiei…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/ministrul-investitiilor-si-proiectelor-europene-romania-ar-putea-recupera-o-parte-importanta-din-cele-217-miliarde-de-euro-blocate-din-pnrr.html</guid>
-        <pubDate>Sun, 27 Dec 2026 19:45:02 +0000</pubDate>
-    </item>
-    <item>
-        <title>Mișcare neașteptată a Belarusului: desfășoară trupe la granița cu Ucraina. Ce explicație oferă regimul de la Minsk</title>
-        <link>https://adevarul.ro/stiri-externe/europa/miscare-neasteptata-a-belarusului-desfasoara-2582098.html</link>
-        <description>Belarusul a desfășurat trupe ale Ministerului de Interne în regiunile de frontieră, inclusiv la granița cu Ucraina, în cadrul unor măsuri sporite de securitate pe care Minsk le justifică prin sărbătorile de Crăciun și Anul Nou.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/miscare-neasteptata-a-belarusului-desfasoara-2582098.html</guid>
-        <pubDate>Sun, 27 Dec 2026 19:09:41 +0000</pubDate>
     </item>
 </channel>
 </rss>
