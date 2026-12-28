@@ -1,8 +1,9 @@
 """Categorii și gruparea pe subiecte pentru AziNews.
 
-- category_from_url(): categoria din adresa articolului (Digi24, Adevărul, Mediafax, Libertatea)
+- category_from_url(): categoria din adresa articolului (Digi24, Adevărul, Mediafax, Digi Sport etc.)
+- category_from_feed(): categoria din eticheta RSS, pentru sursele ale căror adrese nu spun secțiunea (Economedia, CSID)
 - Classifier: Naive Bayes pe cuvintele din titlu, antrenat pe știrile care au categorie din URL;
-  îl folosim pentru sursele fără categorie în adresă (G4Media, Europa FM, Libertatea /stiri/)
+  îl folosim pentru sursele fără categorie în adresă (G4Media, Europa FM, o parte din CSID, Descoperă și Spotmedia)
 - cluster(): grupează titlurile despre același eveniment din surse diferite
 """
 
@@ -52,12 +53,45 @@ URL_RULES = {
         ("cultura-media", "lifestyle"),
         ("horoscop", "lifestyle"),
     ],
-    "Libertatea": [
-        ("lifestyle", "lifestyle"),
-        ("entertainment", "lifestyle"),
-        ("sport", "sport"),
-        ("educatie", "romania"),
+    "Digi Sport": [
+        ("", "sport"),
     ],
+    "CSID": [
+        ("sanatate", "sanatate"),
+        ("lifestyle", "lifestyle"),
+        ("beauty", "lifestyle"),
+        ("diet", "lifestyle"),
+    ],
+    "Descopera": [
+        ("dnews", "lifestyle"),
+        ("stiinta", "sanatate"),   # pe site categoria se numește „Sănătate și știință”
+        ("cultura", "lifestyle"),
+        ("istorie", "lifestyle"),
+        ("natura", "lifestyle"),
+    ],
+    "Spotmedia": [
+        ("stiri/politica", "politica"),
+        ("stiri/economie", "economie"),
+        ("stiri/sport", "sport"),
+        ("stiri/sanatate", "sanatate"),
+        ("stiri/it", "sanatate"),
+        ("stiri/timp-liber", "lifestyle"),
+        ("stiri/horoscop", "lifestyle"),
+    ],
+}
+
+# eticheta RSS -> categorie; cheia "" e varianta implicită a sursei
+FEED_CATS = {
+    "Economedia": {
+        "Externe": "externe",
+        "Politic": "politica",
+        "Politica": "politica",
+        "Politică": "politica",
+        "Travel": "lifestyle",
+        "Lifestyle": "lifestyle",
+        "": "economie",
+    },
+    "CSID": {"": "sanatate"},   # site de sănătate: ce nu are secțiune în adresă merge aici
 }
 
 STOP = set("""
@@ -121,8 +155,13 @@ class Classifier:
         return best
 
 
+def category_from_feed(item):
+    cats = FEED_CATS.get(item["source"])
+    return cats.get(item.get("feed_cat", ""), cats[""]) if cats else None
+
+
 def categorize(item, clf):
-    return category_from_url(item["source"], item["url"]) or clf.predict(item["title"] + " " + item.get("content", "")[:200])
+    return category_from_url(item["source"], item["url"]) or category_from_feed(item) or clf.predict(item["title"] + " " + item.get("content", "")[:200])
 
 
 def cluster(items, min_shared=3, threshold=0.4):

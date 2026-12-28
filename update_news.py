@@ -29,9 +29,13 @@ SOURCES = [
     ("Digi24", "https://www.digi24.ro/rss"),
     ("Mediafax", "https://www.mediafax.ro/feed"),
     ("Europa FM", "https://www.europafm.ro/feed/"),
-    ("Libertatea", "https://www.libertatea.ro/rss"),
     ("Adevarul", "https://adevarul.ro/rss"),
     ("G4Media", "https://www.g4media.ro/feed"),
+    ("Economedia", "https://economedia.ro/feed"),
+    ("Digi Sport", "https://www.digisport.ro/rss"),
+    ("CSID", "https://www.csid.ro/feed"),
+    ("Descopera", "https://www.descopera.ro/feed"),
+    ("Spotmedia", "https://spotmedia.ro/feed"),
 ]
 
 RO_TZ = ZoneInfo("Europe/Bucharest")
@@ -45,6 +49,7 @@ TRAIN_DAYS = 45           # zile de arhivă pe care se antrenează clasificatoru
 LATEST_COUNT = 300
 DEDUPE_DAYS = 7  # câte zile în urmă verificăm dacă știrea există deja
 ITEMS_PER_FEED = 20
+CONTENT_MAX = 250     # mai multe redacții permit citarea a cel mult 250 de semne
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AziNewsBot/2.0; +https://azinews.ro)"}
 
@@ -97,7 +102,7 @@ def list_days():
 TRAILING_JUNK = [
     re.compile(r"\s*©\s*[\w.-]+\.ro\.?\s*$", re.I),                    # "© G4Media.ro."
     re.compile(r"\s*The post .{0,300} appeared first on .{0,80}$", re.I),  # WordPress
-    re.compile(r"\s*Articolul .{0,300} apare prima dată pe .{0,80}$", re.I),
+    re.compile(r"\s*Articolul .{0,300} apare prima dată (?:pe|în|in) .{0,80}$", re.I),
 ]
 
 
@@ -111,7 +116,17 @@ def clean_text(text):
     for rx in TRAILING_JUNK:
         text = rx.sub("", text)
     text = re.sub(r"\s*\[(…|\.\.\.)\]\s*(©.{0,40})?$", "…", text)  # "[…]" (+ © tăiat) de la final -> "…"
+    text = re.sub(r"[\s.,;:]+…$", "…", text)
     return text.strip()
+
+
+def shorten(text, limit=CONTENT_MAX):
+    """Taie la cel mult `limit` semne, la capăt de cuvânt, cu „…” la final."""
+    if len(text) <= limit:
+        return text
+    cut = text[:limit - 1]
+    space = cut.rfind(" ")
+    return (cut[:space] if space > limit * 0.7 else cut).rstrip(" .,;:…–-") + "…"
 
 
 # ---------- preluare RSS ----------
@@ -160,11 +175,7 @@ def fetch_news(source_name, url):
             except (TypeError, ValueError):
                 pass
 
-        content = clean_text(item.findtext("description"))
-        if len(content) > 500:
-            cut = content[:500]
-            space = cut.rfind(" ")
-            content = (cut[:space] if space > 400 else cut).rstrip(" .,;:…") + "…"
+        content = shorten(clean_text(item.findtext("description")))
 
         news.append({
             "source": source_name,
@@ -176,6 +187,7 @@ def fetch_news(source_name, url):
             "ts": ts,
             "content": content,
             "fetched_at": utc_iso(now),
+            "feed_cat": clean_text(item.findtext("category")),  # doar pentru alegerea categoriei, nu se salvează
         })
     return news
 
@@ -294,6 +306,7 @@ def main():
         clf = train_classifier(days)
         for n in fresh:
             n["cat"] = newsmeta.categorize(n, clf)
+            n.pop("feed_cat", None)
         random.shuffle(fresh)  # amestecă sursele în lotul nou
         today = day_of(fresh[0])
         path = archive_path(today)

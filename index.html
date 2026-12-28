@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>AziNews - Știrile de azi din România</title>
-    <meta name="description" content="Știrile zilei din România într-un singur loc: Digi24, Mediafax, Adevărul, G4Media, Libertatea și Europa FM. Plus vremea, cursul valutar și radio live.">
+    <meta name="description" content="Știrile zilei din România într-un singur loc: Digi24, Mediafax, Adevărul, G4Media, Economedia, Digi Sport și alte surse. Plus vremea, cursul valutar și radio live.">
     <meta property="og:title" content="AziNews - Știrile de azi din România">
-    <meta property="og:description" content="Știrile zilei din șase surse românești, actualizate în fiecare oră.">
+    <meta property="og:description" content="Știrile zilei din zece surse românești, actualizate în fiecare oră.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://azinews.ro/">
     <meta property="og:image" content="https://azinews.ro/icon-512.png">
@@ -53,9 +53,13 @@
             --src-digi24: #2D6BE4;
             --src-mediafax: #D2462F;
             --src-europafm: #D99A00;
-            --src-libertatea: #C2185B;
             --src-adevarul: #23855E;
             --src-g4media: #7B4FD6;
+            --src-economedia: #0B8FA8;
+            --src-digisport: #6BA82B;
+            --src-csid: #D6458F;
+            --src-descopera: #96683A;
+            --src-spotmedia: #64748B;
 
             --display: 'Bricolage Grotesque', system-ui, sans-serif;
             --serif: 'Source Serif 4', Georgia, serif;
@@ -539,8 +543,12 @@
                             <option value="Mediafax">Mediafax</option>
                             <option value="Adevarul">Adevărul</option>
                             <option value="G4Media">G4Media</option>
-                            <option value="Libertatea">Libertatea</option>
                             <option value="Europa FM">Europa FM</option>
+                            <option value="Economedia">Economedia</option>
+                            <option value="Digi Sport">Digi Sport</option>
+                            <option value="CSID">CSID</option>
+                            <option value="Descopera">Descoperă</option>
+                            <option value="Spotmedia">Spotmedia</option>
                         </select>
                     </label>
                 </div>
@@ -587,7 +595,7 @@
                 <a href="feed.xml">RSS</a>
                 <a href="#" onclick="event.preventDefault(); showConsent()">Setări cookies</a>
             </nav>
-            <p>AziNews adună titlurile publice de la Digi24, Mediafax, Adevărul, G4Media, Libertatea și Europa FM și trimite către articolul original. Conținutul aparține surselor. Radio: Enjoy Radio.</p>
+            <p>AziNews adună titlurile publice de la Digi24, Mediafax, Adevărul, G4Media, Europa FM, Economedia, Digi Sport, CSID, Descoperă și Spotmedia și trimite către articolul original. Conținutul aparține surselor. Radio: Enjoy Radio.</p>
             <p>© 2026 AziNews</p>
         </div>
     </footer>
@@ -923,8 +931,8 @@
         window.news = news;          // folosit de chatbot
         const seenUrls = new Set();
         const BATCH_SIZE = 30;
-        const SOURCE_NAMES = { 'Adevarul': 'Adevărul' };
-        const SOURCE_VAR = { 'Digi24': 'digi24', 'Mediafax': 'mediafax', 'Europa FM': 'europafm', 'Libertatea': 'libertatea', 'Adevarul': 'adevarul', 'G4Media': 'g4media' };
+        const SOURCE_NAMES = { 'Adevarul': 'Adevărul', 'Descopera': 'Descoperă' };
+        const SOURCE_VAR = { 'Digi24': 'digi24', 'Mediafax': 'mediafax', 'Europa FM': 'europafm', 'Adevarul': 'adevarul', 'G4Media': 'g4media', 'Economedia': 'economedia', 'Digi Sport': 'digisport', 'CSID': 'csid', 'Descopera': 'descopera', 'Spotmedia': 'spotmedia' };
         const srcName = s => SOURCE_NAMES[s] || s;
         const feed = { days: [], nextDay: 0, view: [], shown: 0, loading: false, source: null, cat: null, mode: 'feed', lastDay: null, updated: null, total: 0 };
         const CATS = { politica: 'Politică', romania: 'România', externe: 'Externe', economie: 'Economie', sport: 'Sport', sanatate: 'Sănătate și știință', lifestyle: 'Lifestyle' };
@@ -1184,7 +1192,7 @@
             const when = min < 1 ? 'chiar acum' : min < 60 ? `acum ${min} min` : `la ${new Date(feed.updated).toLocaleTimeString('ro-RO', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Bucharest' })}`;
             const todayCount = (feed.daysInfo || []).find(d => d.d === roDay(new Date()));
             document.getElementById('todayStatus').innerHTML =
-                `${todayCount ? `<strong>${todayCount.n.toLocaleString('ro-RO')} știri</strong> de azi din 6 surse. ` : ''}Actualizat ${esc(when)}, se reîmprospătează în fiecare oră.`;
+                `${todayCount ? `<strong>${todayCount.n.toLocaleString('ro-RO')} știri</strong> de azi din ${Object.keys(SOURCE_VAR).length} surse. ` : ''}Actualizat ${esc(when)}, se reîmprospătează în fiecare oră.`;
         }
 
         async function initNews() {

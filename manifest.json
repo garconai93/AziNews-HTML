@@ -1,7 +1,7 @@
 {
   "name": "AziNews",
   "short_name": "AziNews",
-  "description": "Știri din România - Digi24, Mediafax",
+  "description": "Știrile zilei din România, din zece surse, într-un singur loc",
   "id": "azinews-v3",
   "start_url": "./",
   "display": "standalone",
