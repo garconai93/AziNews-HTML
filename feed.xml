@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:02:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:01:32 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Strategia Kremlinului. De ce îi convine lui Putin un război care nu se mai încheie</title>
+        <link>https://adevarul.ro/stiri-externe/europa/strategia-kremlinului-de-ce-ii-convine-lui-putin-2582004.html</link>
+        <description>Pe măsură ce se apropie a cincea aniversare a invaziei ruse la scară largă în Ucraina, Moscova pare să înregistreze mai multe pierderi umane și să obțină mai puține câștiguri teritoriale decât în orice alt moment de la primul an al războiului.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/strategia-kremlinului-de-ce-ii-convine-lui-putin-2582004.html</guid>
+        <pubDate>Mon, 28 Dec 2026 00:46:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Trump anunță că legea care reglementează exporturile de cipuri poate intra în vigoare, însă nu o va semna</title>
+        <link>https://www.mediafax.ro/externe/trump-anunta-ca-legea-care-reglementeaza-exporturile-de-cipuri-poate-intra-in-vigoare-insa-nu-o-va-semna-23866312</link>
+        <description>Restricțiile care vizează exporturile de cipuri cu tehnologie avansată din SUA intră în vigoare, conform legii, de la 1 ianuarie 2027.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/trump-anunta-ca-legea-care-reglementeaza-exporturile-de-cipuri-poate-intra-in-vigoare-insa-nu-o-va-semna-23866312</guid>
+        <pubDate>Mon, 28 Dec 2026 00:47:46 +0000</pubDate>
+    </item>
     <item>
         <title>Proteste violente la Tel Aviv împotriva Guvernului Eisenkot: aproximativ 100 de persoane arestate și zeci de polițiști răniți</title>
         <link>https://www.libertatea.ro/stiri/proteste-violente-la-tel-aviv-impotriva-guvernului-eisenkot-aproximativ-100-de-persoane-arestate-si-zeci-de-politisti-raniti-ykw7k4r</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/miscare-neasteptata-a-belarusului-desfasoara-2582098.html</guid>
         <pubDate>Sun, 27 Dec 2026 19:09:41 +0000</pubDate>
-    </item>
-    <item>
-        <title>Personalitățile care au murit în 2026: De la Dolly Parton până la Michael Caine, Clint Eastwood și Warren Buffet</title>
-        <link>https://www.g4media.ro/personalitatile-care-au-murit-in-2026-de-la-dolly-parton-pana-la-michael-caine-clint-eastwood-si-warren-buffet.html</link>
-        <description>Anul 2026 a adus dispariția unor personalități marcante din muzică, film, politică, artă, media și sport. Printre cei care au murit se numără cântăreața americană Dolly Parton, actorul britanic Michael Caine, liderul pentru drepturile civile Jesse Jackson, artistul David Hockney și fostul lider suprem al Iranului, Ali Khamenei. În retrospectiva publicată la final de an,…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/personalitatile-care-au-murit-in-2026-de-la-dolly-parton-pana-la-michael-caine-clint-eastwood-si-warren-buffet.html</guid>
-        <pubDate>Sun, 27 Dec 2026 19:20:17 +0000</pubDate>
-    </item>
-    <item>
-        <title>De ce se „îngroapă” Crăciunul și ce semnificație au obiceiurile de Anul Nou. Explicațiile unui etnolog</title>
-        <link>https://www.digi24.ro/stiri/actualitate/social/de-ce-se-ingroapa-craciunul-si-ce-semnificatie-au-obiceiurile-de-anul-nou-explicatiile-unui-etnolog-4096651</link>
-        <description>A treia zi de Crăciun, în care este sărbătorit Sfântul Ștefan, marchează în tradiția populară un moment al împăcării, al încheierii colindatului și al pregătirii pentru trecerea în noul an. Etnologul Delia Suiogan a explicat, la Digi24, semnificația obiceiurilor păstrate în comunitățile tradiționale românești, de la balul colindătorilor și „îngropatul Crăciunului” până la jocurile cu măști și practicile prin care oamenii încercau să afle ce le rezervă viitorul.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/actualitate/social/de-ce-se-ingroapa-craciunul-si-ce-semnificatie-au-obiceiurile-de-anul-nou-explicatiile-unui-etnolog-4096651</guid>
-        <pubDate>Sun, 27 Dec 2026 19:42:23 +0000</pubDate>
     </item>
 </channel>
 </rss>
