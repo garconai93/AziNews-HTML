@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:01:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:01:32 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Semnalul discret prin care poți cere ajutor fără să fii observat de agresor. Îți folosești doar degetele unei mâini</title>
+        <link>https://adevarul.ro/stiri-interne/societate/semnalul-discret-prin-care-poti-cere-ajutor-fara-2581626.html</link>
+        <description>Un gest simplu al mâinii, care poate fi făcut fără să atragă atenția agresorului, a devenit în ultimii ani un semnal la nivel internațional prin care victimele violenței pot transmite că se află în pericol.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-interne/societate/semnalul-discret-prin-care-poti-cere-ajutor-fara-2581626.html</guid>
+        <pubDate>Mon, 28 Dec 2026 02:18:25 +0000</pubDate>
+    </item>
     <item>
         <title>21 de morți înaintea concertului organizat de un rapper francez. Înghesuiala „fatală” de la intrarea de pe stadionul din Camerun</title>
         <link>https://www.mediafax.ro/externe/21-de-morti-inaintea-concertului-organizat-de-un-rapper-francez-inghesuiala-fatala-de-la-intrarea-de-pe-stadionul-din-camerun-23866314</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">G4Media</source>
         <guid isPermaLink="true">https://www.g4media.ro/ce-ar-fi-prezis-nostradamus-pentru-2027-incendii-criza-financiara-si-turbulente-politice.html</guid>
         <pubDate>Sun, 27 Dec 2026 19:39:41 +0000</pubDate>
-    </item>
-    <item>
-        <title>Arestări masive în Israel după revoltele din weekend</title>
-        <link>https://www.digi24.ro/stiri/externe/arestari-masive-in-israel-dupa-revoltele-din-weekend-4096673</link>
-        <description>Aproximativ o sută de persoane au fost reţinute sâmbătă seara la Tel Aviv în timpul unor revolte ce au animat o nouă manifestaţie antiguvernamentală organizată la apelul liderului opoziţiei, Benjamin Netanyahu, în timp ce prim-ministrul Gadi Eisenkot promitea „fermitate” în faţa violenţei, transmite duminică AFP.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/arestari-masive-in-israel-dupa-revoltele-din-weekend-4096673</guid>
-        <pubDate>Sun, 27 Dec 2026 19:54:15 +0000</pubDate>
     </item>
 </channel>
 </rss>
