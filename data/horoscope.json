@@ -2,52 +2,52 @@
  "date": "2026-12-28",
  "items": [
   {
-   "sign": "Gemeni",
-   "msg": "Noi cunoștințe valoroase"
-  },
-  {
-   "sign": "Capricorn",
-   "msg": "Succes garantat"
-  },
-  {
-   "sign": "Fecioară",
-   "msg": "Sănătate și bunăstare"
-  },
-  {
-   "sign": "Leu",
-   "msg": "Atenție din partea celorlalți"
-  },
-  {
-   "sign": "Săgetător",
-   "msg": "Călătorii benefice"
-  },
-  {
    "sign": "Berbec",
-   "msg": "Succes în proiectele personale"
-  },
-  {
-   "sign": "Rac",
-   "msg": "Sentimente reciproce"
-  },
-  {
-   "sign": "Scorpion",
-   "msg": "Putere și determinare"
-  },
-  {
-   "sign": "Balanță",
-   "msg": "Relații armonioase"
-  },
-  {
-   "sign": "Pești",
-   "msg": "Visatori romantici"
+   "msg": "Mișcarea, oricât de puțină, îți prinde bine. Lasă loc surprizelor."
   },
   {
    "sign": "Taur",
-   "msg": "Progrese în carieră"
+   "msg": "O sarcină grea se dovedește mai simplă decât părea. Rămâi la planul tău."
+  },
+  {
+   "sign": "Gemeni",
+   "msg": "O ofertă tentantă cere o verificare atentă. Ia lucrurile pe rând."
+  },
+  {
+   "sign": "Rac",
+   "msg": "O decizie mică schimbă ritmul săptămânii. Ai încredere în instinct."
+  },
+  {
+   "sign": "Leu",
+   "msg": "Un gest mic apropie pe cineva de tine. Notează-ți ideile."
+  },
+  {
+   "sign": "Fecioară",
+   "msg": "Muzica potrivită îți ridică moralul. Zâmbește, contează."
+  },
+  {
+   "sign": "Balanță",
+   "msg": "Lucrul în echipă merge mai bine decât de unul singur. Sună pe cineva drag."
+  },
+  {
+   "sign": "Scorpion",
+   "msg": "O promisiune mai veche își arată roadele. Ascultă mai mult decât vorbești."
+  },
+  {
+   "sign": "Săgetător",
+   "msg": "Înveți ceva util dintr-o greșeală măruntă. Nu promite prea mult."
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Cineva apropiat are nevoie să fie ascultat. Mergi până la capăt."
   },
   {
    "sign": "Vărsător",
-   "msg": "Viitor luminos"
+   "msg": "Energia revine spre seară. Fă un pas mic, dar sigur."
+  },
+  {
+   "sign": "Pești",
+   "msg": "Termini ceva ce trenează de săptămâni bune. Oferă fără să aștepți ceva."
   }
  ]
 }
