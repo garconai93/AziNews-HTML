@@ -5,8 +5,24 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:05:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:07:22 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Marile surprize ale Anului Sportiv 2026. Capul Verde a făcut 0-0 cu Spania, campioana mondială la fotbal</title>
+        <link>https://adevarul.ro/sport/marile-surprize-ale-anului-sportiv-2026-capul-2582172.html</link>
+        <description>Una dintre marile surprize ale anului care se încheie peste câteva zile s-a înregistrat la CM de fotbal, dar s-au consemnat rezultate neașteptate și în handbal, tenis, ciclism, precum și la Jocurile Olimpice de iarnă</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/sport/marile-surprize-ale-anului-sportiv-2026-capul-2582172.html</guid>
+        <pubDate>Mon, 28 Dec 2026 10:04:55 +0000</pubDate>
+    </item>
+    <item>
+        <title>Donald Trump afirmă într-o postare pe reţeaua sa socială că Taiwanul ar face parte din China, contrazicând politica americană de lungă durată</title>
+        <link>https://www.g4media.ro/donald-trump-afirma-intr-o-postare-pe-reteaua-sa-sociala-ca-taiwanul-ar-face-parte-din-china-contrazicand-politica-americana-de-lunga-durata.html</link>
+        <description>Taiwanul face parte din China, a declarat duminică preşedintele SUA, Donald Trump. Această declaraţie pare să contrazică politica americană de lungă durată privind insula şi Beijingul, comentează agenția Reuters, citată de Agerpres. Trump a făcut…</description>
+        <source url="https://azinews.ro/feed.xml">G4Media</source>
+        <guid isPermaLink="true">https://www.g4media.ro/donald-trump-afirma-intr-o-postare-pe-reteaua-sa-sociala-ca-taiwanul-ar-face-parte-din-china-contrazicand-politica-americana-de-lunga-durata.html</guid>
+        <pubDate>Mon, 28 Dec 2026 10:06:20 +0000</pubDate>
+    </item>
     <item>
         <title>Cuba, fără turiști: sosirile au scăzut cu 67%, este cel mai prost an din 1993. Șapte lanțuri hoteliere au părăsit insula</title>
         <link>https://economedia.ro/cuba-fara-turisti-sosirile-au-scazut-cu-67-este-cel-mai-prost-an-din-1993-sapte-lanturi-hoteliere-au-parasit-insula.html</link>
@@ -470,22 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Economedia</source>
         <guid isPermaLink="true">https://economedia.ro/investitii-si-modernizare-pentru-eficienta-si-reducerea-riscurilor-provocare-pentru-companii-cum-arata-modelul-egger.html</guid>
         <pubDate>Mon, 28 Dec 2026 04:30:00 +0000</pubDate>
-    </item>
-    <item>
-        <title>O viziune pentru sistemul energetic european: facturi mai mici, crize mai puține, conexiuni mai bune (Op-ed Dan Jørgensen, comisar european pentru energie și locuințe)</title>
-        <link>https://economedia.ro/o-viziune-pentru-sistemul-energetic-european-facturi-mai-mici-crize-mai-putine-conexiuni-mai-bune-op-ed-dan-jorgensen-comisar-european-pentru-energie-si-locuinte.html</link>
-        <description>Ambiția Europei trebuie să meargă dincolo de prevenirea următoarei crize energetice. Trebuie să devenim o putere energetică independentă. Pentru a realiza acest lucru, trebuie să asigurăm o aprovizionare abundentă cu energie fiabilă și la prețuri…</description>
-        <source url="https://azinews.ro/feed.xml">Economedia</source>
-        <guid isPermaLink="true">https://economedia.ro/o-viziune-pentru-sistemul-energetic-european-facturi-mai-mici-crize-mai-putine-conexiuni-mai-bune-op-ed-dan-jorgensen-comisar-european-pentru-energie-si-locuinte.html</guid>
-        <pubDate>Mon, 28 Dec 2026 06:00:29 +0000</pubDate>
-    </item>
-    <item>
-        <title>De ce simțim nevoia să ne schimbăm viața la început de an. Ce explicație psihologică au rezoluțiile de Anul Nou</title>
-        <link>https://www.csid.ro/stiri/de-ce-simtim-nevoia-sa-ne-schimbam-viata-la-inceput-de-an-ce-explicatie-psihologica-au-rezolutiile-de-anul-nou-21383875/</link>
-        <description>De ce ne stabilim rezoluții de Anul Nou și de ce renunțăm la ele? Află ce este efectul „fresh start” și cum să îți alegi obiective realiste.</description>
-        <source url="https://azinews.ro/feed.xml">CSID</source>
-        <guid isPermaLink="true">https://www.csid.ro/stiri/de-ce-simtim-nevoia-sa-ne-schimbam-viata-la-inceput-de-an-ce-explicatie-psihologica-au-rezolutiile-de-anul-nou-21383875/</guid>
-        <pubDate>Sun, 27 Dec 2026 14:00:24 +0000</pubDate>
     </item>
 </channel>
 </rss>
