@@ -1,53 +1,53 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "items": [
   {
    "sign": "Berbec",
-   "msg": "Un vis îndrăzneț începe să pară posibil. Spune ce gândești, dar cu blândețe."
+   "msg": "La muncă, o idee de-a ta prinde contur. Începe cu ce e mai greu."
   },
   {
    "sign": "Taur",
-   "msg": "Un mesaj neașteptat îți înseninează ziua. Lasă telefonul deoparte o oră."
+   "msg": "E o zi bună să îți pui ordine în bani. Păstrează-ți calmul."
   },
   {
    "sign": "Gemeni",
-   "msg": "Aerul curat îți face mai bine decât crezi. Fă loc și pentru odihnă."
+   "msg": "Curiozitatea te duce într-un loc interesant. Încearcă ceva nou."
   },
   {
    "sign": "Rac",
-   "msg": "Cineva observă efortul pe care îl depui. Verifică de două ori detaliile."
+   "msg": "Familia îți cere părerea într-o chestiune importantă. Pune limite clare."
   },
   {
    "sign": "Leu",
-   "msg": "Nu e ziua potrivită pentru cumpărături din impuls. Lasă trecutul în urmă."
+   "msg": "O plimbare scurtă îți schimbă starea. Lasă programul mai liber."
   },
   {
    "sign": "Fecioară",
-   "msg": "Un proiect personal cere un prim pas. Bucură-te de lucrurile simple."
+   "msg": "O critică primită azi ascunde un sfat bun. Alege calea simplă."
   },
   {
    "sign": "Balanță",
-   "msg": "O amintire frumoasă îți aduce zâmbetul pe buze. Mulțumește cuiva azi."
+   "msg": "Un obiect pierdut ar putea ieși la iveală. Respiră adânc înainte să decizi."
   },
   {
    "sign": "Scorpion",
-   "msg": "Liniștea de seară îți limpezește mintea. Nu lua totul personal."
+   "msg": "O idee spontană merită notată. Privește partea bună."
   },
   {
    "sign": "Săgetător",
-   "msg": "O ședință sau o discuție se încheie în favoarea ta. Lasă loc surprizelor."
+   "msg": "Cei dragi îți simt prezența mai mult ca oricând. Spune ce gândești, dar cu blândețe."
   },
   {
    "sign": "Capricorn",
-   "msg": "O cheltuială amânată revine în discuție. Rămâi la planul tău."
+   "msg": "Corpul îți cere o pauză adevărată. Lasă telefonul deoparte o oră."
   },
   {
    "sign": "Vărsător",
-   "msg": "O schimbare de program îți deschide o ușă. Ia lucrurile pe rând."
+   "msg": "Colegii contează pe răbdarea ta. Fă loc și pentru odihnă."
   },
   {
    "sign": "Pești",
-   "msg": "Un prieten vechi dă un semn de viață. Ai încredere în instinct."
+   "msg": "Un calcul refăcut îți aduce o surpriză plăcută. Verifică de două ori detaliile."
   }
  ]
 }
