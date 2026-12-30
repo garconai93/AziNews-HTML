@@ -1,53 +1,53 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "items": [
   {
    "sign": "Berbec",
-   "msg": "La muncă, o idee de-a ta prinde contur. Începe cu ce e mai greu."
+   "msg": "Cineva apropiat are nevoie să fie ascultat. Ascultă mai mult decât vorbești."
   },
   {
    "sign": "Taur",
-   "msg": "E o zi bună să îți pui ordine în bani. Păstrează-ți calmul."
+   "msg": "Energia revine spre seară. Nu promite prea mult."
   },
   {
    "sign": "Gemeni",
-   "msg": "Curiozitatea te duce într-un loc interesant. Încearcă ceva nou."
+   "msg": "Termini ceva ce trenează de săptămâni bune. Mergi până la capăt."
   },
   {
    "sign": "Rac",
-   "msg": "Familia îți cere părerea într-o chestiune importantă. Pune limite clare."
+   "msg": "Micile economii încep să se vadă. Fă un pas mic, dar sigur."
   },
   {
    "sign": "Leu",
-   "msg": "O plimbare scurtă îți schimbă starea. Lasă programul mai liber."
+   "msg": "Un drum scurt aduce o întâlnire utilă. Oferă fără să aștepți ceva."
   },
   {
    "sign": "Fecioară",
-   "msg": "O critică primită azi ascunde un sfat bun. Alege calea simplă."
+   "msg": "O persoană nouă îți stârnește interesul. Ai grijă de tine."
   },
   {
    "sign": "Balanță",
-   "msg": "Un obiect pierdut ar putea ieși la iveală. Respiră adânc înainte să decizi."
+   "msg": "O masă tihnită îți face bine azi. Nu te grăbi cu răspunsul."
   },
   {
    "sign": "Scorpion",
-   "msg": "O idee spontană merită notată. Privește partea bună."
+   "msg": "Un răspuns așteptat de mult se apropie. Cere ajutor dacă ai nevoie."
   },
   {
    "sign": "Săgetător",
-   "msg": "Cei dragi îți simt prezența mai mult ca oricând. Spune ce gândești, dar cu blândețe."
+   "msg": "O alegere chibzuită te scutește de o cheltuială. Începe cu ce e mai greu."
   },
   {
    "sign": "Capricorn",
-   "msg": "Corpul îți cere o pauză adevărată. Lasă telefonul deoparte o oră."
+   "msg": "Un plan vechi merită o a doua șansă. Păstrează-ți calmul."
   },
   {
    "sign": "Vărsător",
-   "msg": "Colegii contează pe răbdarea ta. Fă loc și pentru odihnă."
+   "msg": "O discuție sinceră limpezește o neînțelegere. Încearcă ceva nou."
   },
   {
    "sign": "Pești",
-   "msg": "Un calcul refăcut îți aduce o surpriză plăcută. Verifică de două ori detaliile."
+   "msg": "Somnul bun de aseară se simte în tot ce faci. Pune limite clare."
   }
  ]
 }
