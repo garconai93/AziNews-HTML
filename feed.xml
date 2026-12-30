@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:56:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:02:09 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>„Vouchere pentru întâlniri”: programul inedit lansat de autoritățile poloneze</title>
+        <link>https://www.descopera.ro/dnews/21177535-vouchere-pentru-intalniri-programul-inedit-lansat-de-autoritatile-poloneze</link>
+        <description>Autoritățile dintr-o regiune a Poloniei au aprobat un program inedit prin care încearcă să încurajeze formarea cuplurilor, pe fondul declinului demografic accentuat. Inițiativa presupune introducerea unor așa-numite „vouchere pentru întâlniri”…</description>
+        <source url="https://azinews.ro/feed.xml">Descopera</source>
+        <guid isPermaLink="true">https://www.descopera.ro/dnews/21177535-vouchere-pentru-intalniri-programul-inedit-lansat-de-autoritatile-poloneze</guid>
+        <pubDate>Wed, 30 Dec 2026 23:00:43 +0000</pubDate>
+    </item>
     <item>
         <title>Adio: Barcelona nu îi mai prelungește contractul și e gata să se retragă!</title>
         <link>https://www.digisport.ro/fotbal/la-liga/adio-barcelona-nu-ii-mai-prelungeste-contractul-si-jucatorul-e-gata-sa-se-retraga-4687345</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">G4Media</source>
         <guid isPermaLink="true">https://www.g4media.ro/guvernul-a-adoptat-ordonanta-trenulet-2-dan-carbunaru-anunta-ca-actul-normativ-nu-contine-majorari-salariale.html</guid>
         <pubDate>Wed, 30 Dec 2026 19:09:59 +0000</pubDate>
-    </item>
-    <item>
-        <title>Unde se pune vâscul de Revelion pentru a atrage norocul în casă. De ce trebuie ținut departe de copii</title>
-        <link>https://adevarul.ro/stil-de-viata/magazin/unde-se-pune-vascul-de-revelion-pentru-a-atrage-2582922.html</link>
-        <description>Vâscul, folosit la decorarea locuințelor de Crăciun și de Anul Nou, are un loc aparte în obiceiurile de sărbători.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stil-de-viata/magazin/unde-se-pune-vascul-de-revelion-pentru-a-atrage-2582922.html</guid>
-        <pubDate>Wed, 30 Dec 2026 19:25:55 +0000</pubDate>
     </item>
 </channel>
 </rss>
