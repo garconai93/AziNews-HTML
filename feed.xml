@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:47:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:01:38 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>O ciupercă „zombi”, care a stat la originea unui serial urmărit de milioane de oameni, scoate la iveală un fenomen straniu în păduri</title>
+        <link>https://www.mediafax.ro/life-inedit/o-ciuperca-zombi-care-a-stat-la-originea-unui-serial-urmarit-de-milioane-de-oameni-scoate-la-iveala-un-fenomen-straniu-in-paduri-23867413</link>
+        <description>O ciupercă parazită care transformă furnicile în „zombi” poate păstra insectele moarte agățate de plante timp de cel puțin 10 luni, potrivit unui studiu realizat în pădurile tropicale din Borneo. Cercetătorii au descoperit că aceste cadavre se…</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/life-inedit/o-ciuperca-zombi-care-a-stat-la-originea-unui-serial-urmarit-de-milioane-de-oameni-scoate-la-iveala-un-fenomen-straniu-in-paduri-23867413</guid>
+        <pubDate>Wed, 30 Dec 2026 02:47:40 +0000</pubDate>
+    </item>
     <item>
         <title>2026, anul în care firmele din România au trecut de la dezvoltare la supraviețuire. Investiții amânate și recrutări limitate</title>
         <link>https://adevarul.ro/economie/2026-anul-in-care-firmele-din-romania-au-trecut-2580400.html</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">G4Media</source>
         <guid isPermaLink="true">https://www.g4media.ro/o-cercetatoare-din-magurele-printre-autorii-descoperirii-celui-mai-indepartat-quasar-din-univers-gaura-neagra-monstruoasa-de-360-de-milioane-de-ori-mai-mare-decat-soarele-descoperita-la-inceputur.html</guid>
         <pubDate>Tue, 29 Dec 2026 20:12:12 +0000</pubDate>
-    </item>
-    <item>
-        <title>Un Chow Chow cu coamă de leu a devenit vedeta Vaticanului. De ce a fost numit Max</title>
-        <link>https://spotmedia.ro/stiri/timp-liber/un-chow-chow-cu-coama-de-leu-a-devenit-vedeta-vaticanului-de-ce-a-fost-numit-max</link>
-        <description>Un cățel din rasa Chow Chow, cu o blană albă care amintește de veșmântul papal, a devenit noua atracție a Vaticanului. Max a fost dăruit papei Leon al XIV-lea de un donator anonim, dar Suveranul Pontif ține să precizeze că patrupedul nu este…</description>
-        <source url="https://azinews.ro/feed.xml">Spotmedia</source>
-        <guid isPermaLink="true">https://spotmedia.ro/stiri/timp-liber/un-chow-chow-cu-coama-de-leu-a-devenit-vedeta-vaticanului-de-ce-a-fost-numit-max</guid>
-        <pubDate>Tue, 29 Dec 2026 19:39:45 +0000</pubDate>
     </item>
 </channel>
 </rss>
