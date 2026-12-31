@@ -1,53 +1,53 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "items": [
   {
    "sign": "Berbec",
-   "msg": "Cineva apropiat are nevoie să fie ascultat. Ascultă mai mult decât vorbești."
+   "msg": "O cheltuială amânată revine în discuție. Nu lua totul personal."
   },
   {
    "sign": "Taur",
-   "msg": "Energia revine spre seară. Nu promite prea mult."
+   "msg": "O schimbare de program îți deschide o ușă. Lasă loc surprizelor."
   },
   {
    "sign": "Gemeni",
-   "msg": "Termini ceva ce trenează de săptămâni bune. Mergi până la capăt."
+   "msg": "Un prieten vechi dă un semn de viață. Rămâi la planul tău."
   },
   {
    "sign": "Rac",
-   "msg": "Micile economii încep să se vadă. Fă un pas mic, dar sigur."
+   "msg": "Gândurile se așază dacă încetinești puțin. Ia lucrurile pe rând."
   },
   {
    "sign": "Leu",
-   "msg": "Un drum scurt aduce o întâlnire utilă. Oferă fără să aștepți ceva."
+   "msg": "Ai de ales între rapid și bine făcut. Ai încredere în instinct."
   },
   {
    "sign": "Fecioară",
-   "msg": "O persoană nouă îți stârnește interesul. Ai grijă de tine."
+   "msg": "Primești o informație utilă despre bani. Notează-ți ideile."
   },
   {
    "sign": "Balanță",
-   "msg": "O masă tihnită îți face bine azi. Nu te grăbi cu răspunsul."
+   "msg": "O schimbare în casă îți dă un aer nou. Zâmbește, contează."
   },
   {
    "sign": "Scorpion",
-   "msg": "Un răspuns așteptat de mult se apropie. Cere ajutor dacă ai nevoie."
+   "msg": "Cineva îți întoarce o favoare. Sună pe cineva drag."
   },
   {
    "sign": "Săgetător",
-   "msg": "O alegere chibzuită te scutește de o cheltuială. Începe cu ce e mai greu."
+   "msg": "Mișcarea, oricât de puțină, îți prinde bine. Ascultă mai mult decât vorbești."
   },
   {
    "sign": "Capricorn",
-   "msg": "Un plan vechi merită o a doua șansă. Păstrează-ți calmul."
+   "msg": "O sarcină grea se dovedește mai simplă decât părea. Nu promite prea mult."
   },
   {
    "sign": "Vărsător",
-   "msg": "O discuție sinceră limpezește o neînțelegere. Încearcă ceva nou."
+   "msg": "O ofertă tentantă cere o verificare atentă. Mergi până la capăt."
   },
   {
    "sign": "Pești",
-   "msg": "Somnul bun de aseară se simte în tot ce faci. Pune limite clare."
+   "msg": "O decizie mică schimbă ritmul săptămânii. Fă un pas mic, dar sigur."
   }
  ]
 }
