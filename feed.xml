@@ -5,8 +5,48 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:02:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:01:31 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Cum va fi vremea până pe 18 ianuarie 2027? Temperaturile anunțate de meteorologi</title>
+        <link>https://www.descopera.ro/dnews/21177574-cum-va-fi-vremea-pana-pe-18-ianuarie-2027-temperaturile-anuntate-de-meteorologi</link>
+        <description>Administrația Națională de Meteorologie a actualizat estimările până la data de 18 ianuarie 2027. Temperaturile medii vor fi mai ridicate decât cele normale pentru această perioadă în toate regiunile României, inclusiv de Revelion și în…</description>
+        <source url="https://azinews.ro/feed.xml">Descopera</source>
+        <guid isPermaLink="true">https://www.descopera.ro/dnews/21177574-cum-va-fi-vremea-pana-pe-18-ianuarie-2027-temperaturile-anuntate-de-meteorologi</guid>
+        <pubDate>Thu, 31 Dec 2026 00:00:46 +0000</pubDate>
+    </item>
+    <item>
+        <title>Autostrada Mării Negre, care va scurta drumul spre Grecia. Va trece peste apă la o înălțime de 60 de metri și va străpunge Munții Balcani FOTO</title>
+        <link>https://adevarul.ro/stiri-externe/europa/autostrada-marii-negre-care-va-scurta-drumul-spre-2582192.html</link>
+        <description>Autoritățile bulgare au prezentat traseul viitoarei autostrăzi dintre Varna și Burgas, parte a coridorului european care va lega Marea Neagră de Marea Egee. Drumul va traversa Munții Balcani și va cuprinde un tunel, viaducte și un pod uriaș.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/autostrada-marii-negre-care-va-scurta-drumul-spre-2582192.html</guid>
+        <pubDate>Wed, 30 Dec 2026 23:05:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>O țară mică din Asia ar putea deveni prima din lume care introduce taxiurile zburătoare pentru turiști</title>
+        <link>https://www.mediafax.ro/externe/o-tara-mica-din-asia-ar-putea-deveni-prima-din-lume-care-introduce-taxiurile-zburatoare-pentru-turisti-23867921</link>
+        <description>O țară insulară din Asia ar putea deveni prima din lume care permite turiștilor să viziteze obiective turistice cu taxiuri aeriene autonome, după ce autoritățile au acordat unei companii chineze primul certificat de operator aerian în afara Chinei.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/o-tara-mica-din-asia-ar-putea-deveni-prima-din-lume-care-introduce-taxiurile-zburatoare-pentru-turisti-23867921</guid>
+        <pubDate>Wed, 30 Dec 2026 23:38:12 +0000</pubDate>
+    </item>
+    <item>
+        <title>Anthropic a blocat accesul companiilor lui Elon Musk la Claude. Ce ar fi făcut inginerii SpaceX și Tesla pe ascuns</title>
+        <link>https://www.mediafax.ro/externe/anthropic-a-blocat-accesul-companiilor-lui-elon-musk-la-claude-ce-ar-fi-facut-inginerii-spacex-si-tesla-pe-ascuns-23867915</link>
+        <description>SpaceX și Tesla au pierdut temporar accesul la modelele de inteligență artificială ale companiei Anthropic, după ce mai mulți ingineri ai firmelor lui Elon Musk le-ar fi folosit timp de peste un an pentru a antrena chatbotul Grok, potrivit unei…</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/externe/anthropic-a-blocat-accesul-companiilor-lui-elon-musk-la-claude-ce-ar-fi-facut-inginerii-spacex-si-tesla-pe-ascuns-23867915</guid>
+        <pubDate>Wed, 30 Dec 2026 23:12:01 +0000</pubDate>
+    </item>
+    <item>
+        <title>Unde ieșim? Cele mai interesante evenimente din București în weekendul 2-3 ianuarie 2027</title>
+        <link>https://adevarul.ro/stiri-interne/societate/unde-iesim-cele-mai-interesante-evenimente-din-2582923.html</link>
+        <description>Primul weekend din 2027 aduce în București concerte de Anul Nou, spectacole de teatru, expoziții, seri de stand-up comedy și premiere cinematografice. Mai multe târguri de Crăciun rămân deschise și după Revelion.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/stiri-interne/societate/unde-iesim-cele-mai-interesante-evenimente-din-2582923.html</guid>
+        <pubDate>Wed, 30 Dec 2026 23:42:25 +0000</pubDate>
+    </item>
     <item>
         <title>„Vouchere pentru întâlniri”: programul inedit lansat de autoritățile poloneze</title>
         <link>https://www.descopera.ro/dnews/21177535-vouchere-pentru-intalniri-programul-inedit-lansat-de-autoritatile-poloneze</link>
@@ -446,46 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/stiri-interne/sanatate/guvernul-introduce-16-noi-substante-sub-control-2582925.html</guid>
         <pubDate>Wed, 30 Dec 2026 19:30:55 +0000</pubDate>
-    </item>
-    <item>
-        <title>Magistrații încep să se încaiere între ei de la bani: o asociație obscură cere socoteală CSM și Înaltei Curți pentru modul cum s-au împărțit banii de la Guvern</title>
-        <link>https://www.g4media.ro/magistratii-incep-sa-se-incaiere-intre-ei-de-la-bani-o-asociatie-obscura-cere-socoteala-csm-si-inaltei-curti-pentru-modul-cum-s-au-impartit-banii-de-la-guvern.html</link>
-        <description>O asociație obscură a magistraților, RoJust, cu sediul în Ploiești, a transmis o scrisoare către CSM și Înalta Curte pentru a cere socoteală cu privire la modul în care au fost împărțiți banii alocați din Fondul de rezervă al Guvernului pentru…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/magistratii-incep-sa-se-incaiere-intre-ei-de-la-bani-o-asociatie-obscura-cere-socoteala-csm-si-inaltei-curti-pentru-modul-cum-s-au-impartit-banii-de-la-guvern.html</guid>
-        <pubDate>Wed, 30 Dec 2026 19:41:49 +0000</pubDate>
-    </item>
-    <item>
-        <title>Mesaj RO-Alert în nordul județului Tulcea. Posibilă incursiune de drone</title>
-        <link>https://www.mediafax.ro/social/mesaj-ro-alert-in-nordul-judetului-tulcea-posibila-incursiune-de-drone-23867869</link>
-        <description>Miercuri seară, la ora 21:30 a fost emisă o nouă avertizare RO-Alert în nordul județului Tulcea, legată de o posibilă incursiune de drone.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/social/mesaj-ro-alert-in-nordul-judetului-tulcea-posibila-incursiune-de-drone-23867869</guid>
-        <pubDate>Wed, 30 Dec 2026 19:56:48 +0000</pubDate>
-    </item>
-    <item>
-        <title>Cu Real Madrid la pândă, Bayern Munchen e gata să îl facă pe Michael Olise cel mai scump din istorie!</title>
-        <link>https://www.digisport.ro/fotbal/bundesliga/cu-real-madrid-la-panda-bayern-munchen-e-gata-sa-il-faca-pe-michael-olise-cel-mai-scump-din-istorie-4686751</link>
-        <description>Cu Real Madrid la pândă, Bayern Munchen e gata să îl facă pe Michael Olise cel mai scump din istorie!</description>
-        <source url="https://azinews.ro/feed.xml">Digi Sport</source>
-        <guid isPermaLink="true">https://www.digisport.ro/fotbal/bundesliga/cu-real-madrid-la-panda-bayern-munchen-e-gata-sa-il-faca-pe-michael-olise-cel-mai-scump-din-istorie-4686751</guid>
-        <pubDate>Wed, 30 Dec 2026 20:01:07 +0000</pubDate>
-    </item>
-    <item>
-        <title>Prezentatoarea TV a postat o fotografie și milioane de oameni au spus același lucru</title>
-        <link>https://www.digisport.ro/special/prezentatoarea-tv-a-postat-o-fotografie-si-milioane-de-oameni-au-spus-acelasi-lucru-4687213</link>
-        <description>Prezentatoarea TV a postat o fotografie și milioane de oameni au spus același lucru</description>
-        <source url="https://azinews.ro/feed.xml">Digi Sport</source>
-        <guid isPermaLink="true">https://www.digisport.ro/special/prezentatoarea-tv-a-postat-o-fotografie-si-milioane-de-oameni-au-spus-acelasi-lucru-4687213</guid>
-        <pubDate>Wed, 30 Dec 2026 19:56:39 +0000</pubDate>
-    </item>
-    <item>
-        <title>Guvernul a adoptat „Ordonanța Trenuleț 2” / Dan Cărbunaru anunță că actul normativ nu conține majorări salariale</title>
-        <link>https://www.g4media.ro/guvernul-a-adoptat-ordonanta-trenulet-2-dan-carbunaru-anunta-ca-actul-normativ-nu-contine-majorari-salariale.html</link>
-        <description>Purtătorul de cuvânt al Guvernului, Dan Cărbunaru, a declarat, miercuri, că a fost adoptată o a doua ordonanţă privind unele măsuri fiscal-bugetare, cunoscută ca „ordonanţa trenuleţ 2”, iar aceasta nu conţine creşteri salariale sau alte măsuri care…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/guvernul-a-adoptat-ordonanta-trenulet-2-dan-carbunaru-anunta-ca-actul-normativ-nu-contine-majorari-salariale.html</guid>
-        <pubDate>Wed, 30 Dec 2026 19:09:59 +0000</pubDate>
     </item>
 </channel>
 </rss>
