@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:01:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:01:23 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Salariile minime cresc în Germania, Irlanda și Polonia de la 1 ianuarie. Cât câștigă românii în comparație cu angajații din Europa</title>
+        <link>https://adevarul.ro/economie/salariile-minime-cresc-in-germania-irlanda-si-2583001.html</link>
+        <description>Mai multe state europene majorează salariile minime de la 1 ianuarie 2027, printre acestea numărându-se Germania, Țările de Jos, Irlanda și Polonia. În România, salariul minim brut rămâne la 4.325 de lei la începutul anului, Ministerul Muncii…</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/salariile-minime-cresc-in-germania-irlanda-si-2583001.html</guid>
+        <pubDate>Fri, 01 Jan 2027 02:05:25 +0000</pubDate>
+    </item>
     <item>
         <title>Cresc ratele de la 1 ianuarie 2027. Cât vor plăti în plus românii care au credite cu dobândă variabilă</title>
         <link>https://adevarul.ro/economie/cresc-ratele-de-la-1-ianuarie-2027-cat-vor-plati-2582984.html</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Adevarul</source>
         <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/generalul-care-i-ar-putea-lua-locul-lui-zelenski-2583117.html</guid>
         <pubDate>Thu, 31 Dec 2026 19:50:09 +0000</pubDate>
-    </item>
-    <item>
-        <title>Antonio Guterres îşi încheie mandatul de secretar general al ONU, după un deceniu marcat de crize şi conflicte</title>
-        <link>https://www.g4media.ro/diplomatul-portughez-antonio-guterres-si-a-incheiat-joi-mandatul-de-zece-ani-in-functia-de-secretar-general-al-organizatiei-natiunilor-unite-declarand-ca-pleaca-fara-iluzii-in-privinta-starii-lumii.html</link>
-        <description>Diplomatul portughez Antonio Guterres şi-a încheiat joi mandatul de zece ani în funcţia de secretar general al Organizaţiei Naţiunilor Unite, declarând că pleacă „fără iluzii în privinţa stării lumii în care trăim”, relatează Agerpres. „Plec din…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/diplomatul-portughez-antonio-guterres-si-a-incheiat-joi-mandatul-de-zece-ani-in-functia-de-secretar-general-al-organizatiei-natiunilor-unite-declarand-ca-pleaca-fara-iluzii-in-privinta-starii-lumii.html</guid>
-        <pubDate>Thu, 31 Dec 2026 19:53:36 +0000</pubDate>
     </item>
 </channel>
 </rss>
