@@ -5,8 +5,16 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:01:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:01:19 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Cresc ratele de la 1 ianuarie 2027. Cât vor plăti în plus românii care au credite cu dobândă variabilă</title>
+        <link>https://adevarul.ro/economie/cresc-ratele-de-la-1-ianuarie-2027-cat-vor-plati-2582984.html</link>
+        <description>Românii care au credite în lei cu dobândă variabilă calculată în funcție de IRCC vor plăti rate mai mari începând cu 1 ianuarie 2027. Creșterea lunară va fi de aproximativ 2 până la 11 lei pentru credite cu solduri între 100.000 și 400.000 de lei.</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/cresc-ratele-de-la-1-ianuarie-2027-cat-vor-plati-2582984.html</guid>
+        <pubDate>Fri, 01 Jan 2027 01:09:25 +0000</pubDate>
+    </item>
     <item>
         <title>Boala de coșmar care transformat milioane de oameni în „morți-vii“. A apărut pe teritoriul României și s-a răspândit în toată lumea, fără leac</title>
         <link>https://adevarul.ro/stil-de-viata/magazin/boala-de-cosmar-care-transformat-milioane-de-2581198.html</link>
@@ -478,14 +486,6 @@
         <source url="https://azinews.ro/feed.xml">G4Media</source>
         <guid isPermaLink="true">https://www.g4media.ro/diplomatul-portughez-antonio-guterres-si-a-incheiat-joi-mandatul-de-zece-ani-in-functia-de-secretar-general-al-organizatiei-natiunilor-unite-declarand-ca-pleaca-fara-iluzii-in-privinta-starii-lumii.html</guid>
         <pubDate>Thu, 31 Dec 2026 19:53:36 +0000</pubDate>
-    </item>
-    <item>
-        <title>Zelenski l-a revocat pe Valeri Zalujnâi din funcţia de ambasador al Ucrainei în Marea Britanie</title>
-        <link>https://www.g4media.ro/zelenski-l-a-revocat-pe-valeri-zalujnai-din-functia-de-ambasador-al-ucrainei-in-marea-britanie.html</link>
-        <description>Preşedintele ucrainean Volodimir Zelenski l-a revocat oficial joi din funcţia de ambasador al Ucrainei în Marea Britanie pe Valeri Zalujnîi, fostul comandant-şef al armatei ucrainene şi posibil rival politic, relatează Agerpres Zalujnâi demisionase…</description>
-        <source url="https://azinews.ro/feed.xml">G4Media</source>
-        <guid isPermaLink="true">https://www.g4media.ro/zelenski-l-a-revocat-pe-valeri-zalujnai-din-functia-de-ambasador-al-ucrainei-in-marea-britanie.html</guid>
-        <pubDate>Thu, 31 Dec 2026 19:17:40 +0000</pubDate>
     </item>
 </channel>
 </rss>
