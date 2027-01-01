@@ -1,53 +1,53 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "items": [
   {
    "sign": "Berbec",
-   "msg": "O cheltuială amânată revine în discuție. Nu lua totul personal."
+   "msg": "Corpul îți cere o pauză adevărată. Privește partea bună."
   },
   {
    "sign": "Taur",
-   "msg": "O schimbare de program îți deschide o ușă. Lasă loc surprizelor."
+   "msg": "Colegii contează pe răbdarea ta. Spune ce gândești, dar cu blândețe."
   },
   {
    "sign": "Gemeni",
-   "msg": "Un prieten vechi dă un semn de viață. Rămâi la planul tău."
+   "msg": "Un calcul refăcut îți aduce o surpriză plăcută. Lasă telefonul deoparte o oră."
   },
   {
    "sign": "Rac",
-   "msg": "Gândurile se așază dacă încetinești puțin. Ia lucrurile pe rând."
+   "msg": "O invitație te scoate din rutină. Fă loc și pentru odihnă."
   },
   {
    "sign": "Leu",
-   "msg": "Ai de ales între rapid și bine făcut. Ai încredere în instinct."
+   "msg": "O glumă bună destinde atmosfera acasă. Verifică de două ori detaliile."
   },
   {
    "sign": "Fecioară",
-   "msg": "Primești o informație utilă despre bani. Notează-ți ideile."
+   "msg": "Ai mai multă răbdare decât de obicei. Lasă trecutul în urmă."
   },
   {
    "sign": "Balanță",
-   "msg": "O schimbare în casă îți dă un aer nou. Zâmbește, contează."
+   "msg": "Ziua cere concentrare în prima parte. Bucură-te de lucrurile simple."
   },
   {
    "sign": "Scorpion",
-   "msg": "Cineva îți întoarce o favoare. Sună pe cineva drag."
+   "msg": "Bugetul respiră dacă renunți la un moft. Mulțumește cuiva azi."
   },
   {
    "sign": "Săgetător",
-   "msg": "Mișcarea, oricât de puțină, îți prinde bine. Ascultă mai mult decât vorbești."
+   "msg": "Un vis îndrăzneț începe să pară posibil. Nu lua totul personal."
   },
   {
    "sign": "Capricorn",
-   "msg": "O sarcină grea se dovedește mai simplă decât părea. Nu promite prea mult."
+   "msg": "Un mesaj neașteptat îți înseninează ziua. Lasă loc surprizelor."
   },
   {
    "sign": "Vărsător",
-   "msg": "O ofertă tentantă cere o verificare atentă. Mergi până la capăt."
+   "msg": "Aerul curat îți face mai bine decât crezi. Rămâi la planul tău."
   },
   {
    "sign": "Pești",
-   "msg": "O decizie mică schimbă ritmul săptămânii. Fă un pas mic, dar sigur."
+   "msg": "Cineva observă efortul pe care îl depui. Ia lucrurile pe rând."
   }
  ]
 }
