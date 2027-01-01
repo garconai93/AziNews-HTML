@@ -5,8 +5,48 @@
     <link>https://azinews.ro</link>
     <description>Ultimele știri din România</description>
     <language>ro</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:01:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:01:18 +0000</lastBuildDate>
     <atom:link href="https://azinews.ro/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Peste 478.000 de români își sărbătoresc onomastica de Sfântul Vasile. Cum au evoluat cifrele în ultimii ani</title>
+        <link>https://www.mediafax.ro/social/peste-478-000-de-romani-isi-sarbatoresc-onomastica-de-sfantul-vasile-cum-au-evoluat-cifrele-in-ultimii-ani-23868214</link>
+        <description>Aproximativ 478.500 de cetățeni români își celebrează onomastica astăzi, 1 ianuarie 2027, cu ocazia sărbătorii Sfântului Vasile cel Mare, potrivit evidențelor oficiale.</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/social/peste-478-000-de-romani-isi-sarbatoresc-onomastica-de-sfantul-vasile-cum-au-evoluat-cifrele-in-ultimii-ani-23868214</guid>
+        <pubDate>Fri, 01 Jan 2027 04:58:41 +0000</pubDate>
+    </item>
+    <item>
+        <title>Consumul de gaze al României va crește cu 50% în 2027: Mintia, Iernut și Azomureș adaugă peste 4,7 miliarde mc</title>
+        <link>https://economedia.ro/consumul-de-gaze-al-romaniei-va-creste-cu-50-in-2027-mintia-iernut-si-azomures-adauga-peste-47-miliarde-mc.html</link>
+        <description>Dacă în ultimii ani consumul național a gravitat în jurul valorii de 9-10 miliarde de metri cubi pe an, intrarea simultană în funcțiune la capacitate a marilor proiecte energetice și industriale din 2027 va ridica brusc cererea cu aproape 50%, până…</description>
+        <source url="https://azinews.ro/feed.xml">Economedia</source>
+        <guid isPermaLink="true">https://economedia.ro/consumul-de-gaze-al-romaniei-va-creste-cu-50-in-2027-mintia-iernut-si-azomures-adauga-peste-47-miliarde-mc.html</guid>
+        <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+        <title>Loto 6/49 și Joker, câștigate de Revelion. Două bilete aduc premii de peste 16,5 milioane de lei</title>
+        <link>https://www.mediafax.ro/social/loto-6-49-si-joker-castigate-de-revelion-doua-bilete-aduc-premii-de-peste-165-milioane-de-lei-23868215</link>
+        <description>Două premii importante au fost câștigate la tragerile suplimentare Loto 6/49 și Joker organizate joi. Un jucător din Timișoara a câștigat marele premiu la Loto 6/49, în valoare de peste 13,21 milioane de lei, iar un altul, din Constanța, a obținut…</description>
+        <source url="https://azinews.ro/feed.xml">Mediafax</source>
+        <guid isPermaLink="true">https://www.mediafax.ro/social/loto-6-49-si-joker-castigate-de-revelion-doua-bilete-aduc-premii-de-peste-165-milioane-de-lei-23868215</guid>
+        <pubDate>Fri, 01 Jan 2027 04:36:10 +0000</pubDate>
+    </item>
+    <item>
+        <title>Pensionarii care vor primi până la 1.140 de lei în plus pe an. De când se aplică noul plafon de impozitare</title>
+        <link>https://adevarul.ro/economie/pensionarii-care-vor-primi-pana-la-1140-de-lei-in-2582466.html</link>
+        <description>O parte dintre pensionarii din România vor încasa mai mulți bani începând cu 1 ianuarie 2028, ca urmare a modificării regulilor de impozitare și a plafonului până la care se plătește contribuția la sănătate (CASS).</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/pensionarii-care-vor-primi-pana-la-1140-de-lei-in-2582466.html</guid>
+        <pubDate>Fri, 01 Jan 2027 04:27:25 +0000</pubDate>
+    </item>
+    <item>
+        <title>Șapte schimbări fiscale și contabile pe care firmele trebuie să le urmărească în 2027. Ce obligații au antreprenorii încă din ianuarie</title>
+        <link>https://adevarul.ro/economie/sapte-schimbari-fiscale-si-contabile-pe-care-2582558.html</link>
+        <description>Noul an vine cu obligații fiscale și contabile pe care antreprenorii trebuie să le urmărească atent. Plafoanele pentru contribuțiile sociale cresc în cazul veniturilor obținute în 2027, iar plafonul pentru aplicarea sistemului TVA la încasare…</description>
+        <source url="https://azinews.ro/feed.xml">Adevarul</source>
+        <guid isPermaLink="true">https://adevarul.ro/economie/sapte-schimbari-fiscale-si-contabile-pe-care-2582558.html</guid>
+        <pubDate>Fri, 01 Jan 2027 04:06:25 +0000</pubDate>
+    </item>
     <item>
         <title>Analiză | La mulți ani! România, de 20 de ani în UE: Cum arată bilanțul de aniversare, în cifre</title>
         <link>https://economedia.ro/analiza-la-multi-ani-romania-de-20-de-ani-in-ue-cum-arata-bilantul-de-aniversare-in-cifre.html</link>
@@ -446,46 +486,6 @@
         <source url="https://azinews.ro/feed.xml">Mediafax</source>
         <guid isPermaLink="true">https://www.mediafax.ro/life-inedit/aproape-13-000-de-euro-pentru-o-cina-in-doi-cele-mai-scumpe-mese-de-revelion-din-lume-23868179</guid>
         <pubDate>Thu, 31 Dec 2026 19:36:03 +0000</pubDate>
-    </item>
-    <item>
-        <title>Mesajul lui Papa Leon al XIV-lea la sfârșit de an: „Să privim lumea de jos, prin ochii celor care suferă”</title>
-        <link>https://www.digi24.ro/stiri/externe/mesajul-lui-papa-leon-al-xiv-lea-la-sfarsit-de-an-sa-privim-lumea-de-jos-prin-ochii-celor-care-sufera-4101761</link>
-        <description>Papa Leon al XIV-lea le-a cerut credincioşilor să privească de jos lumea, prin ochii celor care suferă, în cadrul tradiţionalei ceremonii Te Deum de la sfârşitul anului, care în acest an a fost dedicată oraşului Roma, relatează ANSA.</description>
-        <source url="https://azinews.ro/feed.xml">Digi24</source>
-        <guid isPermaLink="true">https://www.digi24.ro/stiri/externe/mesajul-lui-papa-leon-al-xiv-lea-la-sfarsit-de-an-sa-privim-lumea-de-jos-prin-ochii-celor-care-sufera-4101761</guid>
-        <pubDate>Thu, 31 Dec 2026 19:26:17 +0000</pubDate>
-    </item>
-    <item>
-        <title>Retrospectiva 2026. Anul în care Ungaria a închis epoca Viktor Orbán</title>
-        <link>https://adevarul.ro/stiri-externe/europa/retrospectiva-2026-anul-in-care-ungaria-a-inchis-2581153.html</link>
-        <description>Alegerile din aprilie 2026 au pus capăt unei guvernări de 16 ani a lui Viktor Orban și a partidului său populist Fidesz. Opt luni mai târziu, Budapesta s-a reapropiat de Bruxelles și de Kiev, dar nu toate disputele au dispărut.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/retrospectiva-2026-anul-in-care-ungaria-a-inchis-2581153.html</guid>
-        <pubDate>Thu, 31 Dec 2026 19:06:22 +0000</pubDate>
-    </item>
-    <item>
-        <title>O nouă cursă pentru cucerirea spațiului. De ce vor companiile americane să trimită zeci de mii de sateliți pe orbita Pământului</title>
-        <link>https://adevarul.ro/stiri-externe/in-lume/o-noua-cursa-pentru-cucerirea-spatiului-de-ce-vor-2583114.html</link>
-        <description>Majoritatea companiilor intenționează să construiască rețele de sateliți pe orbita joasă a Pământului, suficient de apropiați pentru a putea comunica eficient între ei și a funcționa împreună ca un centru de date distribuit în spațiu.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/in-lume/o-noua-cursa-pentru-cucerirea-spatiului-de-ce-vor-2583114.html</guid>
-        <pubDate>Thu, 31 Dec 2026 19:24:07 +0000</pubDate>
-    </item>
-    <item>
-        <title>Benjamin Netanyahu refuză să elibereze locuința premierului Israelului. Succesorul său este nevoit să stea la hotel</title>
-        <link>https://www.mediafax.ro/externe/benjamin-netanyahu-refuza-sa-elibereze-locuinta-premierului-israelului-succesorul-sau-este-nevoit-sa-stea-la-hotel-23868168</link>
-        <description>Fostul prim-ministru israelian Benjamin Netanyahu refuză să părăsească apartamentul pe care l-a ocupat în perioada în care s-a aflat la conducerea guvernului.</description>
-        <source url="https://azinews.ro/feed.xml">Mediafax</source>
-        <guid isPermaLink="true">https://www.mediafax.ro/externe/benjamin-netanyahu-refuza-sa-elibereze-locuinta-premierului-israelului-succesorul-sau-este-nevoit-sa-stea-la-hotel-23868168</guid>
-        <pubDate>Thu, 31 Dec 2026 19:17:04 +0000</pubDate>
-    </item>
-    <item>
-        <title>Retrospectiva 2026. Cum își pregătește apărarea Europa de Est într-o eră post-americană</title>
-        <link>https://adevarul.ro/stiri-externe/europa/retrospectiva-2026-cum-isi-pregateste-apararea-2581157.html</link>
-        <description>După șocul din 2025, când Washingtonul a arătat că garanția sa de securitate este condiționată, statele din fosta regiune comunistă aleg strategii tot mai diferite.</description>
-        <source url="https://azinews.ro/feed.xml">Adevarul</source>
-        <guid isPermaLink="true">https://adevarul.ro/stiri-externe/europa/retrospectiva-2026-cum-isi-pregateste-apararea-2581157.html</guid>
-        <pubDate>Thu, 31 Dec 2026 19:26:34 +0000</pubDate>
     </item>
 </channel>
 </rss>
